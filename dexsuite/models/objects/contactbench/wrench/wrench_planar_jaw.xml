@@ -1,0 +1,89 @@
+<mujoco model="contactbench_wrench_wrench_planar_jaw">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_wrench" file="visual/wrench.stl" />
+    <mesh name="c_wrench_planar_jaw_00" file="collision/wrench_planar_jaw/00.obj" />
+    <mesh name="c_wrench_planar_jaw_01" file="collision/wrench_planar_jaw/01.obj" />
+    <mesh name="c_wrench_planar_jaw_02" file="collision/wrench_planar_jaw/02.obj" />
+    <mesh name="c_wrench_planar_jaw_03" file="collision/wrench_planar_jaw/03.obj" />
+    <mesh name="c_wrench_planar_jaw_04" file="collision/wrench_planar_jaw/04.obj" />
+    <mesh name="c_wrench_planar_jaw_05" file="collision/wrench_planar_jaw/05.obj" />
+    <mesh name="c_wrench_planar_jaw_06" file="collision/wrench_planar_jaw/06.obj" />
+    <mesh name="c_wrench_planar_jaw_07" file="collision/wrench_planar_jaw/07.obj" />
+    <mesh name="c_wrench_planar_jaw_08" file="collision/wrench_planar_jaw/08.obj" />
+    <mesh name="c_wrench_planar_jaw_09" file="collision/wrench_planar_jaw/09.obj" />
+    <mesh name="c_wrench_planar_jaw_10" file="collision/wrench_planar_jaw/10.obj" />
+    <mesh name="c_wrench_planar_jaw_11" file="collision/wrench_planar_jaw/11.obj" />
+    <mesh name="c_wrench_planar_jaw_12" file="collision/wrench_planar_jaw/12.obj" />
+    <mesh name="c_wrench_planar_jaw_13" file="collision/wrench_planar_jaw/13.obj" />
+    <mesh name="c_wrench_planar_jaw_14" file="collision/wrench_planar_jaw/14.obj" />
+    <mesh name="c_wrench_planar_jaw_15" file="collision/wrench_planar_jaw/15.obj" />
+    <mesh name="c_wrench_planar_jaw_16" file="collision/wrench_planar_jaw/16.obj" />
+    <mesh name="c_wrench_planar_jaw_17" file="collision/wrench_planar_jaw/17.obj" />
+    <mesh name="c_wrench_planar_jaw_18" file="collision/wrench_planar_jaw/18.obj" />
+    <mesh name="c_wrench_planar_jaw_19" file="collision/wrench_planar_jaw/19.obj" />
+    <mesh name="c_wrench_planar_jaw_20" file="collision/wrench_planar_jaw/20.obj" />
+    <mesh name="c_wrench_planar_jaw_21" file="collision/wrench_planar_jaw/21.obj" />
+    <mesh name="c_wrench_planar_jaw_22" file="collision/wrench_planar_jaw/22.obj" />
+    <mesh name="c_wrench_planar_jaw_23" file="collision/wrench_planar_jaw/23.obj" />
+    <mesh name="c_wrench_planar_jaw_24" file="collision/wrench_planar_jaw/24.obj" />
+    <mesh name="c_wrench_planar_jaw_25" file="collision/wrench_planar_jaw/25.obj" />
+    <mesh name="c_wrench_planar_jaw_26" file="collision/wrench_planar_jaw/26.obj" />
+    <mesh name="c_wrench_planar_jaw_27" file="collision/wrench_planar_jaw/27.obj" />
+    <mesh name="c_wrench_planar_jaw_28" file="collision/wrench_planar_jaw/28.obj" />
+    <mesh name="c_wrench_planar_jaw_29" file="collision/wrench_planar_jaw/29.obj" />
+    <mesh name="c_wrench_planar_jaw_30" file="collision/wrench_planar_jaw/30.obj" />
+    <mesh name="c_wrench_planar_jaw_31" file="collision/wrench_planar_jaw/31.obj" />
+    <mesh name="c_wrench_planar_jaw_32" file="collision/wrench_planar_jaw/32.obj" />
+    <mesh name="c_wrench_planar_jaw_33" file="collision/wrench_planar_jaw/33.obj" />
+    <mesh name="c_wrench_planar_jaw_34" file="collision/wrench_planar_jaw/34.obj" />
+    <mesh name="c_wrench_planar_jaw_35" file="collision/wrench_planar_jaw/35.obj" />
+    <mesh name="c_wrench_planar_jaw_36" file="collision/wrench_planar_jaw/36.obj" />
+    <mesh name="c_wrench_planar_jaw_37" file="collision/wrench_planar_jaw/37.obj" />
+  </asset>
+  <worldbody>
+    <body name="wrench">
+      <freejoint name="wrench_free" />
+      <inertial pos="0.00416635 -0.0001930713 -1.98278e-12" mass="0.006685846" fullinertia="2.555401e-07 6.389094e-06 6.583283e-06 5.867313e-08 0 0" />
+      <geom name="wrench_visual" type="mesh" mesh="v_wrench" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_00" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_01" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_02" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_03" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_04" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_05" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_06" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_07" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_08" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_09" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_10" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_11" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_12" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_13" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_14" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_15" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_16" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_17" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_18" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_19" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_20" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_21" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_22" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_23" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_24" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_25" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_26" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_27" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_28" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_29" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_30" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_31" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c32" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_32" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c33" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_33" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c34" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_34" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c35" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_35" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c36" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_36" pos="0.002290325 -0.0002174339 -0.00375" />
+      <geom name="wrench_c37" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_wrench_planar_jaw_37" pos="0.002290325 -0.0002174339 -0.00375" />
+    </body>
+  </worldbody>
+</mujoco>

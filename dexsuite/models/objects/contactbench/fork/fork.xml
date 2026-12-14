@@ -1,0 +1,33 @@
+<mujoco model="contactbench_fork_fork">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_fork" file="visual/fork.stl" />
+    <mesh name="c_fork_00" file="collision/fork/00.obj" />
+    <mesh name="c_fork_01" file="collision/fork/01.obj" />
+    <mesh name="c_fork_02" file="collision/fork/02.obj" />
+    <mesh name="c_fork_03" file="collision/fork/03.obj" />
+    <mesh name="c_fork_04" file="collision/fork/04.obj" />
+    <mesh name="c_fork_05" file="collision/fork/05.obj" />
+    <mesh name="c_fork_06" file="collision/fork/06.obj" />
+    <mesh name="c_fork_07" file="collision/fork/07.obj" />
+    <mesh name="c_fork_08" file="collision/fork/08.obj" />
+    <mesh name="c_fork_09" file="collision/fork/09.obj" />
+  </asset>
+  <worldbody>
+    <body name="fork">
+      <freejoint name="fork_free" />
+      <inertial pos="0.006486493 2.117382e-06 -0.0006557019" mass="0.00737579" fullinertia="3.029888e-07 1.878327e-05 1.885112e-05 -1.098314e-09 7.3069e-07 -2.824703e-11" />
+      <geom name="fork_visual" type="mesh" mesh="v_fork" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_00" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_01" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_02" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_03" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_04" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_05" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_06" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_07" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_08" pos="0.009845394 0 0.003219986" />
+      <geom name="fork_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fork_09" pos="0.009845394 0 0.003219986" />
+    </body>
+  </worldbody>
+</mujoco>

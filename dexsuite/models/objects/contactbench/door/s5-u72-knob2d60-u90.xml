@@ -1,0 +1,527 @@
+<mujoco model="contactbench_door_s5-u72-knob2d60-u90">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_door_frame_1" file="visual/door_frame_1.stl" />
+    <mesh name="c_door_frame_1_00" file="collision/door_frame_1/00.obj" />
+    <mesh name="c_door_frame_1_01" file="collision/door_frame_1/01.obj" />
+    <mesh name="c_door_frame_1_02" file="collision/door_frame_1/02.obj" />
+    <mesh name="c_door_frame_1_03" file="collision/door_frame_1/03.obj" />
+    <mesh name="c_door_frame_1_04" file="collision/door_frame_1/04.obj" />
+    <mesh name="c_door_frame_1_05" file="collision/door_frame_1/05.obj" />
+    <mesh name="c_door_frame_1_06" file="collision/door_frame_1/06.obj" />
+    <mesh name="c_door_frame_1_07" file="collision/door_frame_1/07.obj" />
+    <mesh name="c_door_frame_1_08" file="collision/door_frame_1/08.obj" />
+    <mesh name="c_door_frame_1_09" file="collision/door_frame_1/09.obj" />
+    <mesh name="c_door_frame_1_10" file="collision/door_frame_1/10.obj" />
+    <mesh name="c_door_frame_1_11" file="collision/door_frame_1/11.obj" />
+    <mesh name="c_door_frame_1_12" file="collision/door_frame_1/12.obj" />
+    <mesh name="c_door_frame_1_13" file="collision/door_frame_1/13.obj" />
+    <mesh name="c_door_frame_1_14" file="collision/door_frame_1/14.obj" />
+    <mesh name="c_door_frame_1_15" file="collision/door_frame_1/15.obj" />
+    <mesh name="c_door_frame_1_16" file="collision/door_frame_1/16.obj" />
+    <mesh name="c_door_frame_1_17" file="collision/door_frame_1/17.obj" />
+    <mesh name="c_door_frame_1_18" file="collision/door_frame_1/18.obj" />
+    <mesh name="c_door_frame_1_19" file="collision/door_frame_1/19.obj" />
+    <mesh name="c_door_frame_1_20" file="collision/door_frame_1/20.obj" />
+    <mesh name="c_door_frame_1_21" file="collision/door_frame_1/21.obj" />
+    <mesh name="c_door_frame_1_22" file="collision/door_frame_1/22.obj" />
+    <mesh name="c_door_frame_1_23" file="collision/door_frame_1/23.obj" />
+    <mesh name="c_door_frame_1_24" file="collision/door_frame_1/24.obj" />
+    <mesh name="c_door_frame_1_25" file="collision/door_frame_1/25.obj" />
+    <mesh name="c_door_frame_1_26" file="collision/door_frame_1/26.obj" />
+    <mesh name="c_door_frame_1_27" file="collision/door_frame_1/27.obj" />
+    <mesh name="c_door_frame_1_28" file="collision/door_frame_1/28.obj" />
+    <mesh name="v_door_frame_2" file="visual/door_frame_2.stl" />
+    <mesh name="c_door_frame_2_00" file="collision/door_frame_2/00.obj" />
+    <mesh name="c_door_frame_2_01" file="collision/door_frame_2/01.obj" />
+    <mesh name="c_door_frame_2_02" file="collision/door_frame_2/02.obj" />
+    <mesh name="c_door_frame_2_03" file="collision/door_frame_2/03.obj" />
+    <mesh name="c_door_frame_2_04" file="collision/door_frame_2/04.obj" />
+    <mesh name="c_door_frame_2_05" file="collision/door_frame_2/05.obj" />
+    <mesh name="c_door_frame_2_06" file="collision/door_frame_2/06.obj" />
+    <mesh name="c_door_frame_2_07" file="collision/door_frame_2/07.obj" />
+    <mesh name="c_door_frame_2_08" file="collision/door_frame_2/08.obj" />
+    <mesh name="c_door_frame_2_09" file="collision/door_frame_2/09.obj" />
+    <mesh name="c_door_frame_2_10" file="collision/door_frame_2/10.obj" />
+    <mesh name="c_door_frame_2_11" file="collision/door_frame_2/11.obj" />
+    <mesh name="c_door_frame_2_12" file="collision/door_frame_2/12.obj" />
+    <mesh name="c_door_frame_2_13" file="collision/door_frame_2/13.obj" />
+    <mesh name="c_door_frame_2_14" file="collision/door_frame_2/14.obj" />
+    <mesh name="c_door_frame_2_15" file="collision/door_frame_2/15.obj" />
+    <mesh name="c_door_frame_2_16" file="collision/door_frame_2/16.obj" />
+    <mesh name="c_door_frame_2_17" file="collision/door_frame_2/17.obj" />
+    <mesh name="c_door_frame_2_18" file="collision/door_frame_2/18.obj" />
+    <mesh name="c_door_frame_2_19" file="collision/door_frame_2/19.obj" />
+    <mesh name="c_door_frame_2_20" file="collision/door_frame_2/20.obj" />
+    <mesh name="c_door_frame_2_21" file="collision/door_frame_2/21.obj" />
+    <mesh name="c_door_frame_2_22" file="collision/door_frame_2/22.obj" />
+    <mesh name="c_door_frame_2_23" file="collision/door_frame_2/23.obj" />
+    <mesh name="c_door_frame_2_24" file="collision/door_frame_2/24.obj" />
+    <mesh name="c_door_frame_2_25" file="collision/door_frame_2/25.obj" />
+    <mesh name="v_door" file="visual/door.stl" />
+    <mesh name="c_door_00" file="collision/door/00.obj" />
+    <mesh name="c_door_01" file="collision/door/01.obj" />
+    <mesh name="c_door_02" file="collision/door/02.obj" />
+    <mesh name="c_door_03" file="collision/door/03.obj" />
+    <mesh name="c_door_04" file="collision/door/04.obj" />
+    <mesh name="c_door_05" file="collision/door/05.obj" />
+    <mesh name="c_door_06" file="collision/door/06.obj" />
+    <mesh name="c_door_07" file="collision/door/07.obj" />
+    <mesh name="c_door_08" file="collision/door/08.obj" />
+    <mesh name="c_door_09" file="collision/door/09.obj" />
+    <mesh name="c_door_10" file="collision/door/10.obj" />
+    <mesh name="c_door_11" file="collision/door/11.obj" />
+    <mesh name="c_door_12" file="collision/door/12.obj" />
+    <mesh name="c_door_13" file="collision/door/13.obj" />
+    <mesh name="c_door_14" file="collision/door/14.obj" />
+    <mesh name="c_door_15" file="collision/door/15.obj" />
+    <mesh name="c_door_16" file="collision/door/16.obj" />
+    <mesh name="c_door_17" file="collision/door/17.obj" />
+    <mesh name="c_door_18" file="collision/door/18.obj" />
+    <mesh name="c_door_19" file="collision/door/19.obj" />
+    <mesh name="c_door_20" file="collision/door/20.obj" />
+    <mesh name="c_door_21" file="collision/door/21.obj" />
+    <mesh name="c_door_22" file="collision/door/22.obj" />
+    <mesh name="c_door_23" file="collision/door/23.obj" />
+    <mesh name="c_door_24" file="collision/door/24.obj" />
+    <mesh name="c_door_25" file="collision/door/25.obj" />
+    <mesh name="c_door_26" file="collision/door/26.obj" />
+    <mesh name="c_door_27" file="collision/door/27.obj" />
+    <mesh name="c_door_28" file="collision/door/28.obj" />
+    <mesh name="c_door_29" file="collision/door/29.obj" />
+    <mesh name="c_door_30" file="collision/door/30.obj" />
+    <mesh name="c_door_31" file="collision/door/31.obj" />
+    <mesh name="v_doorknob_module_bottom" file="visual/doorknob_module_bottom.stl" />
+    <mesh name="c_doorknob_module_bottom_00" file="collision/doorknob_module_bottom/00.obj" />
+    <mesh name="c_doorknob_module_bottom_01" file="collision/doorknob_module_bottom/01.obj" />
+    <mesh name="c_doorknob_module_bottom_02" file="collision/doorknob_module_bottom/02.obj" />
+    <mesh name="c_doorknob_module_bottom_03" file="collision/doorknob_module_bottom/03.obj" />
+    <mesh name="c_doorknob_module_bottom_04" file="collision/doorknob_module_bottom/04.obj" />
+    <mesh name="c_doorknob_module_bottom_05" file="collision/doorknob_module_bottom/05.obj" />
+    <mesh name="c_doorknob_module_bottom_06" file="collision/doorknob_module_bottom/06.obj" />
+    <mesh name="c_doorknob_module_bottom_07" file="collision/doorknob_module_bottom/07.obj" />
+    <mesh name="c_doorknob_module_bottom_08" file="collision/doorknob_module_bottom/08.obj" />
+    <mesh name="c_doorknob_module_bottom_09" file="collision/doorknob_module_bottom/09.obj" />
+    <mesh name="c_doorknob_module_bottom_10" file="collision/doorknob_module_bottom/10.obj" />
+    <mesh name="c_doorknob_module_bottom_11" file="collision/doorknob_module_bottom/11.obj" />
+    <mesh name="c_doorknob_module_bottom_12" file="collision/doorknob_module_bottom/12.obj" />
+    <mesh name="c_doorknob_module_bottom_13" file="collision/doorknob_module_bottom/13.obj" />
+    <mesh name="c_doorknob_module_bottom_14" file="collision/doorknob_module_bottom/14.obj" />
+    <mesh name="c_doorknob_module_bottom_15" file="collision/doorknob_module_bottom/15.obj" />
+    <mesh name="c_doorknob_module_bottom_16" file="collision/doorknob_module_bottom/16.obj" />
+    <mesh name="c_doorknob_module_bottom_17" file="collision/doorknob_module_bottom/17.obj" />
+    <mesh name="c_doorknob_module_bottom_18" file="collision/doorknob_module_bottom/18.obj" />
+    <mesh name="c_doorknob_module_bottom_19" file="collision/doorknob_module_bottom/19.obj" />
+    <mesh name="c_doorknob_module_bottom_20" file="collision/doorknob_module_bottom/20.obj" />
+    <mesh name="c_doorknob_module_bottom_21" file="collision/doorknob_module_bottom/21.obj" />
+    <mesh name="c_doorknob_module_bottom_22" file="collision/doorknob_module_bottom/22.obj" />
+    <mesh name="c_doorknob_module_bottom_23" file="collision/doorknob_module_bottom/23.obj" />
+    <mesh name="c_doorknob_module_bottom_24" file="collision/doorknob_module_bottom/24.obj" />
+    <mesh name="c_doorknob_module_bottom_25" file="collision/doorknob_module_bottom/25.obj" />
+    <mesh name="c_doorknob_module_bottom_26" file="collision/doorknob_module_bottom/26.obj" />
+    <mesh name="c_doorknob_module_bottom_27" file="collision/doorknob_module_bottom/27.obj" />
+    <mesh name="c_doorknob_module_bottom_28" file="collision/doorknob_module_bottom/28.obj" />
+    <mesh name="c_doorknob_module_bottom_29" file="collision/doorknob_module_bottom/29.obj" />
+    <mesh name="c_doorknob_module_bottom_30" file="collision/doorknob_module_bottom/30.obj" />
+    <mesh name="c_doorknob_module_bottom_31" file="collision/doorknob_module_bottom/31.obj" />
+    <mesh name="v_doorknob_module_top" file="visual/doorknob_module_top.stl" />
+    <mesh name="c_doorknob_module_top_00" file="collision/doorknob_module_top/00.obj" />
+    <mesh name="c_doorknob_module_top_01" file="collision/doorknob_module_top/01.obj" />
+    <mesh name="c_doorknob_module_top_02" file="collision/doorknob_module_top/02.obj" />
+    <mesh name="c_doorknob_module_top_03" file="collision/doorknob_module_top/03.obj" />
+    <mesh name="c_doorknob_module_top_04" file="collision/doorknob_module_top/04.obj" />
+    <mesh name="c_doorknob_module_top_05" file="collision/doorknob_module_top/05.obj" />
+    <mesh name="c_doorknob_module_top_06" file="collision/doorknob_module_top/06.obj" />
+    <mesh name="c_doorknob_module_top_07" file="collision/doorknob_module_top/07.obj" />
+    <mesh name="c_doorknob_module_top_08" file="collision/doorknob_module_top/08.obj" />
+    <mesh name="c_doorknob_module_top_09" file="collision/doorknob_module_top/09.obj" />
+    <mesh name="c_doorknob_module_top_10" file="collision/doorknob_module_top/10.obj" />
+    <mesh name="c_doorknob_module_top_11" file="collision/doorknob_module_top/11.obj" />
+    <mesh name="c_doorknob_module_top_12" file="collision/doorknob_module_top/12.obj" />
+    <mesh name="c_doorknob_module_top_13" file="collision/doorknob_module_top/13.obj" />
+    <mesh name="c_doorknob_module_top_14" file="collision/doorknob_module_top/14.obj" />
+    <mesh name="c_doorknob_module_top_15" file="collision/doorknob_module_top/15.obj" />
+    <mesh name="c_doorknob_module_top_16" file="collision/doorknob_module_top/16.obj" />
+    <mesh name="c_doorknob_module_top_17" file="collision/doorknob_module_top/17.obj" />
+    <mesh name="c_doorknob_module_top_18" file="collision/doorknob_module_top/18.obj" />
+    <mesh name="c_doorknob_module_top_19" file="collision/doorknob_module_top/19.obj" />
+    <mesh name="c_doorknob_module_top_20" file="collision/doorknob_module_top/20.obj" />
+    <mesh name="c_doorknob_module_top_21" file="collision/doorknob_module_top/21.obj" />
+    <mesh name="c_doorknob_module_top_22" file="collision/doorknob_module_top/22.obj" />
+    <mesh name="c_doorknob_module_top_23" file="collision/doorknob_module_top/23.obj" />
+    <mesh name="c_doorknob_module_top_24" file="collision/doorknob_module_top/24.obj" />
+    <mesh name="c_doorknob_module_top_25" file="collision/doorknob_module_top/25.obj" />
+    <mesh name="c_doorknob_module_top_26" file="collision/doorknob_module_top/26.obj" />
+    <mesh name="c_doorknob_module_top_27" file="collision/doorknob_module_top/27.obj" />
+    <mesh name="c_doorknob_module_top_28" file="collision/doorknob_module_top/28.obj" />
+    <mesh name="c_doorknob_module_top_29" file="collision/doorknob_module_top/29.obj" />
+    <mesh name="c_doorknob_module_top_30" file="collision/doorknob_module_top/30.obj" />
+    <mesh name="c_doorknob_module_top_31" file="collision/doorknob_module_top/31.obj" />
+    <mesh name="v_doorknob_module_spring_5mm" file="visual/doorknob_module_spring_5mm.stl" />
+    <mesh name="v_doorknob_2_60mm" file="visual/doorknob_2_60mm.stl" />
+    <mesh name="v_doorknob_module_gear_72_deg" file="visual/doorknob_module_gear_72_deg.stl" />
+    <mesh name="c_doorknob_2_60mm_grip_00" file="collision/doorknob_2_60mm_grip/00.obj" />
+    <mesh name="v_doorknob_module_latch_72_deg" file="visual/doorknob_module_latch_72_deg.stl" />
+    <mesh name="v_lock_bottom" file="visual/lock_bottom.stl" />
+    <mesh name="c_lock_bottom_00" file="collision/lock_bottom/00.obj" />
+    <mesh name="c_lock_bottom_01" file="collision/lock_bottom/01.obj" />
+    <mesh name="c_lock_bottom_02" file="collision/lock_bottom/02.obj" />
+    <mesh name="c_lock_bottom_03" file="collision/lock_bottom/03.obj" />
+    <mesh name="c_lock_bottom_04" file="collision/lock_bottom/04.obj" />
+    <mesh name="c_lock_bottom_05" file="collision/lock_bottom/05.obj" />
+    <mesh name="c_lock_bottom_06" file="collision/lock_bottom/06.obj" />
+    <mesh name="c_lock_bottom_07" file="collision/lock_bottom/07.obj" />
+    <mesh name="c_lock_bottom_08" file="collision/lock_bottom/08.obj" />
+    <mesh name="c_lock_bottom_09" file="collision/lock_bottom/09.obj" />
+    <mesh name="c_lock_bottom_10" file="collision/lock_bottom/10.obj" />
+    <mesh name="c_lock_bottom_11" file="collision/lock_bottom/11.obj" />
+    <mesh name="c_lock_bottom_12" file="collision/lock_bottom/12.obj" />
+    <mesh name="c_lock_bottom_13" file="collision/lock_bottom/13.obj" />
+    <mesh name="c_lock_bottom_14" file="collision/lock_bottom/14.obj" />
+    <mesh name="c_lock_bottom_15" file="collision/lock_bottom/15.obj" />
+    <mesh name="c_lock_bottom_16" file="collision/lock_bottom/16.obj" />
+    <mesh name="c_lock_bottom_17" file="collision/lock_bottom/17.obj" />
+    <mesh name="c_lock_bottom_18" file="collision/lock_bottom/18.obj" />
+    <mesh name="c_lock_bottom_19" file="collision/lock_bottom/19.obj" />
+    <mesh name="c_lock_bottom_20" file="collision/lock_bottom/20.obj" />
+    <mesh name="c_lock_bottom_21" file="collision/lock_bottom/21.obj" />
+    <mesh name="c_lock_bottom_22" file="collision/lock_bottom/22.obj" />
+    <mesh name="c_lock_bottom_23" file="collision/lock_bottom/23.obj" />
+    <mesh name="c_lock_bottom_24" file="collision/lock_bottom/24.obj" />
+    <mesh name="c_lock_bottom_25" file="collision/lock_bottom/25.obj" />
+    <mesh name="c_lock_bottom_26" file="collision/lock_bottom/26.obj" />
+    <mesh name="c_lock_bottom_27" file="collision/lock_bottom/27.obj" />
+    <mesh name="c_lock_bottom_28" file="collision/lock_bottom/28.obj" />
+    <mesh name="c_lock_bottom_29" file="collision/lock_bottom/29.obj" />
+    <mesh name="c_lock_bottom_30" file="collision/lock_bottom/30.obj" />
+    <mesh name="c_lock_bottom_31" file="collision/lock_bottom/31.obj" />
+    <mesh name="v_lock_top" file="visual/lock_top.stl" />
+    <mesh name="c_lock_top_00" file="collision/lock_top/00.obj" />
+    <mesh name="c_lock_top_01" file="collision/lock_top/01.obj" />
+    <mesh name="c_lock_top_02" file="collision/lock_top/02.obj" />
+    <mesh name="c_lock_top_03" file="collision/lock_top/03.obj" />
+    <mesh name="c_lock_top_04" file="collision/lock_top/04.obj" />
+    <mesh name="c_lock_top_05" file="collision/lock_top/05.obj" />
+    <mesh name="c_lock_top_06" file="collision/lock_top/06.obj" />
+    <mesh name="c_lock_top_07" file="collision/lock_top/07.obj" />
+    <mesh name="c_lock_top_08" file="collision/lock_top/08.obj" />
+    <mesh name="c_lock_top_09" file="collision/lock_top/09.obj" />
+    <mesh name="c_lock_top_10" file="collision/lock_top/10.obj" />
+    <mesh name="c_lock_top_11" file="collision/lock_top/11.obj" />
+    <mesh name="c_lock_top_12" file="collision/lock_top/12.obj" />
+    <mesh name="c_lock_top_13" file="collision/lock_top/13.obj" />
+    <mesh name="c_lock_top_14" file="collision/lock_top/14.obj" />
+    <mesh name="c_lock_top_15" file="collision/lock_top/15.obj" />
+    <mesh name="c_lock_top_16" file="collision/lock_top/16.obj" />
+    <mesh name="c_lock_top_17" file="collision/lock_top/17.obj" />
+    <mesh name="c_lock_top_18" file="collision/lock_top/18.obj" />
+    <mesh name="c_lock_top_19" file="collision/lock_top/19.obj" />
+    <mesh name="c_lock_top_20" file="collision/lock_top/20.obj" />
+    <mesh name="c_lock_top_21" file="collision/lock_top/21.obj" />
+    <mesh name="c_lock_top_22" file="collision/lock_top/22.obj" />
+    <mesh name="c_lock_top_23" file="collision/lock_top/23.obj" />
+    <mesh name="c_lock_top_24" file="collision/lock_top/24.obj" />
+    <mesh name="c_lock_top_25" file="collision/lock_top/25.obj" />
+    <mesh name="c_lock_top_26" file="collision/lock_top/26.obj" />
+    <mesh name="c_lock_top_27" file="collision/lock_top/27.obj" />
+    <mesh name="c_lock_top_28" file="collision/lock_top/28.obj" />
+    <mesh name="c_lock_top_29" file="collision/lock_top/29.obj" />
+    <mesh name="c_lock_top_30" file="collision/lock_top/30.obj" />
+    <mesh name="c_lock_top_31" file="collision/lock_top/31.obj" />
+    <mesh name="v_lock_friction_spring" file="visual/lock_friction_spring.stl" />
+    <mesh name="v_gear_90_deg" file="visual/gear_90_deg.stl" />
+    <mesh name="c_keyway_n" file="collision/keyway/n.obj" />
+    <mesh name="c_keyway_s" file="collision/keyway/s.obj" />
+    <mesh name="c_keyway_e1" file="collision/keyway/e1.obj" />
+    <mesh name="c_keyway_e2" file="collision/keyway/e2.obj" />
+    <mesh name="c_keyway_e3" file="collision/keyway/e3.obj" />
+    <mesh name="c_keyway_w1" file="collision/keyway/w1.obj" />
+    <mesh name="c_keyway_w2" file="collision/keyway/w2.obj" />
+    <mesh name="c_keyway_floor" file="collision/keyway/floor.obj" />
+    <mesh name="v_deadbolt_90_deg" file="visual/deadbolt_90_deg.stl" />
+    <mesh name="c_deadbolt_90_deg_bolt" file="collision/deadbolt_90_deg_bolt.obj" />
+    <mesh name="c_doorknob_module_latch_72_deg_bolt" file="collision/doorknob_module_latch_72_deg_bolt.obj" />
+  </asset>
+  <worldbody>
+    <body name="frame">
+      <geom name="door_frame_1_visual" type="mesh" mesh="v_door_frame_1" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      <geom name="door_frame_1_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_00" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_01" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_02" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_03" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_04" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_05" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_06" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_07" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_08" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_09" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_10" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_11" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_12" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_13" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_14" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_15" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_16" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_17" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_18" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_19" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_20" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_21" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_22" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_23" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_24" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_25" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_26" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_27" contype="4" conaffinity="5" />
+      <geom name="door_frame_1_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_1_28" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_visual" type="mesh" mesh="v_door_frame_2" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      <geom name="door_frame_2_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_00" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_01" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_02" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_03" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_04" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_05" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_06" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_07" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_08" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_09" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_10" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_11" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_12" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_13" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_14" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_15" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_16" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_17" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_18" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_19" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_20" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_21" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_22" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_23" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_24" contype="4" conaffinity="5" />
+      <geom name="door_frame_2_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_frame_2_25" contype="4" conaffinity="5" />
+      <body name="strike_latch">
+        <geom name="strike_latch_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.01699 0.00825 0.003" pos="0.03885 -0.10575 0.02725" contype="256" conaffinity="273" />
+        <geom name="strike_latch_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.01699 0.00825 0.003" pos="0.03885 -0.10575 0.005" contype="256" conaffinity="273" />
+        <geom name="strike_latch_2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.01699 0.003 0.014125" pos="0.03885 -0.117 0.016125" contype="256" conaffinity="273" />
+        <geom name="strike_latch_3" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.003 0.00825 0.008125" pos="0.02486 -0.10575 0.016125" contype="256" conaffinity="273" />
+        <geom name="strike_latch_4" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.003 0.00825 0.008125" pos="0.05284 -0.10575 0.016125" contype="256" conaffinity="273" />
+      </body>
+      <body name="strike_deadbolt">
+        <geom name="strike_deadbolt_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.02199 0.01275 0.003" pos="-0.06065 -0.11025 0.02774" contype="128" conaffinity="131" />
+        <geom name="strike_deadbolt_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.02199 0.01275 0.003" pos="-0.06065 -0.11025 0.00976" contype="128" conaffinity="131" />
+        <geom name="strike_deadbolt_2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.02199 0.003 0.01199" pos="-0.06065 -0.126 0.01875" contype="128" conaffinity="131" />
+        <geom name="strike_deadbolt_3" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.003 0.01275 0.00599" pos="-0.07964 -0.11025 0.01875" contype="128" conaffinity="131" />
+        <geom name="strike_deadbolt_4" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.003 0.01275 0.00599" pos="-0.04166 -0.11025 0.01875" contype="128" conaffinity="131" />
+      </body>
+    </body>
+    <body name="leaf">
+      <joint name="hinge" type="hinge" pos="0 0.122 0.02247" axis="1 0 0" range="-1.745329 0" damping="0.15" />
+      <geom name="door_visual" type="mesh" mesh="v_door" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      <geom name="door_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_00" contype="32" conaffinity="33" />
+      <geom name="door_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_01" contype="32" conaffinity="33" />
+      <geom name="door_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_02" contype="32" conaffinity="33" />
+      <geom name="door_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_03" contype="32" conaffinity="33" />
+      <geom name="door_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_04" contype="32" conaffinity="33" />
+      <geom name="door_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_05" contype="32" conaffinity="33" />
+      <geom name="door_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_06" contype="32" conaffinity="33" />
+      <geom name="door_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_07" contype="32" conaffinity="33" />
+      <geom name="door_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_08" contype="32" conaffinity="33" />
+      <geom name="door_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_09" contype="32" conaffinity="33" />
+      <geom name="door_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_10" contype="32" conaffinity="33" />
+      <geom name="door_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_11" contype="32" conaffinity="33" />
+      <geom name="door_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_12" contype="32" conaffinity="33" />
+      <geom name="door_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_13" contype="32" conaffinity="33" />
+      <geom name="door_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_14" contype="32" conaffinity="33" />
+      <geom name="door_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_15" contype="32" conaffinity="33" />
+      <geom name="door_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_16" contype="32" conaffinity="33" />
+      <geom name="door_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_17" contype="32" conaffinity="33" />
+      <geom name="door_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_18" contype="32" conaffinity="33" />
+      <geom name="door_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_19" contype="32" conaffinity="33" />
+      <geom name="door_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_20" contype="32" conaffinity="33" />
+      <geom name="door_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_21" contype="32" conaffinity="33" />
+      <geom name="door_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_22" contype="32" conaffinity="33" />
+      <geom name="door_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_23" contype="32" conaffinity="33" />
+      <geom name="door_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_24" contype="32" conaffinity="33" />
+      <geom name="door_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_25" contype="32" conaffinity="33" />
+      <geom name="door_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_26" contype="32" conaffinity="33" />
+      <geom name="door_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_27" contype="32" conaffinity="33" />
+      <geom name="door_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_28" contype="32" conaffinity="33" />
+      <geom name="door_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_29" contype="32" conaffinity="33" />
+      <geom name="door_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_30" contype="32" conaffinity="33" />
+      <geom name="door_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_door_31" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_visual" type="mesh" mesh="v_doorknob_module_bottom" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0.03885 -0.04975 0.0025" />
+      <geom name="doorknob_module_bottom_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_00" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_01" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_02" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_03" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_04" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_05" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_06" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_07" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_08" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_09" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_10" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_11" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_12" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_13" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_14" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_15" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_16" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_17" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_18" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_19" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_20" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_21" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_22" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_23" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_24" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_25" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_26" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_27" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_28" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_29" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_30" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_bottom_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_bottom_31" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_visual" type="mesh" mesh="v_doorknob_module_top" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0.03885 -0.04975 0.0025" />
+      <geom name="doorknob_module_top_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_00" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_01" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_02" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_03" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_04" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_05" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_06" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_07" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_08" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_09" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_10" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_11" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_12" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_13" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_14" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_15" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_16" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_17" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_18" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_19" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_20" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_21" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_22" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_23" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_24" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_25" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_26" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_27" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_28" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_29" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_30" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_top_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_top_31" pos="0.03885 -0.04975 0.0025" contype="32" conaffinity="33" />
+      <geom name="doorknob_module_spring_5mm_visual" type="mesh" mesh="v_doorknob_module_spring_5mm" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0.03885 -0.04975 0.0025" />
+      <body name="knob" pos="0.03885 -0.04975 0.0025">
+        <inertial pos="-1.298914e-07 -7.858344e-07 0.05672087" mass="0.03215029" fullinertia="1.089777e-05 1.08822e-05 1.064212e-05 -5.282895e-11 3.01329e-11 -4.641018e-10" />
+        <joint name="knob" type="hinge" axis="0 0 1" range="-1.2352 0" stiffness="0.48" damping="0.008" armature="0.001" />
+        <geom name="doorknob_2_60mm_visual" type="mesh" mesh="v_doorknob_2_60mm" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+        <geom name="doorknob_module_gear_72_deg_visual" type="mesh" mesh="v_doorknob_module_gear_72_deg" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+        <geom name="grip_hull_0" group="3" friction="0.6 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_2_60mm_grip_00" contype="8" conaffinity="9" />
+      </body>
+      <body name="latch" pos="0.03885 -0.04887 0.002">
+        <inertial pos="-0.0001149879 -0.02291041 0.01781898" mass="0.01057309" fullinertia="7.546842e-06 2.85522e-06 1.012602e-05 1.801446e-08 1.599906e-09 -4.404625e-07" />
+        <joint name="latch" type="slide" axis="0 1 0" range="-0.0005 0.01594" />
+        <geom name="doorknob_module_latch_72_deg_visual" type="mesh" mesh="v_doorknob_module_latch_72_deg" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+        <geom name="latch_bolt" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_doorknob_module_latch_72_deg_bolt" contype="16" conaffinity="273" />
+      </body>
+      <geom name="lock_bottom_visual" type="mesh" mesh="v_lock_bottom" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" />
+      <geom name="lock_bottom_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_00" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_01" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_02" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_03" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_04" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_05" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_06" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_07" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_08" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_09" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_10" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_11" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_12" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_13" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_14" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_15" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_16" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_17" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_18" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_19" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_20" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_21" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_22" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_23" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_24" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_25" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_26" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_27" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_28" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_29" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_30" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_bottom_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_31" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_visual" type="mesh" mesh="v_lock_top" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" />
+      <geom name="lock_top_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_00" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_01" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_02" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_03" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_04" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_05" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_06" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_07" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_08" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_09" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_10" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_11" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_12" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_13" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_14" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_15" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_16" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_17" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_18" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_19" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_20" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_21" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_22" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_23" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_24" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_25" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_26" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_27" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_28" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_29" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_30" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_top_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_31" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" contype="32" conaffinity="33" />
+      <geom name="lock_friction_spring_visual" type="mesh" mesh="v_lock_friction_spring" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068" />
+      <body name="plug" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068">
+        <inertial pos="2.957361e-07 -3.175815e-05 0.01818638" mass="0.007643398" fullinertia="1.051766e-06 1.054021e-06 7.075333e-07 -6.162709e-11 -2.387792e-11 2.564216e-09" />
+        <joint name="plug" type="hinge" axis="0 0 1" range="-1.563125 0.020625" armature="0.001" />
+        <geom name="gear_90_deg_visual" type="mesh" mesh="v_gear_90_deg" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+        <geom name="keyway_n" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_n" contype="64" conaffinity="65" />
+        <geom name="keyway_s" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_s" contype="64" conaffinity="65" />
+        <geom name="keyway_e1" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_e1" contype="64" conaffinity="65" />
+        <geom name="keyway_e2" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_e2" contype="64" conaffinity="65" />
+        <geom name="keyway_e3" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_e3" contype="64" conaffinity="65" />
+        <geom name="keyway_w1" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_w1" contype="64" conaffinity="65" />
+        <geom name="keyway_w2" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_w2" contype="64" conaffinity="65" />
+        <geom name="keyway_floor" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_floor" contype="64" conaffinity="65" />
+      </body>
+      <body name="deadbolt" pos="-0.06065 -0.04975 0.0075" quat="0.7071068 0 0 -0.7071068">
+        <inertial pos="0.0308016 -0.0003226075 0.01135002" mass="0.01038868" fullinertia="2.209951e-06 9.97909e-06 1.202807e-05 -6.113768e-08 9.232678e-12 0" />
+        <joint name="deadbolt" type="slide" axis="-1 0 0" range="-0.00083 0.02551" frictionloss="1.25" solimplimit="0.99 0.99 0.001 0.5 2" />
+        <geom name="deadbolt_90_deg_visual" type="mesh" mesh="v_deadbolt_90_deg" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+        <geom name="deadbolt_bolt" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_deadbolt_90_deg_bolt" contype="2" conaffinity="131" />
+      </body>
+      <inertial pos="-0.0015242 0.004872281 0.02293752" mass="0.358873" fullinertia="0.001376566 0.001545813 0.002883665 -2.598433e-05 8.638347e-06 -3.15033e-05" />
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="gear" joint1="latch" joint2="knob" polycoef="0 -0.0125 0 0 0" solimp="0.999 0.999 0.001 0.5 2" />
+    <joint name="lock_gear" joint1="deadbolt" joint2="plug" polycoef="0 -0.016 0 0 0" solimp="0.999 0.999 0.001 0.5 2" />
+  </equality>
+</mujoco>

@@ -1,0 +1,116 @@
+<mujoco model="contactbench_fastener_bin_fastener_bin">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_fastener_bin" file="visual/fastener_bin.stl" />
+    <mesh name="c_fastener_bin_00" file="collision/fastener_bin/00.obj" />
+    <mesh name="c_fastener_bin_01" file="collision/fastener_bin/01.obj" />
+    <mesh name="c_fastener_bin_02" file="collision/fastener_bin/02.obj" />
+    <mesh name="c_fastener_bin_03" file="collision/fastener_bin/03.obj" />
+    <mesh name="c_fastener_bin_04" file="collision/fastener_bin/04.obj" />
+    <mesh name="c_fastener_bin_05" file="collision/fastener_bin/05.obj" />
+    <mesh name="c_fastener_bin_06" file="collision/fastener_bin/06.obj" />
+    <mesh name="c_fastener_bin_07" file="collision/fastener_bin/07.obj" />
+    <mesh name="c_fastener_bin_08" file="collision/fastener_bin/08.obj" />
+    <mesh name="c_fastener_bin_09" file="collision/fastener_bin/09.obj" />
+    <mesh name="c_fastener_bin_10" file="collision/fastener_bin/10.obj" />
+    <mesh name="c_fastener_bin_11" file="collision/fastener_bin/11.obj" />
+    <mesh name="c_fastener_bin_12" file="collision/fastener_bin/12.obj" />
+    <mesh name="c_fastener_bin_13" file="collision/fastener_bin/13.obj" />
+    <mesh name="c_fastener_bin_14" file="collision/fastener_bin/14.obj" />
+    <mesh name="c_fastener_bin_15" file="collision/fastener_bin/15.obj" />
+    <mesh name="c_fastener_bin_16" file="collision/fastener_bin/16.obj" />
+    <mesh name="c_fastener_bin_17" file="collision/fastener_bin/17.obj" />
+    <mesh name="c_fastener_bin_18" file="collision/fastener_bin/18.obj" />
+    <mesh name="c_fastener_bin_19" file="collision/fastener_bin/19.obj" />
+    <mesh name="c_fastener_bin_20" file="collision/fastener_bin/20.obj" />
+    <mesh name="c_fastener_bin_21" file="collision/fastener_bin/21.obj" />
+    <mesh name="c_fastener_bin_22" file="collision/fastener_bin/22.obj" />
+    <mesh name="c_fastener_bin_23" file="collision/fastener_bin/23.obj" />
+    <mesh name="c_fastener_bin_24" file="collision/fastener_bin/24.obj" />
+    <mesh name="c_fastener_bin_25" file="collision/fastener_bin/25.obj" />
+    <mesh name="c_fastener_bin_26" file="collision/fastener_bin/26.obj" />
+    <mesh name="c_fastener_bin_27" file="collision/fastener_bin/27.obj" />
+    <mesh name="c_fastener_bin_28" file="collision/fastener_bin/28.obj" />
+    <mesh name="c_fastener_bin_29" file="collision/fastener_bin/29.obj" />
+    <mesh name="c_fastener_bin_30" file="collision/fastener_bin/30.obj" />
+    <mesh name="c_fastener_bin_31" file="collision/fastener_bin/31.obj" />
+    <mesh name="c_fastener_bin_32" file="collision/fastener_bin/32.obj" />
+    <mesh name="c_fastener_bin_33" file="collision/fastener_bin/33.obj" />
+    <mesh name="c_fastener_bin_34" file="collision/fastener_bin/34.obj" />
+    <mesh name="c_fastener_bin_35" file="collision/fastener_bin/35.obj" />
+    <mesh name="c_fastener_bin_36" file="collision/fastener_bin/36.obj" />
+    <mesh name="c_fastener_bin_37" file="collision/fastener_bin/37.obj" />
+    <mesh name="c_fastener_bin_38" file="collision/fastener_bin/38.obj" />
+    <mesh name="c_fastener_bin_39" file="collision/fastener_bin/39.obj" />
+    <mesh name="c_fastener_bin_40" file="collision/fastener_bin/40.obj" />
+    <mesh name="c_fastener_bin_41" file="collision/fastener_bin/41.obj" />
+    <mesh name="c_fastener_bin_42" file="collision/fastener_bin/42.obj" />
+    <mesh name="c_fastener_bin_43" file="collision/fastener_bin/43.obj" />
+    <mesh name="c_fastener_bin_44" file="collision/fastener_bin/44.obj" />
+    <mesh name="c_fastener_bin_45" file="collision/fastener_bin/45.obj" />
+    <mesh name="c_fastener_bin_46" file="collision/fastener_bin/46.obj" />
+    <mesh name="c_fastener_bin_47" file="collision/fastener_bin/47.obj" />
+    <mesh name="c_fastener_bin_48" file="collision/fastener_bin/48.obj" />
+    <mesh name="c_fastener_bin_49" file="collision/fastener_bin/49.obj" />
+    <mesh name="c_fastener_bin_50" file="collision/fastener_bin/50.obj" />
+    <mesh name="c_fastener_bin_51" file="collision/fastener_bin/51.obj" />
+  </asset>
+  <worldbody>
+    <body name="fastener_bin">
+      <inertial pos="-3.251934e-08 3.014314e-08 -0.004106913" mass="0.01273095" fullinertia="5.869634e-06 7.92361e-06 8.18247e-06 -9.955715e-12 -7.922085e-12 6.841854e-12" />
+      <geom name="fastener_bin_visual" type="mesh" mesh="v_fastener_bin" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_00" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_01" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_02" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_03" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_04" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_05" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_06" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_07" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_08" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_09" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_10" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_11" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_12" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_13" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_14" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_15" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_16" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_17" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_18" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_19" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_20" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_21" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_22" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_23" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_24" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_25" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_26" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_27" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_28" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_29" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_30" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_31" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c32" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_32" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c33" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_33" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c34" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_34" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c35" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_35" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c36" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_36" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c37" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_37" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c38" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_38" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c39" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_39" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c40" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_40" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c41" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_41" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c42" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_42" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c43" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_43" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c44" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_44" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c45" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_45" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c46" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_46" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c47" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_47" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c48" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_48" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c49" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_49" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c50" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_50" pos="0 0 -0.023" />
+      <geom name="fastener_bin_c51" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_fastener_bin_51" pos="0 0 -0.023" />
+    </body>
+  </worldbody>
+</mujoco>

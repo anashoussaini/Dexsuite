@@ -1,0 +1,37 @@
+<mujoco model="contactbench_lightbulb_3_d90-t2p5">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_lightbulb_3_90mm_2.5_rev" file="visual/lightbulb_3_90mm_2.5_rev.stl" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_00" file="collision/lightbulb_3_90mm_2.5_rev/00.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_01" file="collision/lightbulb_3_90mm_2.5_rev/01.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_02" file="collision/lightbulb_3_90mm_2.5_rev/02.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_03" file="collision/lightbulb_3_90mm_2.5_rev/03.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_04" file="collision/lightbulb_3_90mm_2.5_rev/04.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_05" file="collision/lightbulb_3_90mm_2.5_rev/05.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_06" file="collision/lightbulb_3_90mm_2.5_rev/06.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_07" file="collision/lightbulb_3_90mm_2.5_rev/07.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_08" file="collision/lightbulb_3_90mm_2.5_rev/08.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_09" file="collision/lightbulb_3_90mm_2.5_rev/09.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_10" file="collision/lightbulb_3_90mm_2.5_rev/10.obj" />
+    <mesh name="c_lightbulb_3_90mm_2.5_rev_11" file="collision/lightbulb_3_90mm_2.5_rev/11.obj" />
+  </asset>
+  <worldbody>
+    <body name="lightbulb_3">
+      <freejoint name="lightbulb_3_free" />
+      <inertial pos="-7.237049e-06 1.702704e-06 0.01435514" mass="0.07777364" fullinertia="5.159403e-05 5.159385e-05 5.285401e-05 0 4.928033e-12 6.26725e-09" />
+      <geom name="lightbulb_3_90mm_2.5_rev_visual" type="mesh" mesh="v_lightbulb_3_90mm_2.5_rev" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_00" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_01" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_02" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_03" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_04" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_05" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_06" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_07" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_08" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_09" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_10" pos="-7.234573e-06 0 -0.0385" />
+      <geom name="lightbulb_3_90mm_2.5_rev_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_3_90mm_2.5_rev_11" pos="-7.234573e-06 0 -0.0385" />
+    </body>
+  </worldbody>
+</mujoco>

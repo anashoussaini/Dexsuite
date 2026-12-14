@@ -1,0 +1,140 @@
+<mujoco model="contactbench_utensil_bin_vertical_utensil_bin_vertical">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_utensil_bin_vertical" file="visual/utensil_bin_vertical.stl" />
+    <mesh name="c_utensil_bin_vertical_00" file="collision/utensil_bin_vertical/00.obj" />
+    <mesh name="c_utensil_bin_vertical_01" file="collision/utensil_bin_vertical/01.obj" />
+    <mesh name="c_utensil_bin_vertical_02" file="collision/utensil_bin_vertical/02.obj" />
+    <mesh name="c_utensil_bin_vertical_03" file="collision/utensil_bin_vertical/03.obj" />
+    <mesh name="c_utensil_bin_vertical_04" file="collision/utensil_bin_vertical/04.obj" />
+    <mesh name="c_utensil_bin_vertical_05" file="collision/utensil_bin_vertical/05.obj" />
+    <mesh name="c_utensil_bin_vertical_06" file="collision/utensil_bin_vertical/06.obj" />
+    <mesh name="c_utensil_bin_vertical_07" file="collision/utensil_bin_vertical/07.obj" />
+    <mesh name="c_utensil_bin_vertical_08" file="collision/utensil_bin_vertical/08.obj" />
+    <mesh name="c_utensil_bin_vertical_09" file="collision/utensil_bin_vertical/09.obj" />
+    <mesh name="c_utensil_bin_vertical_10" file="collision/utensil_bin_vertical/10.obj" />
+    <mesh name="c_utensil_bin_vertical_11" file="collision/utensil_bin_vertical/11.obj" />
+    <mesh name="c_utensil_bin_vertical_12" file="collision/utensil_bin_vertical/12.obj" />
+    <mesh name="c_utensil_bin_vertical_13" file="collision/utensil_bin_vertical/13.obj" />
+    <mesh name="c_utensil_bin_vertical_14" file="collision/utensil_bin_vertical/14.obj" />
+    <mesh name="c_utensil_bin_vertical_15" file="collision/utensil_bin_vertical/15.obj" />
+    <mesh name="c_utensil_bin_vertical_16" file="collision/utensil_bin_vertical/16.obj" />
+    <mesh name="c_utensil_bin_vertical_17" file="collision/utensil_bin_vertical/17.obj" />
+    <mesh name="c_utensil_bin_vertical_18" file="collision/utensil_bin_vertical/18.obj" />
+    <mesh name="c_utensil_bin_vertical_19" file="collision/utensil_bin_vertical/19.obj" />
+    <mesh name="c_utensil_bin_vertical_20" file="collision/utensil_bin_vertical/20.obj" />
+    <mesh name="c_utensil_bin_vertical_21" file="collision/utensil_bin_vertical/21.obj" />
+    <mesh name="c_utensil_bin_vertical_22" file="collision/utensil_bin_vertical/22.obj" />
+    <mesh name="c_utensil_bin_vertical_23" file="collision/utensil_bin_vertical/23.obj" />
+    <mesh name="c_utensil_bin_vertical_24" file="collision/utensil_bin_vertical/24.obj" />
+    <mesh name="c_utensil_bin_vertical_25" file="collision/utensil_bin_vertical/25.obj" />
+    <mesh name="c_utensil_bin_vertical_26" file="collision/utensil_bin_vertical/26.obj" />
+    <mesh name="c_utensil_bin_vertical_27" file="collision/utensil_bin_vertical/27.obj" />
+    <mesh name="c_utensil_bin_vertical_28" file="collision/utensil_bin_vertical/28.obj" />
+    <mesh name="c_utensil_bin_vertical_29" file="collision/utensil_bin_vertical/29.obj" />
+    <mesh name="c_utensil_bin_vertical_30" file="collision/utensil_bin_vertical/30.obj" />
+    <mesh name="c_utensil_bin_vertical_31" file="collision/utensil_bin_vertical/31.obj" />
+    <mesh name="c_utensil_bin_vertical_32" file="collision/utensil_bin_vertical/32.obj" />
+    <mesh name="c_utensil_bin_vertical_33" file="collision/utensil_bin_vertical/33.obj" />
+    <mesh name="c_utensil_bin_vertical_34" file="collision/utensil_bin_vertical/34.obj" />
+    <mesh name="c_utensil_bin_vertical_35" file="collision/utensil_bin_vertical/35.obj" />
+    <mesh name="c_utensil_bin_vertical_36" file="collision/utensil_bin_vertical/36.obj" />
+    <mesh name="c_utensil_bin_vertical_37" file="collision/utensil_bin_vertical/37.obj" />
+    <mesh name="c_utensil_bin_vertical_38" file="collision/utensil_bin_vertical/38.obj" />
+    <mesh name="c_utensil_bin_vertical_39" file="collision/utensil_bin_vertical/39.obj" />
+    <mesh name="c_utensil_bin_vertical_40" file="collision/utensil_bin_vertical/40.obj" />
+    <mesh name="c_utensil_bin_vertical_41" file="collision/utensil_bin_vertical/41.obj" />
+    <mesh name="c_utensil_bin_vertical_42" file="collision/utensil_bin_vertical/42.obj" />
+    <mesh name="c_utensil_bin_vertical_43" file="collision/utensil_bin_vertical/43.obj" />
+    <mesh name="c_utensil_bin_vertical_44" file="collision/utensil_bin_vertical/44.obj" />
+    <mesh name="c_utensil_bin_vertical_45" file="collision/utensil_bin_vertical/45.obj" />
+    <mesh name="c_utensil_bin_vertical_46" file="collision/utensil_bin_vertical/46.obj" />
+    <mesh name="c_utensil_bin_vertical_47" file="collision/utensil_bin_vertical/47.obj" />
+    <mesh name="c_utensil_bin_vertical_48" file="collision/utensil_bin_vertical/48.obj" />
+    <mesh name="c_utensil_bin_vertical_49" file="collision/utensil_bin_vertical/49.obj" />
+    <mesh name="c_utensil_bin_vertical_50" file="collision/utensil_bin_vertical/50.obj" />
+    <mesh name="c_utensil_bin_vertical_51" file="collision/utensil_bin_vertical/51.obj" />
+    <mesh name="c_utensil_bin_vertical_52" file="collision/utensil_bin_vertical/52.obj" />
+    <mesh name="c_utensil_bin_vertical_53" file="collision/utensil_bin_vertical/53.obj" />
+    <mesh name="c_utensil_bin_vertical_54" file="collision/utensil_bin_vertical/54.obj" />
+    <mesh name="c_utensil_bin_vertical_55" file="collision/utensil_bin_vertical/55.obj" />
+    <mesh name="c_utensil_bin_vertical_56" file="collision/utensil_bin_vertical/56.obj" />
+    <mesh name="c_utensil_bin_vertical_57" file="collision/utensil_bin_vertical/57.obj" />
+    <mesh name="c_utensil_bin_vertical_58" file="collision/utensil_bin_vertical/58.obj" />
+    <mesh name="c_utensil_bin_vertical_59" file="collision/utensil_bin_vertical/59.obj" />
+    <mesh name="c_utensil_bin_vertical_60" file="collision/utensil_bin_vertical/60.obj" />
+    <mesh name="c_utensil_bin_vertical_61" file="collision/utensil_bin_vertical/61.obj" />
+    <mesh name="c_utensil_bin_vertical_62" file="collision/utensil_bin_vertical/62.obj" />
+    <mesh name="c_utensil_bin_vertical_63" file="collision/utensil_bin_vertical/63.obj" />
+  </asset>
+  <worldbody>
+    <body name="utensil_bin_vertical">
+      <inertial pos="-1.332597e-08 -3.715405e-08 -0.005470619" mass="0.03620755" fullinertia="4.823387e-05 4.057563e-05 2.705323e-05 1.2206e-11 -4.973667e-12 -2.47631e-11" />
+      <geom name="utensil_bin_vertical_visual" type="mesh" mesh="v_utensil_bin_vertical" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_00" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_01" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_02" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_03" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_04" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_05" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_06" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_07" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_08" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_09" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_10" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_11" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_12" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_13" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_14" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_15" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_16" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_17" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_18" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_19" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_20" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_21" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_22" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_23" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_24" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_25" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_26" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_27" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_28" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_29" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_30" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_31" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c32" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_32" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c33" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_33" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c34" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_34" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c35" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_35" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c36" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_36" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c37" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_37" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c38" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_38" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c39" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_39" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c40" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_40" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c41" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_41" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c42" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_42" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c43" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_43" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c44" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_44" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c45" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_45" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c46" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_46" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c47" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_47" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c48" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_48" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c49" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_49" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c50" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_50" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c51" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_51" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c52" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_52" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c53" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_53" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c54" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_54" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c55" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_55" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c56" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_56" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c57" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_57" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c58" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_58" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c59" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_59" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c60" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_60" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c61" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_61" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c62" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_62" pos="0 0 -0.046" />
+      <geom name="utensil_bin_vertical_c63" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_utensil_bin_vertical_63" pos="0 0 -0.046" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,21 @@
+<mujoco model="contactbench_allen_key_allen_key">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_allen_key" file="visual/allen_key.stl" />
+    <mesh name="c_allen_key_00" file="collision/allen_key/00.obj" />
+    <mesh name="c_allen_key_01" file="collision/allen_key/01.obj" />
+    <mesh name="c_allen_key_02" file="collision/allen_key/02.obj" />
+    <mesh name="c_allen_key_03" file="collision/allen_key/03.obj" />
+  </asset>
+  <worldbody>
+    <body name="allen_key">
+      <freejoint name="allen_key_free" />
+      <inertial pos="0.007594747 -0.008275574 0" mass="0.001927388" fullinertia="1.200818e-07 8.957461e-07 1.007942e-06 -1.921156e-07 0 0" />
+      <geom name="allen_key_visual" type="mesh" mesh="v_allen_key" contype="0" conaffinity="0" group="2" rgba="0.1764706 0.1764706 0.1764706 1" pos="0.00125 0.0005 0" />
+      <geom name="allen_key_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_allen_key_00" pos="0.00125 0.0005 0" />
+      <geom name="allen_key_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_allen_key_01" pos="0.00125 0.0005 0" />
+      <geom name="allen_key_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_allen_key_02" pos="0.00125 0.0005 0" />
+      <geom name="allen_key_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_allen_key_03" pos="0.00125 0.0005 0" />
+    </body>
+  </worldbody>
+</mujoco>

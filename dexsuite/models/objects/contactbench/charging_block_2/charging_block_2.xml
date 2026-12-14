@@ -1,0 +1,25 @@
+<mujoco model="contactbench_charging_block_2_charging_block_2">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_charging_block_2" file="visual/charging_block_2.stl" />
+    <mesh name="c_charging_block_2_custom_00" file="collision/charging_block_2_custom/00.obj" />
+    <mesh name="c_charging_block_2_custom_01" file="collision/charging_block_2_custom/01.obj" />
+    <mesh name="c_charging_block_2_custom_02" file="collision/charging_block_2_custom/02.obj" />
+    <mesh name="c_charging_block_2_custom_03" file="collision/charging_block_2_custom/03.obj" />
+    <mesh name="c_charging_block_2_custom_04" file="collision/charging_block_2_custom/04.obj" />
+    <mesh name="c_charging_block_2_custom_05" file="collision/charging_block_2_custom/05.obj" />
+  </asset>
+  <worldbody>
+    <body name="charging_block_2">
+      <freejoint name="charging_block_2_free" />
+      <inertial pos="-0.0008943651 -3.127954e-09 -0.001532941" mass="0.007410337" fullinertia="5.726734e-07 1.160828e-06 1.212742e-06 0 -2.537941e-08 -1.286339e-12" />
+      <geom name="charging_block_2_visual" type="mesh" mesh="v_charging_block_2" contype="0" conaffinity="0" group="2" rgba="0.1764706 0.1764706 0.1764706 1" pos="-0.002 0 -0.0025" />
+      <geom name="charging_block_2_prong0_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_2_custom_00" pos="-0.002 0 -0.0025" />
+      <geom name="charging_block_2_prong1_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_2_custom_01" pos="-0.002 0 -0.0025" />
+      <geom name="charging_block_2_prong2_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_2_custom_02" pos="-0.002 0 -0.0025" />
+      <geom name="charging_block_2_body_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_2_custom_03" pos="-0.002 0 -0.0025" />
+      <geom name="charging_block_2_body_01" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_2_custom_04" pos="-0.002 0 -0.0025" />
+      <geom name="charging_block_2_body_02" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_2_custom_05" pos="-0.002 0 -0.0025" />
+    </body>
+  </worldbody>
+</mujoco>

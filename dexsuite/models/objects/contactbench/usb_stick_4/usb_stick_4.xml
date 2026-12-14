@@ -1,0 +1,58 @@
+<mujoco model="contactbench_usb_stick_4_usb_stick_4">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_usb_4" file="visual/usb_4.stl" />
+    <mesh name="c_usb_4_custom_00" file="collision/usb_4_custom/00.obj" />
+    <mesh name="c_usb_4_custom_01" file="collision/usb_4_custom/01.obj" />
+    <mesh name="c_usb_4_custom_02" file="collision/usb_4_custom/02.obj" />
+    <mesh name="c_usb_4_custom_03" file="collision/usb_4_custom/03.obj" />
+    <mesh name="c_usb_4_custom_04" file="collision/usb_4_custom/04.obj" />
+    <mesh name="c_usb_4_custom_05" file="collision/usb_4_custom/05.obj" />
+    <mesh name="c_usb_4_custom_07" file="collision/usb_4_custom/07.obj" />
+    <mesh name="c_usb_4_custom_08" file="collision/usb_4_custom/08.obj" />
+    <mesh name="c_usb_4_custom_09" file="collision/usb_4_custom/09.obj" />
+    <mesh name="c_usb_4_custom_10" file="collision/usb_4_custom/10.obj" />
+    <mesh name="c_usb_4_custom_11" file="collision/usb_4_custom/11.obj" />
+    <mesh name="c_usb_4_custom_12" file="collision/usb_4_custom/12.obj" />
+    <mesh name="c_usb_4_custom_13" file="collision/usb_4_custom/13.obj" />
+    <mesh name="c_usb_4_custom_14" file="collision/usb_4_custom/14.obj" />
+    <mesh name="c_usb_4_custom_15" file="collision/usb_4_custom/15.obj" />
+    <mesh name="c_usb_4_custom_16" file="collision/usb_4_custom/16.obj" />
+    <mesh name="c_usb_4_custom_17" file="collision/usb_4_custom/17.obj" />
+    <mesh name="c_usb_4_custom_18" file="collision/usb_4_custom/18.obj" />
+    <mesh name="c_usb_4_custom_19" file="collision/usb_4_custom/19.obj" />
+    <mesh name="c_usb_4_custom_20" file="collision/usb_4_custom/20.obj" />
+    <mesh name="c_usb_4_custom_21" file="collision/usb_4_custom/21.obj" />
+    <mesh name="c_usb_4_custom_22" file="collision/usb_4_custom/22.obj" />
+  </asset>
+  <worldbody>
+    <body name="usb_stick_4">
+      <freejoint name="usb_stick_4_free" />
+      <inertial pos="0.0008198813 0 -0.0001266733" mass="0.001755707" fullinertia="2.716346e-08 1.729705e-07 1.924241e-07 0 2.763617e-09 0" />
+      <geom name="usb_4_visual" type="mesh" mesh="v_usb_4" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_plug_thick_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_00" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_plug_thin_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_01" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_plug_side_neg0_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_02" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_plug_side_pos0_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_03" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_plug_side_neg1_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_04" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_plug_side_pos1_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_05" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.007871649 0.006 0.0025" pos="-0.0006254999 0 4.768372e-11" />
+      <geom name="usb_4_body_01" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_07" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_02" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_08" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_03" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_09" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_04" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_10" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_05" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_11" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_06" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_12" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_07" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_13" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_08" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_14" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_09" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_15" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_10" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_16" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_11" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_17" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_12" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_18" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_13" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_19" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_14" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_20" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_15" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_21" pos="0.001246149 0 -0.0003" />
+      <geom name="usb_4_body_16" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_4_custom_22" pos="0.001246149 0 -0.0003" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -27,6 +27,7 @@ build/
 dist/
 dist*/
 *.whl
+dexsuite/models/objects/contactbench/.manifest.lock
 *.tar.gz
 .pytest_cache/
 pick_place/
@@ -52,3 +53,5 @@ dexsuite_builder_spec.json
 collected_dataset/
 datasets/
 .codex
+# expert verdicts, probe results and renders
+outputs/

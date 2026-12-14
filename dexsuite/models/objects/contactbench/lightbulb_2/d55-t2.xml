@@ -1,0 +1,23 @@
+<mujoco model="contactbench_lightbulb_2_d55-t2">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_lightbulb_2_55mm_2_rev" file="visual/lightbulb_2_55mm_2_rev.stl" />
+    <mesh name="c_lightbulb_2_55mm_2_rev_00" file="collision/lightbulb_2_55mm_2_rev/00.obj" />
+    <mesh name="c_lightbulb_2_55mm_2_rev_01" file="collision/lightbulb_2_55mm_2_rev/01.obj" />
+    <mesh name="c_lightbulb_2_55mm_2_rev_02" file="collision/lightbulb_2_55mm_2_rev/02.obj" />
+    <mesh name="c_lightbulb_2_55mm_2_rev_03" file="collision/lightbulb_2_55mm_2_rev/03.obj" />
+    <mesh name="c_lightbulb_2_55mm_2_rev_04" file="collision/lightbulb_2_55mm_2_rev/04.obj" />
+  </asset>
+  <worldbody>
+    <body name="lightbulb_2">
+      <freejoint name="lightbulb_2_free" />
+      <inertial pos="-2.83051e-07 -7.207488e-06 -0.0006201423" mass="0.04998385" fullinertia="3.385197e-05 3.385179e-05 1.426155e-05 0 -6.491245e-10 6.393475e-10" />
+      <geom name="lightbulb_2_55mm_2_rev_visual" type="mesh" mesh="v_lightbulb_2_55mm_2_rev" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0 -7.210732e-06 -0.05206809" />
+      <geom name="lightbulb_2_55mm_2_rev_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_55mm_2_rev_00" pos="0 -7.210732e-06 -0.05206809" />
+      <geom name="lightbulb_2_55mm_2_rev_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_55mm_2_rev_01" pos="0 -7.210732e-06 -0.05206809" />
+      <geom name="lightbulb_2_55mm_2_rev_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_55mm_2_rev_02" pos="0 -7.210732e-06 -0.05206809" />
+      <geom name="lightbulb_2_55mm_2_rev_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_55mm_2_rev_03" pos="0 -7.210732e-06 -0.05206809" />
+      <geom name="lightbulb_2_55mm_2_rev_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_55mm_2_rev_04" pos="0 -7.210732e-06 -0.05206809" />
+    </body>
+  </worldbody>
+</mujoco>

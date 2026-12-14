@@ -1,0 +1,33 @@
+<mujoco model="contactbench_lightbulb_2_d45-t4">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_lightbulb_2_45mm_4_rev" file="visual/lightbulb_2_45mm_4_rev.stl" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_00" file="collision/lightbulb_2_45mm_4_rev/00.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_01" file="collision/lightbulb_2_45mm_4_rev/01.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_02" file="collision/lightbulb_2_45mm_4_rev/02.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_03" file="collision/lightbulb_2_45mm_4_rev/03.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_04" file="collision/lightbulb_2_45mm_4_rev/04.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_05" file="collision/lightbulb_2_45mm_4_rev/05.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_06" file="collision/lightbulb_2_45mm_4_rev/06.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_07" file="collision/lightbulb_2_45mm_4_rev/07.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_08" file="collision/lightbulb_2_45mm_4_rev/08.obj" />
+    <mesh name="c_lightbulb_2_45mm_4_rev_09" file="collision/lightbulb_2_45mm_4_rev/09.obj" />
+  </asset>
+  <worldbody>
+    <body name="lightbulb_2">
+      <freejoint name="lightbulb_2_free" />
+      <inertial pos="-5.026282e-07 5.136587e-09 -0.002815733" mass="0.03676993" fullinertia="2.471387e-05 2.471365e-05 7.051157e-06 0 -6.659391e-10 6.729759e-10" />
+      <geom name="lightbulb_2_45mm_4_rev_visual" type="mesh" mesh="v_lightbulb_2_45mm_4_rev" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_00" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_01" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_02" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_03" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_04" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_05" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_06" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_07" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_08" pos="0 0 -0.05196722" />
+      <geom name="lightbulb_2_45mm_4_rev_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lightbulb_2_45mm_4_rev_09" pos="0 0 -0.05196722" />
+    </body>
+  </worldbody>
+</mujoco>

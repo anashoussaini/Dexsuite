@@ -1,0 +1,33 @@
+<mujoco model="contactbench_ethernet_plug_and_slot_plug">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_ethernet_plug_body" file="visual/ethernet_plug_body.stl" />
+    <mesh name="c_ethernet_plug_nose" file="collision/ethernet_plug/nose.obj" />
+    <mesh name="c_ethernet_plug_rear" file="collision/ethernet_plug/rear.obj" />
+    <mesh name="c_ethernet_plug_tail" file="collision/ethernet_plug/tail.obj" />
+    <mesh name="c_ethernet_plug_root" file="collision/ethernet_plug/root.obj" />
+    <mesh name="v_ethernet_plug_tab" file="visual/ethernet_plug_tab.stl" />
+    <mesh name="c_ethernet_plug_tab_ear_left" file="collision/ethernet_plug/tab_ear_left.obj" />
+    <mesh name="c_ethernet_plug_tab_ear_right" file="collision/ethernet_plug/tab_ear_right.obj" />
+    <mesh name="c_ethernet_plug_tab_centre" file="collision/ethernet_plug/tab_centre.obj" />
+  </asset>
+  <worldbody>
+    <body name="plug">
+      <freejoint name="plug_free" />
+      <inertial pos="5.248273e-10 -0.002968272 0.0005308235" mass="0.015" fullinertia="1.036067e-06 2.099811e-07 1.108774e-06 0 0 2.658574e-08" />
+      <geom name="ethernet_plug_body_visual" type="mesh" mesh="v_ethernet_plug_body" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0.015 -0.03975 -0.0143505" />
+      <geom name="plug_nose" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_plug_nose" pos="0.015 -0.03975 -0.0143505" contype="2" conaffinity="3" />
+      <geom name="plug_rear" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_plug_rear" pos="0.015 -0.03975 -0.0143505" contype="2" conaffinity="3" />
+      <geom name="plug_tail" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_plug_tail" pos="0.015 -0.03975 -0.0143505" contype="2" conaffinity="3" />
+      <geom name="plug_root" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_plug_root" pos="0.015 -0.03975 -0.0143505" contype="2" conaffinity="3" />
+      <body name="plug_tab" pos="0 -0.01374698 0.004719268">
+        <joint name="tab" type="hinge" axis="-1 0 0" range="-0.1 0.3459" stiffness="0.72" damping="0.00301893" armature="1.15042e-05" solimplimit="0.99 0.99 0.001 0.5 2" />
+        <inertial pos="0 0.007167662 0.002607701" mass="0.0001905874" fullinertia="4.679474e-09 2.032878e-09 5.593791e-09 0 0 -1.493465e-09" />
+        <geom name="ethernet_plug_tab_visual" type="mesh" mesh="v_ethernet_plug_tab" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0.015 -0.02600302 -0.01906977" />
+        <geom name="tab_ear_left" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_plug_tab_ear_left" pos="0.015 -0.02600302 -0.01906977" solref="0.004 3" contype="4" conaffinity="5" />
+        <geom name="tab_ear_right" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_plug_tab_ear_right" pos="0.015 -0.02600302 -0.01906977" solref="0.004 3" contype="4" conaffinity="5" />
+        <geom name="tab_centre" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_plug_tab_centre" pos="0.015 -0.02600302 -0.01906977" solref="0.004 3" contype="4" conaffinity="5" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,188 @@
+<mujoco model="contactbench_dial_flat">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_dial_bottom" file="visual/dial_bottom.stl" />
+    <mesh name="c_dial_bottom_00" file="collision/dial_bottom/00.obj" />
+    <mesh name="c_dial_bottom_01" file="collision/dial_bottom/01.obj" />
+    <mesh name="c_dial_bottom_02" file="collision/dial_bottom/02.obj" />
+    <mesh name="c_dial_bottom_03" file="collision/dial_bottom/03.obj" />
+    <mesh name="c_dial_bottom_04" file="collision/dial_bottom/04.obj" />
+    <mesh name="c_dial_bottom_05" file="collision/dial_bottom/05.obj" />
+    <mesh name="c_dial_bottom_06" file="collision/dial_bottom/06.obj" />
+    <mesh name="c_dial_bottom_07" file="collision/dial_bottom/07.obj" />
+    <mesh name="c_dial_bottom_08" file="collision/dial_bottom/08.obj" />
+    <mesh name="c_dial_bottom_09" file="collision/dial_bottom/09.obj" />
+    <mesh name="c_dial_bottom_10" file="collision/dial_bottom/10.obj" />
+    <mesh name="c_dial_bottom_11" file="collision/dial_bottom/11.obj" />
+    <mesh name="c_dial_bottom_12" file="collision/dial_bottom/12.obj" />
+    <mesh name="c_dial_bottom_13" file="collision/dial_bottom/13.obj" />
+    <mesh name="c_dial_bottom_14" file="collision/dial_bottom/14.obj" />
+    <mesh name="c_dial_bottom_15" file="collision/dial_bottom/15.obj" />
+    <mesh name="c_dial_bottom_16" file="collision/dial_bottom/16.obj" />
+    <mesh name="c_dial_bottom_17" file="collision/dial_bottom/17.obj" />
+    <mesh name="c_dial_bottom_18" file="collision/dial_bottom/18.obj" />
+    <mesh name="c_dial_bottom_19" file="collision/dial_bottom/19.obj" />
+    <mesh name="c_dial_bottom_20" file="collision/dial_bottom/20.obj" />
+    <mesh name="c_dial_bottom_21" file="collision/dial_bottom/21.obj" />
+    <mesh name="c_dial_bottom_22" file="collision/dial_bottom/22.obj" />
+    <mesh name="c_dial_bottom_23" file="collision/dial_bottom/23.obj" />
+    <mesh name="c_dial_bottom_24" file="collision/dial_bottom/24.obj" />
+    <mesh name="c_dial_bottom_25" file="collision/dial_bottom/25.obj" />
+    <mesh name="c_dial_bottom_26" file="collision/dial_bottom/26.obj" />
+    <mesh name="c_dial_bottom_27" file="collision/dial_bottom/27.obj" />
+    <mesh name="c_dial_bottom_28" file="collision/dial_bottom/28.obj" />
+    <mesh name="c_dial_bottom_29" file="collision/dial_bottom/29.obj" />
+    <mesh name="c_dial_bottom_30" file="collision/dial_bottom/30.obj" />
+    <mesh name="c_dial_bottom_31" file="collision/dial_bottom/31.obj" />
+    <mesh name="v_dial_top" file="visual/dial_top.stl" />
+    <mesh name="c_dial_top_00" file="collision/dial_top/00.obj" />
+    <mesh name="c_dial_top_01" file="collision/dial_top/01.obj" />
+    <mesh name="c_dial_top_02" file="collision/dial_top/02.obj" />
+    <mesh name="c_dial_top_03" file="collision/dial_top/03.obj" />
+    <mesh name="c_dial_top_04" file="collision/dial_top/04.obj" />
+    <mesh name="c_dial_top_05" file="collision/dial_top/05.obj" />
+    <mesh name="c_dial_top_06" file="collision/dial_top/06.obj" />
+    <mesh name="c_dial_top_07" file="collision/dial_top/07.obj" />
+    <mesh name="c_dial_top_08" file="collision/dial_top/08.obj" />
+    <mesh name="c_dial_top_09" file="collision/dial_top/09.obj" />
+    <mesh name="c_dial_top_10" file="collision/dial_top/10.obj" />
+    <mesh name="c_dial_top_11" file="collision/dial_top/11.obj" />
+    <mesh name="c_dial_top_12" file="collision/dial_top/12.obj" />
+    <mesh name="c_dial_top_13" file="collision/dial_top/13.obj" />
+    <mesh name="c_dial_top_14" file="collision/dial_top/14.obj" />
+    <mesh name="c_dial_top_15" file="collision/dial_top/15.obj" />
+    <mesh name="c_dial_top_16" file="collision/dial_top/16.obj" />
+    <mesh name="c_dial_top_17" file="collision/dial_top/17.obj" />
+    <mesh name="c_dial_top_18" file="collision/dial_top/18.obj" />
+    <mesh name="c_dial_top_19" file="collision/dial_top/19.obj" />
+    <mesh name="c_dial_top_20" file="collision/dial_top/20.obj" />
+    <mesh name="c_dial_top_21" file="collision/dial_top/21.obj" />
+    <mesh name="c_dial_top_22" file="collision/dial_top/22.obj" />
+    <mesh name="c_dial_top_23" file="collision/dial_top/23.obj" />
+    <mesh name="c_dial_top_24" file="collision/dial_top/24.obj" />
+    <mesh name="c_dial_top_25" file="collision/dial_top/25.obj" />
+    <mesh name="c_dial_top_26" file="collision/dial_top/26.obj" />
+    <mesh name="c_dial_top_27" file="collision/dial_top/27.obj" />
+    <mesh name="c_dial_top_28" file="collision/dial_top/28.obj" />
+    <mesh name="c_dial_top_29" file="collision/dial_top/29.obj" />
+    <mesh name="c_dial_top_30" file="collision/dial_top/30.obj" />
+    <mesh name="c_dial_top_31" file="collision/dial_top/31.obj" />
+    <mesh name="v_dial_grid" file="visual/dial_grid.stl" />
+    <mesh name="v_dial_spring" file="visual/dial_spring.stl" />
+    <mesh name="v_dial_knob_flat" file="visual/dial_knob_flat.stl" />
+    <mesh name="v_dial_arrow" file="visual/dial_arrow.stl" />
+    <mesh name="c_dial_knob_flat_grip_00" file="collision/dial_knob_flat_grip/00.obj" />
+    <mesh name="c_dial_knob_flat_grip_01" file="collision/dial_knob_flat_grip/01.obj" />
+  </asset>
+  <worldbody>
+    <body name="housing">
+      <geom name="dial_bottom_visual" type="mesh" mesh="v_dial_bottom" contype="0" conaffinity="0" group="2" rgba="0 0 0 1" />
+      <geom name="dial_bottom_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_00" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_01" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_02" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_03" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_04" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_05" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_06" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_07" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_08" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_09" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_10" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_11" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_12" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_13" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_14" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_15" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_16" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_17" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_18" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_19" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_20" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_21" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_22" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_23" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_24" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_25" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_26" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_27" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_28" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_29" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_30" contype="2" conaffinity="3" />
+      <geom name="dial_bottom_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_bottom_31" contype="2" conaffinity="3" />
+      <geom name="dial_top_visual" type="mesh" mesh="v_dial_top" contype="0" conaffinity="0" group="2" rgba="0 0 0 1" />
+      <geom name="dial_top_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_00" contype="2" conaffinity="3" />
+      <geom name="dial_top_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_01" contype="2" conaffinity="3" />
+      <geom name="dial_top_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_02" contype="2" conaffinity="3" />
+      <geom name="dial_top_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_03" contype="2" conaffinity="3" />
+      <geom name="dial_top_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_04" contype="2" conaffinity="3" />
+      <geom name="dial_top_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_05" contype="2" conaffinity="3" />
+      <geom name="dial_top_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_06" contype="2" conaffinity="3" />
+      <geom name="dial_top_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_07" contype="2" conaffinity="3" />
+      <geom name="dial_top_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_08" contype="2" conaffinity="3" />
+      <geom name="dial_top_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_09" contype="2" conaffinity="3" />
+      <geom name="dial_top_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_10" contype="2" conaffinity="3" />
+      <geom name="dial_top_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_11" contype="2" conaffinity="3" />
+      <geom name="dial_top_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_12" contype="2" conaffinity="3" />
+      <geom name="dial_top_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_13" contype="2" conaffinity="3" />
+      <geom name="dial_top_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_14" contype="2" conaffinity="3" />
+      <geom name="dial_top_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_15" contype="2" conaffinity="3" />
+      <geom name="dial_top_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_16" contype="2" conaffinity="3" />
+      <geom name="dial_top_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_17" contype="2" conaffinity="3" />
+      <geom name="dial_top_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_18" contype="2" conaffinity="3" />
+      <geom name="dial_top_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_19" contype="2" conaffinity="3" />
+      <geom name="dial_top_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_20" contype="2" conaffinity="3" />
+      <geom name="dial_top_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_21" contype="2" conaffinity="3" />
+      <geom name="dial_top_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_22" contype="2" conaffinity="3" />
+      <geom name="dial_top_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_23" contype="2" conaffinity="3" />
+      <geom name="dial_top_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_24" contype="2" conaffinity="3" />
+      <geom name="dial_top_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_25" contype="2" conaffinity="3" />
+      <geom name="dial_top_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_26" contype="2" conaffinity="3" />
+      <geom name="dial_top_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_27" contype="2" conaffinity="3" />
+      <geom name="dial_top_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_28" contype="2" conaffinity="3" />
+      <geom name="dial_top_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_29" contype="2" conaffinity="3" />
+      <geom name="dial_top_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_30" contype="2" conaffinity="3" />
+      <geom name="dial_top_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_top_31" contype="2" conaffinity="3" />
+      <geom name="dial_grid_visual" type="mesh" mesh="v_dial_grid" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+      <geom name="dial_spring_visual" type="mesh" mesh="v_dial_spring" contype="0" conaffinity="0" group="2" rgba="0 0 0 1" />
+    </body>
+    <body name="knob">
+      <inertial pos="7.681022e-06 -6.415942e-06 0.02684431" mass="0.01511315" fullinertia="3.058435e-06 3.717065e-06 3.202567e-06 2.278613e-12 -1.261656e-09 7.712026e-10" />
+      <joint name="knob" type="hinge" axis="0 0 1" damping="0.0002" armature="0.0001" />
+      <geom name="dial_knob_flat_visual" type="mesh" mesh="v_dial_knob_flat" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+      <geom name="dial_arrow_visual" type="mesh" mesh="v_dial_arrow" contype="0" conaffinity="0" group="2" rgba="0.7843137 0.7843137 0.7843137 1" />
+      <geom name="grip_hull_0" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_knob_flat_grip_00" contype="4" conaffinity="509" />
+      <geom name="grip_hull_1" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_dial_knob_flat_grip_01" contype="4" conaffinity="509" />
+      <geom name="hub" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" pos="0 0 0.01425" type="ellipsoid" size="0.016 0.016 0.00425" contype="4" conaffinity="509" />
+    </body>
+    <body name="pad_0" pos="-0.0006495191 -0.000375 0">
+      <joint name="pad_0" type="slide" axis="-0.8660254 -0.5 0" range="-0.00105 0.00125" stiffness="29000" damping="70.79" armature="0" solimplimit="0.99 0.99 0.001 0.5 2" />
+      <inertial pos="-0.01439767 -0.0083125 0.0135" mass="0.27" diaginertia="1e-5 1e-5 1e-5" />
+      <geom name="pad_0" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001375 0.00794 0.005" pos="-0.01439767 -0.0083125 0.0135" quat="0.258819 0 0 -0.9659258" contype="8" conaffinity="13" />
+    </body>
+    <body name="pad_1" pos="0 -0.00075 0">
+      <joint name="pad_1" type="slide" axis="0 -1 0" range="-0.00105 0.00125" stiffness="29000" damping="70.79" armature="0" solimplimit="0.99 0.99 0.001 0.5 2" />
+      <inertial pos="0 -0.016625 0.0135" mass="0.27" diaginertia="1e-5 1e-5 1e-5" />
+      <geom name="pad_1" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001375 0.00794 0.005" pos="0 -0.016625 0.0135" quat="0.7071068 0 0 -0.7071068" contype="16" conaffinity="21" />
+    </body>
+    <body name="pad_2" pos="0.0006495191 -0.000375 0">
+      <joint name="pad_2" type="slide" axis="0.8660254 -0.5 0" range="-0.00105 0.00125" stiffness="29000" damping="70.79" armature="0" solimplimit="0.99 0.99 0.001 0.5 2" />
+      <inertial pos="0.01439767 -0.0083125 0.0135" mass="0.27" diaginertia="1e-5 1e-5 1e-5" />
+      <geom name="pad_2" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001375 0.00794 0.005" pos="0.01439767 -0.0083125 0.0135" quat="0.9659258 0 0 -0.258819" contype="32" conaffinity="37" />
+    </body>
+    <body name="pad_3" pos="0.0006495191 0.000375 0">
+      <joint name="pad_3" type="slide" axis="0.8660254 0.5 0" range="-0.00105 0.00125" stiffness="29000" damping="70.79" armature="0" solimplimit="0.99 0.99 0.001 0.5 2" />
+      <inertial pos="0.01439767 0.0083125 0.0135" mass="0.27" diaginertia="1e-5 1e-5 1e-5" />
+      <geom name="pad_3" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001375 0.00794 0.005" pos="0.01439767 0.0083125 0.0135" quat="0.9659258 0 0 0.258819" contype="64" conaffinity="69" />
+    </body>
+    <body name="pad_4" pos="0 0.00075 0">
+      <joint name="pad_4" type="slide" axis="0 1 0" range="-0.00105 0.00125" stiffness="29000" damping="70.79" armature="0" solimplimit="0.99 0.99 0.001 0.5 2" />
+      <inertial pos="0 0.016625 0.0135" mass="0.27" diaginertia="1e-5 1e-5 1e-5" />
+      <geom name="pad_4" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001375 0.00794 0.005" pos="0 0.016625 0.0135" quat="0.7071068 0 0 0.7071068" contype="128" conaffinity="133" />
+    </body>
+    <body name="pad_5" pos="-0.0006495191 0.000375 0">
+      <joint name="pad_5" type="slide" axis="-0.8660254 0.5 0" range="-0.00105 0.00125" stiffness="29000" damping="70.79" armature="0" solimplimit="0.99 0.99 0.001 0.5 2" />
+      <inertial pos="-0.01439767 0.0083125 0.0135" mass="0.27" diaginertia="1e-5 1e-5 1e-5" />
+      <geom name="pad_5" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001375 0.00794 0.005" pos="-0.01439767 0.0083125 0.0135" quat="0.258819 0 0 0.9659258" contype="256" conaffinity="261" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,17 @@
+<mujoco model="contactbench_knife_knife">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_knife" file="visual/knife.stl" />
+    <mesh name="c_knife_00" file="collision/knife/00.obj" />
+    <mesh name="c_knife_01" file="collision/knife/01.obj" />
+  </asset>
+  <worldbody>
+    <body name="knife">
+      <freejoint name="knife_free" />
+      <inertial pos="-0.005106527 -3.600598e-06 0.003284177" mass="0.006001805" fullinertia="8.08282e-08 1.822258e-05 1.815398e-05 1.543362e-09 2.392427e-07 -1.039165e-10" />
+      <geom name="knife_visual" type="mesh" mesh="v_knife" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0.003452675 -0.0002859836 0.008744949" />
+      <geom name="knife_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_knife_00" pos="0.003452675 -0.0002859836 0.008744949" />
+      <geom name="knife_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_knife_01" pos="0.003452675 -0.0002859836 0.008744949" />
+    </body>
+  </worldbody>
+</mujoco>

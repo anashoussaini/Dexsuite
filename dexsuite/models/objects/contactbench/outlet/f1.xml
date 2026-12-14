@@ -1,0 +1,76 @@
+<mujoco model="contactbench_outlet_f1">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_outlet_shell" file="visual/outlet_shell.stl" />
+    <mesh name="v_outlet_spring_1mm_indent" file="visual/outlet_spring_1mm_indent.stl" />
+    <mesh name="c_outlet_shell_ground_hole_wedge_0" file="collision/outlet_shell/ground_hole_wedge_0.obj" />
+    <mesh name="c_outlet_shell_ground_hole_wedge_1" file="collision/outlet_shell/ground_hole_wedge_1.obj" />
+    <mesh name="c_outlet_shell_ground_hole_wedge_2" file="collision/outlet_shell/ground_hole_wedge_2.obj" />
+    <mesh name="c_outlet_shell_ground_hole_wedge_3" file="collision/outlet_shell/ground_hole_wedge_3.obj" />
+    <mesh name="c_outlet_shell_ground_hole_wedge_4" file="collision/outlet_shell/ground_hole_wedge_4.obj" />
+    <mesh name="c_outlet_shell_ground_hole_wedge_5" file="collision/outlet_shell/ground_hole_wedge_5.obj" />
+    <mesh name="c_outlet_shell_ground_hole_wedge_6" file="collision/outlet_shell/ground_hole_wedge_6.obj" />
+    <mesh name="c_outlet_shell_ground_hole_wedge_7" file="collision/outlet_shell/ground_hole_wedge_7.obj" />
+    <mesh name="c_outlet_shell_plate_0_1" file="collision/outlet_shell/plate_0_1.obj" />
+    <mesh name="c_outlet_shell_plate_1_0" file="collision/outlet_shell/plate_1_0.obj" />
+    <mesh name="c_outlet_shell_plate_1_1" file="collision/outlet_shell/plate_1_1.obj" />
+    <mesh name="c_outlet_shell_plate_2_1" file="collision/outlet_shell/plate_2_1.obj" />
+    <mesh name="c_outlet_shell_plate_2_2" file="collision/outlet_shell/plate_2_2.obj" />
+    <mesh name="c_outlet_shell_plate_2_3" file="collision/outlet_shell/plate_2_3.obj" />
+    <mesh name="c_outlet_shell_plate_3_0" file="collision/outlet_shell/plate_3_0.obj" />
+    <mesh name="c_outlet_shell_plate_3_1" file="collision/outlet_shell/plate_3_1.obj" />
+    <mesh name="c_outlet_shell_plate_4_1" file="collision/outlet_shell/plate_4_1.obj" />
+    <mesh name="c_outlet_pads_f1_pad_wide_c" file="collision/outlet_pads/f1/pad_wide_c.obj" />
+    <mesh name="c_outlet_pads_f1_pad_narrow_c" file="collision/outlet_pads/f1/pad_narrow_c.obj" />
+  </asset>
+  <worldbody>
+    <body name="shell">
+      <geom name="outlet_shell_visual" type="mesh" mesh="v_outlet_shell" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      <geom name="outlet_spring_1mm_indent_visual" type="mesh" mesh="v_outlet_spring_1mm_indent" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      <geom name="shell_left" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.01035 0.0315 0.01125" pos="-0.02115 0 0.01125" contype="8" conaffinity="9" />
+      <geom name="shell_back" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0059 0.00295 0.01125" pos="-0.0049 0.02855 0.01125" contype="8" conaffinity="9" />
+      <geom name="shell_front" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0059 0.00295 0.01125" pos="-0.0049 -0.02855 0.01125" contype="8" conaffinity="9" />
+      <geom name="shell_right_a" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001254269 0.0315 0.01125" pos="0.002254269 0 0.01125" contype="8" conaffinity="9" />
+      <geom name="shell_right_b" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0115 0.0315 0.01125" pos="0.02 0 0.01125" contype="8" conaffinity="9" />
+      <geom name="shell_right_c" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.002495731 0.0145 0.01125" pos="0.006004269 -0.017 0.01125" contype="8" conaffinity="9" />
+      <geom name="shell_right_d" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.002495731 0.0145 0.01125" pos="0.006004269 0.017 0.01125" contype="8" conaffinity="9" />
+      <geom name="ground_hole_floor" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.002495731 0.0025 0.002" pos="0.006004269 0 0.002" contype="8" conaffinity="9" />
+      <geom name="pocket_step" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.00025 0.0256 0.00475" pos="0.00075 0 0.00475" contype="8" conaffinity="9" />
+      <geom name="ground_hole_wedge_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_ground_hole_wedge_0" contype="8" conaffinity="9" />
+      <geom name="ground_hole_wedge_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_ground_hole_wedge_1" contype="8" conaffinity="9" />
+      <geom name="ground_hole_wedge_2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_ground_hole_wedge_2" contype="8" conaffinity="9" />
+      <geom name="ground_hole_wedge_3" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_ground_hole_wedge_3" contype="8" conaffinity="9" />
+      <geom name="ground_hole_wedge_4" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_ground_hole_wedge_4" contype="8" conaffinity="9" />
+      <geom name="ground_hole_wedge_5" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_ground_hole_wedge_5" contype="8" conaffinity="9" />
+      <geom name="ground_hole_wedge_6" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_ground_hole_wedge_6" contype="8" conaffinity="9" />
+      <geom name="ground_hole_wedge_7" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_ground_hole_wedge_7" contype="8" conaffinity="9" />
+      <geom name="plate_0_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.00065 0.00885 0.001" pos="-0.01015 -0.01675 0.0215" contype="8" conaffinity="9" />
+      <geom name="plate_0_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_0_1" contype="8" conaffinity="9" />
+      <geom name="plate_0_2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.00075 0.00885 0.001" pos="0.00025 -0.01675 0.0215" contype="8" conaffinity="9" />
+      <geom name="plate_1_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_1_0" contype="8" conaffinity="9" />
+      <geom name="plate_1_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_1_1" contype="8" conaffinity="9" />
+      <geom name="plate_2_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.00065 0.0054 0.001" pos="-0.01015 0 0.0215" contype="8" conaffinity="9" />
+      <geom name="plate_2_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_2_1" contype="8" conaffinity="9" />
+      <geom name="plate_2_2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_2_2" contype="8" conaffinity="9" />
+      <geom name="plate_2_3" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_2_3" contype="8" conaffinity="9" />
+      <geom name="plate_2_4" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.00075 0.0054 0.001" pos="0.00025 0 0.0215" contype="8" conaffinity="9" />
+      <geom name="plate_3_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_3_0" contype="8" conaffinity="9" />
+      <geom name="plate_3_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_3_1" contype="8" conaffinity="9" />
+      <geom name="plate_4_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001175 0.00885 0.001" pos="-0.009625 0.01675 0.0215" contype="8" conaffinity="9" />
+      <geom name="plate_4_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_shell_plate_4_1" contype="8" conaffinity="9" />
+      <geom name="plate_4_2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001275 0.00885 0.001" pos="-0.000275 0.01675 0.0215" contype="8" conaffinity="9" />
+      <body name="pad_wide" pos="-0.005 -0.0065 0.0055">
+        <inertial pos="0 -0.001731336 0.007329654" mass="0.01" fullinertia="1.895458e-07 2.809391e-07 1.102734e-07 0 0 2.184014e-09" />
+        <joint name="pad_wide" type="slide" axis="0 -1 0" range="0 0.003" stiffness="45333.3" damping="453.333" armature="1.12333" />
+        <geom name="pad_wide_c" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_pads_f1_pad_wide_c" contype="4" conaffinity="7" />
+        <geom name="pad_wide_c_visual" type="mesh" mesh="c_outlet_pads_f1_pad_wide_c" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      </body>
+      <body name="pad_narrow" pos="-0.005 0.0065 0.0055">
+        <inertial pos="0 0.001731336 0.007329654" mass="0.01" fullinertia="1.895458e-07 2.809391e-07 1.102734e-07 0 0 -2.184014e-09" />
+        <joint name="pad_narrow" type="slide" axis="0 1 0" range="0 0.003" stiffness="45333.3" damping="453.333" armature="1.12333" />
+        <geom name="pad_narrow_c" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_outlet_pads_f1_pad_narrow_c" contype="2" conaffinity="7" />
+        <geom name="pad_narrow_c_visual" type="mesh" mesh="c_outlet_pads_f1_pad_narrow_c" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

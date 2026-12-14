@@ -1,0 +1,15 @@
+<mujoco model="contactbench_card_card">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_card" file="visual/card.stl" />
+    <mesh name="c_card_00" file="collision/card/00.obj" />
+  </asset>
+  <worldbody>
+    <body name="card">
+      <freejoint name="card_free" />
+      <inertial pos="0 0 0" mass="0.006944635" fullinertia="1.745959e-06 4.168585e-06 5.912877e-06 0 0 0" />
+      <geom name="card_visual" type="mesh" mesh="v_card" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="0 0 -0.0006" />
+      <geom name="card_c00" group="3" friction="0.35 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_00" pos="0 0 -0.0006" />
+    </body>
+  </worldbody>
+</mujoco>

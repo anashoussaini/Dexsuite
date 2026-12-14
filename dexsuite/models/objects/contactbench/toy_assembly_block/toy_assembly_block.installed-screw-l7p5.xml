@@ -1,0 +1,334 @@
+<mujoco model="contactbench_toy_assembly_block_toy_assembly_block_installed-screw-l7p5">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_toy_assembly_block_bottom" file="visual/toy_assembly_block_bottom.stl" />
+    <mesh name="c_toy_assembly_block_bottom_00" file="collision/toy_assembly_block_bottom/00.obj" />
+    <mesh name="c_toy_assembly_block_bottom_01" file="collision/toy_assembly_block_bottom/01.obj" />
+    <mesh name="c_toy_assembly_block_bottom_02" file="collision/toy_assembly_block_bottom/02.obj" />
+    <mesh name="c_toy_assembly_block_bottom_03" file="collision/toy_assembly_block_bottom/03.obj" />
+    <mesh name="c_toy_assembly_block_bottom_04" file="collision/toy_assembly_block_bottom/04.obj" />
+    <mesh name="c_toy_assembly_block_bottom_05" file="collision/toy_assembly_block_bottom/05.obj" />
+    <mesh name="c_toy_assembly_block_bottom_06" file="collision/toy_assembly_block_bottom/06.obj" />
+    <mesh name="c_toy_assembly_block_bottom_07" file="collision/toy_assembly_block_bottom/07.obj" />
+    <mesh name="c_toy_assembly_block_bottom_08" file="collision/toy_assembly_block_bottom/08.obj" />
+    <mesh name="c_toy_assembly_block_bottom_09" file="collision/toy_assembly_block_bottom/09.obj" />
+    <mesh name="c_toy_assembly_block_bottom_10" file="collision/toy_assembly_block_bottom/10.obj" />
+    <mesh name="c_toy_assembly_block_bottom_11" file="collision/toy_assembly_block_bottom/11.obj" />
+    <mesh name="c_toy_assembly_block_bottom_12" file="collision/toy_assembly_block_bottom/12.obj" />
+    <mesh name="c_toy_assembly_block_bottom_13" file="collision/toy_assembly_block_bottom/13.obj" />
+    <mesh name="c_toy_assembly_block_bottom_14" file="collision/toy_assembly_block_bottom/14.obj" />
+    <mesh name="c_toy_assembly_block_bottom_15" file="collision/toy_assembly_block_bottom/15.obj" />
+    <mesh name="c_toy_assembly_block_bottom_16" file="collision/toy_assembly_block_bottom/16.obj" />
+    <mesh name="c_toy_assembly_block_bottom_17" file="collision/toy_assembly_block_bottom/17.obj" />
+    <mesh name="c_toy_assembly_block_bottom_18" file="collision/toy_assembly_block_bottom/18.obj" />
+    <mesh name="c_toy_assembly_block_bottom_19" file="collision/toy_assembly_block_bottom/19.obj" />
+    <mesh name="c_toy_assembly_block_bottom_20" file="collision/toy_assembly_block_bottom/20.obj" />
+    <mesh name="c_toy_assembly_block_bottom_21" file="collision/toy_assembly_block_bottom/21.obj" />
+    <mesh name="c_toy_assembly_block_bottom_22" file="collision/toy_assembly_block_bottom/22.obj" />
+    <mesh name="c_toy_assembly_block_bottom_23" file="collision/toy_assembly_block_bottom/23.obj" />
+    <mesh name="c_toy_assembly_block_bottom_24" file="collision/toy_assembly_block_bottom/24.obj" />
+    <mesh name="c_toy_assembly_block_bottom_25" file="collision/toy_assembly_block_bottom/25.obj" />
+    <mesh name="c_toy_assembly_block_bottom_26" file="collision/toy_assembly_block_bottom/26.obj" />
+    <mesh name="c_toy_assembly_block_bottom_27" file="collision/toy_assembly_block_bottom/27.obj" />
+    <mesh name="c_toy_assembly_block_bottom_28" file="collision/toy_assembly_block_bottom/28.obj" />
+    <mesh name="c_toy_assembly_block_bottom_29" file="collision/toy_assembly_block_bottom/29.obj" />
+    <mesh name="c_toy_assembly_block_bottom_30" file="collision/toy_assembly_block_bottom/30.obj" />
+    <mesh name="c_toy_assembly_block_bottom_31" file="collision/toy_assembly_block_bottom/31.obj" />
+    <mesh name="c_toy_assembly_block_bottom_32" file="collision/toy_assembly_block_bottom/32.obj" />
+    <mesh name="c_toy_assembly_block_bottom_33" file="collision/toy_assembly_block_bottom/33.obj" />
+    <mesh name="c_toy_assembly_block_bottom_34" file="collision/toy_assembly_block_bottom/34.obj" />
+    <mesh name="c_toy_assembly_block_bottom_35" file="collision/toy_assembly_block_bottom/35.obj" />
+    <mesh name="c_toy_assembly_block_bottom_36" file="collision/toy_assembly_block_bottom/36.obj" />
+    <mesh name="c_toy_assembly_block_bottom_37" file="collision/toy_assembly_block_bottom/37.obj" />
+    <mesh name="c_toy_assembly_block_bottom_38" file="collision/toy_assembly_block_bottom/38.obj" />
+    <mesh name="c_toy_assembly_block_bottom_39" file="collision/toy_assembly_block_bottom/39.obj" />
+    <mesh name="c_toy_assembly_block_bottom_40" file="collision/toy_assembly_block_bottom/40.obj" />
+    <mesh name="c_toy_assembly_block_bottom_41" file="collision/toy_assembly_block_bottom/41.obj" />
+    <mesh name="c_toy_assembly_block_bottom_42" file="collision/toy_assembly_block_bottom/42.obj" />
+    <mesh name="c_toy_assembly_block_bottom_43" file="collision/toy_assembly_block_bottom/43.obj" />
+    <mesh name="c_toy_assembly_block_bottom_44" file="collision/toy_assembly_block_bottom/44.obj" />
+    <mesh name="c_toy_assembly_block_bottom_45" file="collision/toy_assembly_block_bottom/45.obj" />
+    <mesh name="c_toy_assembly_block_bottom_46" file="collision/toy_assembly_block_bottom/46.obj" />
+    <mesh name="c_toy_assembly_block_bottom_47" file="collision/toy_assembly_block_bottom/47.obj" />
+    <mesh name="c_toy_assembly_block_bottom_48" file="collision/toy_assembly_block_bottom/48.obj" />
+    <mesh name="c_toy_assembly_block_bottom_49" file="collision/toy_assembly_block_bottom/49.obj" />
+    <mesh name="c_toy_assembly_block_bottom_50" file="collision/toy_assembly_block_bottom/50.obj" />
+    <mesh name="c_toy_assembly_block_bottom_51" file="collision/toy_assembly_block_bottom/51.obj" />
+    <mesh name="c_toy_assembly_block_bottom_52" file="collision/toy_assembly_block_bottom/52.obj" />
+    <mesh name="c_toy_assembly_block_bottom_53" file="collision/toy_assembly_block_bottom/53.obj" />
+    <mesh name="c_toy_assembly_block_bottom_54" file="collision/toy_assembly_block_bottom/54.obj" />
+    <mesh name="c_toy_assembly_block_bottom_55" file="collision/toy_assembly_block_bottom/55.obj" />
+    <mesh name="c_toy_assembly_block_bottom_56" file="collision/toy_assembly_block_bottom/56.obj" />
+    <mesh name="c_toy_assembly_block_bottom_57" file="collision/toy_assembly_block_bottom/57.obj" />
+    <mesh name="c_toy_assembly_block_bottom_58" file="collision/toy_assembly_block_bottom/58.obj" />
+    <mesh name="c_toy_assembly_block_bottom_59" file="collision/toy_assembly_block_bottom/59.obj" />
+    <mesh name="c_toy_assembly_block_bottom_60" file="collision/toy_assembly_block_bottom/60.obj" />
+    <mesh name="c_toy_assembly_block_bottom_61" file="collision/toy_assembly_block_bottom/61.obj" />
+    <mesh name="v_toy_assembly_block_top" file="visual/toy_assembly_block_top.stl" />
+    <mesh name="c_toy_assembly_block_top_00" file="collision/toy_assembly_block_top/00.obj" />
+    <mesh name="c_toy_assembly_block_top_01" file="collision/toy_assembly_block_top/01.obj" />
+    <mesh name="c_toy_assembly_block_top_02" file="collision/toy_assembly_block_top/02.obj" />
+    <mesh name="c_toy_assembly_block_top_03" file="collision/toy_assembly_block_top/03.obj" />
+    <mesh name="c_toy_assembly_block_top_04" file="collision/toy_assembly_block_top/04.obj" />
+    <mesh name="c_toy_assembly_block_top_05" file="collision/toy_assembly_block_top/05.obj" />
+    <mesh name="c_toy_assembly_block_top_06" file="collision/toy_assembly_block_top/06.obj" />
+    <mesh name="c_toy_assembly_block_top_07" file="collision/toy_assembly_block_top/07.obj" />
+    <mesh name="c_toy_assembly_block_top_08" file="collision/toy_assembly_block_top/08.obj" />
+    <mesh name="c_toy_assembly_block_top_09" file="collision/toy_assembly_block_top/09.obj" />
+    <mesh name="c_toy_assembly_block_top_10" file="collision/toy_assembly_block_top/10.obj" />
+    <mesh name="c_toy_assembly_block_top_11" file="collision/toy_assembly_block_top/11.obj" />
+    <mesh name="c_toy_assembly_block_top_12" file="collision/toy_assembly_block_top/12.obj" />
+    <mesh name="c_toy_assembly_block_top_13" file="collision/toy_assembly_block_top/13.obj" />
+    <mesh name="c_toy_assembly_block_top_14" file="collision/toy_assembly_block_top/14.obj" />
+    <mesh name="c_toy_assembly_block_top_15" file="collision/toy_assembly_block_top/15.obj" />
+    <mesh name="c_toy_assembly_block_top_16" file="collision/toy_assembly_block_top/16.obj" />
+    <mesh name="c_toy_assembly_block_top_17" file="collision/toy_assembly_block_top/17.obj" />
+    <mesh name="c_toy_assembly_block_top_18" file="collision/toy_assembly_block_top/18.obj" />
+    <mesh name="c_toy_assembly_block_top_19" file="collision/toy_assembly_block_top/19.obj" />
+    <mesh name="c_toy_assembly_block_top_20" file="collision/toy_assembly_block_top/20.obj" />
+    <mesh name="c_toy_assembly_block_top_21" file="collision/toy_assembly_block_top/21.obj" />
+    <mesh name="c_toy_assembly_block_top_22" file="collision/toy_assembly_block_top/22.obj" />
+    <mesh name="c_toy_assembly_block_top_23" file="collision/toy_assembly_block_top/23.obj" />
+    <mesh name="c_toy_assembly_block_top_24" file="collision/toy_assembly_block_top/24.obj" />
+    <mesh name="c_toy_assembly_block_top_25" file="collision/toy_assembly_block_top/25.obj" />
+    <mesh name="c_toy_assembly_block_top_26" file="collision/toy_assembly_block_top/26.obj" />
+    <mesh name="c_toy_assembly_block_top_27" file="collision/toy_assembly_block_top/27.obj" />
+    <mesh name="v_nut" file="../../nut/meshes/visual/nut.stl" />
+    <mesh name="c_nut_00" file="../../nut/meshes/collision/nut/00.obj" />
+    <mesh name="c_nut_01" file="../../nut/meshes/collision/nut/01.obj" />
+    <mesh name="c_nut_02" file="../../nut/meshes/collision/nut/02.obj" />
+    <mesh name="c_nut_03" file="../../nut/meshes/collision/nut/03.obj" />
+    <mesh name="c_nut_04" file="../../nut/meshes/collision/nut/04.obj" />
+    <mesh name="c_nut_05" file="../../nut/meshes/collision/nut/05.obj" />
+    <mesh name="c_nut_06" file="../../nut/meshes/collision/nut/06.obj" />
+    <mesh name="c_nut_07" file="../../nut/meshes/collision/nut/07.obj" />
+    <mesh name="c_nut_08" file="../../nut/meshes/collision/nut/08.obj" />
+    <mesh name="c_nut_09" file="../../nut/meshes/collision/nut/09.obj" />
+    <mesh name="c_nut_10" file="../../nut/meshes/collision/nut/10.obj" />
+    <mesh name="c_nut_11" file="../../nut/meshes/collision/nut/11.obj" />
+    <mesh name="c_nut_12" file="../../nut/meshes/collision/nut/12.obj" />
+    <mesh name="c_nut_13" file="../../nut/meshes/collision/nut/13.obj" />
+    <mesh name="c_nut_14" file="../../nut/meshes/collision/nut/14.obj" />
+    <mesh name="c_nut_15" file="../../nut/meshes/collision/nut/15.obj" />
+    <mesh name="c_nut_16" file="../../nut/meshes/collision/nut/16.obj" />
+    <mesh name="c_nut_17" file="../../nut/meshes/collision/nut/17.obj" />
+    <mesh name="c_nut_18" file="../../nut/meshes/collision/nut/18.obj" />
+    <mesh name="c_nut_19" file="../../nut/meshes/collision/nut/19.obj" />
+    <mesh name="c_nut_20" file="../../nut/meshes/collision/nut/20.obj" />
+    <mesh name="c_nut_21" file="../../nut/meshes/collision/nut/21.obj" />
+    <mesh name="c_nut_22" file="../../nut/meshes/collision/nut/22.obj" />
+    <mesh name="c_nut_23" file="../../nut/meshes/collision/nut/23.obj" />
+    <mesh name="c_nut_24" file="../../nut/meshes/collision/nut/24.obj" />
+    <mesh name="c_nut_25" file="../../nut/meshes/collision/nut/25.obj" />
+    <mesh name="c_nut_26" file="../../nut/meshes/collision/nut/26.obj" />
+    <mesh name="c_nut_27" file="../../nut/meshes/collision/nut/27.obj" />
+    <mesh name="c_nut_28" file="../../nut/meshes/collision/nut/28.obj" />
+    <mesh name="c_nut_29" file="../../nut/meshes/collision/nut/29.obj" />
+    <mesh name="c_nut_30" file="../../nut/meshes/collision/nut/30.obj" />
+    <mesh name="c_nut_31" file="../../nut/meshes/collision/nut/31.obj" />
+    <mesh name="v_screw_7.5_rev" file="../../screw/meshes/visual/screw_7.5_rev.stl" />
+    <mesh name="c_screw_7.5_rev_00" file="../../screw/meshes/collision/screw_7.5_rev/00.obj" />
+    <mesh name="c_screw_7.5_rev_01" file="../../screw/meshes/collision/screw_7.5_rev/01.obj" />
+    <mesh name="c_screw_7.5_rev_02" file="../../screw/meshes/collision/screw_7.5_rev/02.obj" />
+    <mesh name="c_screw_7.5_rev_03" file="../../screw/meshes/collision/screw_7.5_rev/03.obj" />
+    <mesh name="c_screw_7.5_rev_04" file="../../screw/meshes/collision/screw_7.5_rev/04.obj" />
+    <mesh name="c_screw_7.5_rev_05" file="../../screw/meshes/collision/screw_7.5_rev/05.obj" />
+    <mesh name="c_screw_7.5_rev_06" file="../../screw/meshes/collision/screw_7.5_rev/06.obj" />
+    <mesh name="c_screw_7.5_rev_07" file="../../screw/meshes/collision/screw_7.5_rev/07.obj" />
+    <mesh name="c_screw_7.5_rev_08" file="../../screw/meshes/collision/screw_7.5_rev/08.obj" />
+    <mesh name="c_screw_7.5_rev_09" file="../../screw/meshes/collision/screw_7.5_rev/09.obj" />
+    <mesh name="c_screw_7.5_rev_10" file="../../screw/meshes/collision/screw_7.5_rev/10.obj" />
+    <mesh name="c_screw_7.5_rev_11" file="../../screw/meshes/collision/screw_7.5_rev/11.obj" />
+    <mesh name="c_screw_7.5_rev_12" file="../../screw/meshes/collision/screw_7.5_rev/12.obj" />
+    <mesh name="c_screw_7.5_rev_13" file="../../screw/meshes/collision/screw_7.5_rev/13.obj" />
+    <mesh name="c_screw_7.5_rev_14" file="../../screw/meshes/collision/screw_7.5_rev/14.obj" />
+    <mesh name="c_screw_7.5_rev_15" file="../../screw/meshes/collision/screw_7.5_rev/15.obj" />
+    <mesh name="c_screw_7.5_rev_16" file="../../screw/meshes/collision/screw_7.5_rev/16.obj" />
+    <mesh name="c_screw_7.5_rev_17" file="../../screw/meshes/collision/screw_7.5_rev/17.obj" />
+    <mesh name="c_screw_7.5_rev_18" file="../../screw/meshes/collision/screw_7.5_rev/18.obj" />
+    <mesh name="c_screw_7.5_rev_19" file="../../screw/meshes/collision/screw_7.5_rev/19.obj" />
+    <mesh name="c_screw_7.5_rev_20" file="../../screw/meshes/collision/screw_7.5_rev/20.obj" />
+    <mesh name="c_screw_7.5_rev_21" file="../../screw/meshes/collision/screw_7.5_rev/21.obj" />
+    <mesh name="c_screw_7.5_rev_22" file="../../screw/meshes/collision/screw_7.5_rev/22.obj" />
+    <mesh name="c_screw_7.5_rev_23" file="../../screw/meshes/collision/screw_7.5_rev/23.obj" />
+    <mesh name="c_screw_7.5_rev_24" file="../../screw/meshes/collision/screw_7.5_rev/24.obj" />
+    <mesh name="c_screw_7.5_rev_25" file="../../screw/meshes/collision/screw_7.5_rev/25.obj" />
+    <mesh name="c_screw_7.5_rev_26" file="../../screw/meshes/collision/screw_7.5_rev/26.obj" />
+    <mesh name="c_screw_7.5_rev_27" file="../../screw/meshes/collision/screw_7.5_rev/27.obj" />
+    <mesh name="c_screw_7.5_rev_28" file="../../screw/meshes/collision/screw_7.5_rev/28.obj" />
+    <mesh name="c_screw_7.5_rev_29" file="../../screw/meshes/collision/screw_7.5_rev/29.obj" />
+    <mesh name="c_screw_7.5_rev_30" file="../../screw/meshes/collision/screw_7.5_rev/30.obj" />
+    <mesh name="c_screw_7.5_rev_31" file="../../screw/meshes/collision/screw_7.5_rev/31.obj" />
+  </asset>
+  <worldbody>
+    <body name="toy_assembly_block">
+      <geom name="toy_assembly_block_bottom_visual" type="mesh" mesh="v_toy_assembly_block_bottom" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="0 0 -0.01025" quat="1 0 0 0" />
+      <geom name="toy_assembly_block_bottom_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_00" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_01" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_02" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_03" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_04" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_05" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_06" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_07" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_08" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_09" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_10" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_11" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_12" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_13" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_14" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_15" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_16" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_17" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_18" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_19" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_20" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_21" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_22" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_23" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_24" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_25" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_26" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_27" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_28" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_29" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_30" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_31" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c32" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_32" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c33" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_33" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c34" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_34" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c35" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_35" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c36" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_36" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c37" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_37" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c38" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_38" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c39" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_39" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c40" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_40" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c41" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_41" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c42" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_42" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c43" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_43" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c44" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_44" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c45" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_45" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c46" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_46" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c47" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_47" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c48" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_48" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c49" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_49" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c50" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_50" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c51" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_51" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c52" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_52" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c53" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_53" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c54" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_54" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c55" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_55" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c56" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_56" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c57" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_57" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c58" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_58" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c59" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_59" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c60" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_60" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_bottom_c61" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_bottom_61" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_visual" type="mesh" mesh="v_toy_assembly_block_top" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="0 0 -0.01025" quat="1 0 0 0" />
+      <geom name="toy_assembly_block_top_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_00" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_01" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_02" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_03" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_04" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_05" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_06" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_07" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_08" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_09" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_10" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_11" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_12" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_13" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_14" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_15" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_16" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_17" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_18" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_19" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_20" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_21" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_22" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_23" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_24" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_25" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_26" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="toy_assembly_block_top_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_toy_assembly_block_top_27" pos="0 0 -0.01025" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_visual" type="mesh" mesh="v_nut" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0.025 0 -0.009784515" quat="1 0 0 0" />
+      <geom name="nut_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_00" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_01" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_02" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_03" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_04" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_05" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_06" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_07" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_08" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_09" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_10" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_11" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_12" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_13" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_14" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_15" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_16" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_17" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_18" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_19" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_20" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_21" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_22" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_23" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_24" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_25" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_26" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_27" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_28" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_29" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_30" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <geom name="nut_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_31" pos="0.025 0 -0.009784515" quat="1 0 0 0" contype="4" conaffinity="5" />
+      <inertial pos="0.0005520595 -3.868113e-10 0.0001628495" mass="0.0231352" fullinertia="2.596734e-06 1.278513e-05 1.393572e-05 0 8.237051e-08 6.789048e-11" />
+      <body name="screw" pos="0.0250018 1.822742e-06 0.003823812" quat="0.6523953 0.2727276 -0.6523953 0.2727276">
+        <inertial pos="0.003007647 7.821395e-07 -1.499443e-05" mass="0.001703454" fullinertia="3.401517e-08 1.118952e-07 1.118601e-07 9.635346e-11 -1.896676e-10 -1.893733e-12" />
+        <joint name="screw_rise" type="slide" pos="0 0 2.561092e-06" axis="1 0 0" range="0 0.0038" armature="0.0983" damping="0" solimplimit="0.994163 0.994163 0.001 0.5 2" solreflimit="0.00402308 0.997127" />
+        <joint name="screw_turn" type="hinge" pos="0 0 2.561092e-06" axis="1 0 0" limited="false" armature="1.166e-06" damping="0.002" frictionloss="0.001525" solimplimit="0.9999 0.9999 0.001 0.5 2" solreflimit="0.004 1" />
+        <geom name="screw_7.5_rev_visual" type="mesh" mesh="v_screw_7.5_rev" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="-7.499981e-05 0 2.561092e-06" />
+        <geom name="screw_7.5_rev_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_00" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_01" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_02" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_03" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_04" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_05" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_06" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_07" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_08" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_09" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_10" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_11" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_12" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_13" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_14" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_15" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_16" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_17" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_18" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_19" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_20" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_21" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_22" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_23" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_24" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_25" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_26" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_27" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_28" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_29" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_30" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+        <geom name="screw_7.5_rev_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screw_7.5_rev_31" pos="-7.499981e-05 0 2.561092e-06" contype="2" conaffinity="3" />
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="screw_helix" joint1="screw_turn" joint2="screw_rise" polycoef="0 2687.37877 0 0 0" solimp="0.9999 0.9999 0.001 0.5 2" solref="0.004 1" />
+  </equality>
+</mujoco>

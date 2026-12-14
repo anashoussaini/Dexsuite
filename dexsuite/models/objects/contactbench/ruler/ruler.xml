@@ -1,0 +1,27 @@
+<mujoco model="contactbench_ruler_ruler">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_ruler" file="visual/ruler.stl" />
+    <mesh name="c_ruler_00" file="collision/ruler/00.obj" />
+    <mesh name="c_ruler_01" file="collision/ruler/01.obj" />
+    <mesh name="c_ruler_02" file="collision/ruler/02.obj" />
+    <mesh name="c_ruler_03" file="collision/ruler/03.obj" />
+    <mesh name="c_ruler_04" file="collision/ruler/04.obj" />
+    <mesh name="c_ruler_05" file="collision/ruler/05.obj" />
+    <mesh name="c_ruler_06" file="collision/ruler/06.obj" />
+  </asset>
+  <worldbody>
+    <body name="ruler">
+      <freejoint name="ruler_free" />
+      <inertial pos="-0.002607535 -6.232555e-05 -2.419548e-05" mass="0.007333161" fullinertia="3.717389e-07 1.061671e-05 1.098367e-05 -2.546983e-09 -3.423779e-10 3.521425e-10" />
+      <geom name="ruler_visual" type="mesh" mesh="v_ruler" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="-0.002358917 0.0003048916 -0.001564944" />
+      <geom name="ruler_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ruler_00" pos="-0.002358917 0.0003048916 -0.001564944" />
+      <geom name="ruler_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ruler_01" pos="-0.002358917 0.0003048916 -0.001564944" />
+      <geom name="ruler_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ruler_02" pos="-0.002358917 0.0003048916 -0.001564944" />
+      <geom name="ruler_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ruler_03" pos="-0.002358917 0.0003048916 -0.001564944" />
+      <geom name="ruler_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ruler_04" pos="-0.002358917 0.0003048916 -0.001564944" />
+      <geom name="ruler_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ruler_05" pos="-0.002358917 0.0003048916 -0.001564944" />
+      <geom name="ruler_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ruler_06" pos="-0.002358917 0.0003048916 -0.001564944" />
+    </body>
+  </worldbody>
+</mujoco>

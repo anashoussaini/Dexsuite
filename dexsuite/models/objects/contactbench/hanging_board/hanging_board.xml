@@ -1,0 +1,140 @@
+<mujoco model="contactbench_hanging_board_hanging_board">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_hanging_board" file="visual/hanging_board.stl" />
+    <mesh name="c_hanging_board_00" file="collision/hanging_board/00.obj" />
+    <mesh name="c_hanging_board_01" file="collision/hanging_board/01.obj" />
+    <mesh name="c_hanging_board_02" file="collision/hanging_board/02.obj" />
+    <mesh name="c_hanging_board_03" file="collision/hanging_board/03.obj" />
+    <mesh name="c_hanging_board_04" file="collision/hanging_board/04.obj" />
+    <mesh name="c_hanging_board_05" file="collision/hanging_board/05.obj" />
+    <mesh name="c_hanging_board_06" file="collision/hanging_board/06.obj" />
+    <mesh name="c_hanging_board_07" file="collision/hanging_board/07.obj" />
+    <mesh name="c_hanging_board_08" file="collision/hanging_board/08.obj" />
+    <mesh name="c_hanging_board_09" file="collision/hanging_board/09.obj" />
+    <mesh name="c_hanging_board_10" file="collision/hanging_board/10.obj" />
+    <mesh name="c_hanging_board_11" file="collision/hanging_board/11.obj" />
+    <mesh name="c_hanging_board_12" file="collision/hanging_board/12.obj" />
+    <mesh name="c_hanging_board_13" file="collision/hanging_board/13.obj" />
+    <mesh name="c_hanging_board_14" file="collision/hanging_board/14.obj" />
+    <mesh name="c_hanging_board_15" file="collision/hanging_board/15.obj" />
+    <mesh name="c_hanging_board_16" file="collision/hanging_board/16.obj" />
+    <mesh name="c_hanging_board_17" file="collision/hanging_board/17.obj" />
+    <mesh name="c_hanging_board_18" file="collision/hanging_board/18.obj" />
+    <mesh name="c_hanging_board_19" file="collision/hanging_board/19.obj" />
+    <mesh name="c_hanging_board_20" file="collision/hanging_board/20.obj" />
+    <mesh name="c_hanging_board_21" file="collision/hanging_board/21.obj" />
+    <mesh name="c_hanging_board_22" file="collision/hanging_board/22.obj" />
+    <mesh name="c_hanging_board_23" file="collision/hanging_board/23.obj" />
+    <mesh name="c_hanging_board_24" file="collision/hanging_board/24.obj" />
+    <mesh name="c_hanging_board_25" file="collision/hanging_board/25.obj" />
+    <mesh name="c_hanging_board_26" file="collision/hanging_board/26.obj" />
+    <mesh name="c_hanging_board_27" file="collision/hanging_board/27.obj" />
+    <mesh name="c_hanging_board_28" file="collision/hanging_board/28.obj" />
+    <mesh name="c_hanging_board_29" file="collision/hanging_board/29.obj" />
+    <mesh name="c_hanging_board_30" file="collision/hanging_board/30.obj" />
+    <mesh name="c_hanging_board_31" file="collision/hanging_board/31.obj" />
+    <mesh name="c_hanging_board_32" file="collision/hanging_board/32.obj" />
+    <mesh name="c_hanging_board_33" file="collision/hanging_board/33.obj" />
+    <mesh name="c_hanging_board_34" file="collision/hanging_board/34.obj" />
+    <mesh name="c_hanging_board_35" file="collision/hanging_board/35.obj" />
+    <mesh name="c_hanging_board_36" file="collision/hanging_board/36.obj" />
+    <mesh name="c_hanging_board_37" file="collision/hanging_board/37.obj" />
+    <mesh name="c_hanging_board_38" file="collision/hanging_board/38.obj" />
+    <mesh name="c_hanging_board_39" file="collision/hanging_board/39.obj" />
+    <mesh name="c_hanging_board_40" file="collision/hanging_board/40.obj" />
+    <mesh name="c_hanging_board_41" file="collision/hanging_board/41.obj" />
+    <mesh name="c_hanging_board_42" file="collision/hanging_board/42.obj" />
+    <mesh name="c_hanging_board_43" file="collision/hanging_board/43.obj" />
+    <mesh name="c_hanging_board_44" file="collision/hanging_board/44.obj" />
+    <mesh name="c_hanging_board_45" file="collision/hanging_board/45.obj" />
+    <mesh name="c_hanging_board_46" file="collision/hanging_board/46.obj" />
+    <mesh name="c_hanging_board_47" file="collision/hanging_board/47.obj" />
+    <mesh name="c_hanging_board_48" file="collision/hanging_board/48.obj" />
+    <mesh name="c_hanging_board_49" file="collision/hanging_board/49.obj" />
+    <mesh name="c_hanging_board_50" file="collision/hanging_board/50.obj" />
+    <mesh name="c_hanging_board_51" file="collision/hanging_board/51.obj" />
+    <mesh name="c_hanging_board_52" file="collision/hanging_board/52.obj" />
+    <mesh name="c_hanging_board_53" file="collision/hanging_board/53.obj" />
+    <mesh name="c_hanging_board_54" file="collision/hanging_board/54.obj" />
+    <mesh name="c_hanging_board_55" file="collision/hanging_board/55.obj" />
+    <mesh name="c_hanging_board_56" file="collision/hanging_board/56.obj" />
+    <mesh name="c_hanging_board_57" file="collision/hanging_board/57.obj" />
+    <mesh name="c_hanging_board_58" file="collision/hanging_board/58.obj" />
+    <mesh name="c_hanging_board_59" file="collision/hanging_board/59.obj" />
+    <mesh name="c_hanging_board_60" file="collision/hanging_board/60.obj" />
+    <mesh name="c_hanging_board_61" file="collision/hanging_board/61.obj" />
+    <mesh name="c_hanging_board_62" file="collision/hanging_board/62.obj" />
+    <mesh name="c_hanging_board_63" file="collision/hanging_board/63.obj" />
+  </asset>
+  <worldbody>
+    <body name="hanging_board">
+      <inertial pos="-0.01149003 4.663534e-09 -0.01848812" mass="0.1717487" fullinertia="0.00101419 0.0006087839 0.0004443653 -3.348466e-11 2.530493e-05 -5.97329e-11" />
+      <geom name="hanging_board_visual" type="mesh" mesh="v_hanging_board" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_00" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_01" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_02" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_03" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_04" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_05" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_06" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_07" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_08" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_09" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_10" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_11" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_12" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_13" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_14" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_15" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_16" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_17" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_18" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_19" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_20" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_21" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_22" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_23" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_24" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_25" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_26" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_27" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_28" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_29" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_30" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_31" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c32" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_32" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c33" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_33" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c34" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_34" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c35" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_35" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c36" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_36" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c37" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_37" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c38" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_38" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c39" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_39" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c40" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_40" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c41" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_41" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c42" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_42" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c43" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_43" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c44" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_44" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c45" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_45" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c46" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_46" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c47" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_47" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c48" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_48" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c49" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_49" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c50" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_50" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c51" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_51" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c52" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_52" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c53" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_53" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c54" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_54" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c55" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_55" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c56" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_56" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c57" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_57" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c58" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_58" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c59" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_59" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c60" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_60" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c61" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_61" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c62" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_62" pos="-0.004500019 0 -0.0905" />
+      <geom name="hanging_board_c63" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_hanging_board_63" pos="-0.004500019 0 -0.0905" />
+    </body>
+  </worldbody>
+</mujoco>

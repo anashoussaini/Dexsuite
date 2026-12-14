@@ -1,0 +1,19 @@
+<mujoco model="contactbench_charging_block_5_charging_block_5">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_charging_block_5" file="visual/charging_block_5.stl" />
+    <mesh name="c_charging_block_5_custom_00" file="collision/charging_block_5_custom/00.obj" />
+    <mesh name="c_charging_block_5_custom_01" file="collision/charging_block_5_custom/01.obj" />
+    <mesh name="c_charging_block_5_custom_02" file="collision/charging_block_5_custom/02.obj" />
+  </asset>
+  <worldbody>
+    <body name="charging_block_5">
+      <freejoint name="charging_block_5_free" />
+      <inertial pos="-0.007760952 0 0" mass="0.01754952" fullinertia="3.387512e-06 3.624423e-06 4.992041e-06 0 0 0" />
+      <geom name="charging_block_5_visual" type="mesh" mesh="v_charging_block_5" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="-0.00525 0 0" />
+      <geom name="charging_block_5_prong0_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_5_custom_00" pos="-0.00525 0 0" />
+      <geom name="charging_block_5_prong1_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_5_custom_01" pos="-0.00525 0 0" />
+      <geom name="charging_block_5_body_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_charging_block_5_custom_02" pos="-0.00525 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

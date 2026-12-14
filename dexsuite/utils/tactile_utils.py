@@ -13,6 +13,16 @@ import trimesh
 from dexsuite.utils.orientation_utils import quat_to_rotmat_wxyz_torch
 
 
+def _f32(value: torch.Tensor) -> torch.Tensor:
+    """Genesis state as float32: the sensor computes in float32 at either simulator precision.
+
+    Under ``SimOptions(precision="64")`` Genesis returns float64 tensors; at the default float32 this returns
+    ``value`` itself, so the readings there are unchanged."""
+    if value.is_floating_point() and value.dtype != torch.float32:
+        return value.to(torch.float32)
+    return value
+
+
 @dataclass(frozen=True)
 class _PadSpec:
     name: str
@@ -243,19 +253,22 @@ class RigidPadTactile:
             return cached
 
         geom = self._solver.geoms[geom_idx]
+        sdf_val = np.asarray(geom.sdf_val)
         cache = _GeomSDFCache(
             T_mesh_to_sdf=torch.as_tensor(
                 geom.T_mesh_to_sdf,
                 dtype=torch.float32,
                 device=self._device,
             ),
+            # the grid's own shape: under float64 Genesis's ``sdf_res`` can be a cell larger than the grid it loads
+            # from its .gsd cache (the cell size carries the precision's EPS, the cache key does not)
             sdf_res=torch.as_tensor(
-                geom.sdf_res,
+                sdf_val.shape,
                 dtype=torch.float32,
                 device=self._device,
             ),
             sdf_val=torch.as_tensor(
-                geom.sdf_val,
+                sdf_val,
                 dtype=torch.float32,
                 device=self._device,
             ),
@@ -309,8 +322,8 @@ class RigidPadTactile:
         geom = self._solver.geoms[int(geom_idx)]
         cache = self._geom_sdf(int(geom_idx))
 
-        geom_pos_all = geom.get_pos()
-        geom_quat_all = geom.get_quat()
+        geom_pos_all = _f32(geom.get_pos())
+        geom_quat_all = _f32(geom.get_quat())
         if self._single_env:
             geom_pos = geom_pos_all
             geom_quat = geom_quat_all
@@ -415,14 +428,71 @@ class RigidPadTactile:
 
         return [int(v) for v in torch.unique(other_geom).tolist()]
 
+    def _external_geom_arrays(self) -> tuple[list[int], torch.Tensor, torch.Tensor, list[int]]:
+        """The external geoms' link indices, local bounding-sphere centres (G, 3), radii (G,) in float64 and geom
+        indices, stacked once for :meth:`_nearby_external_geom_indices`."""
+        arrays = self.__dict__.get("_external_geom_arrays_cache")
+        if arrays is None:
+            specs = self._external_geoms
+            links = [int(spec.link.idx) for spec in specs]
+            centers = (
+                torch.stack([spec.center_local for spec in specs])
+                if specs
+                else torch.zeros(0, 3, dtype=torch.float32, device=self._device)
+            )
+            radii = torch.tensor([float(spec.radius) for spec in specs], dtype=torch.float64, device=self._device)
+            arrays = (links, centers, radii, [int(spec.geom_idx) for spec in specs])
+            self.__dict__["_external_geom_arrays_cache"] = arrays
+        return arrays
+
     def _nearby_external_geom_indices(
         self,
         pad: _PadSpec,
         *,
         env_index: int,
     ) -> list[int]:
-        link_pos_all = pad.link.get_pos()
-        link_quat_all = pad.link.get_quat()
+        """The external geoms whose bounding sphere comes within ``_PROXIMITY_MARGIN`` of the pad's, in geom order.
+
+        All the geoms' link poses are read in one solver call: reading them one link at a time cost about 0.2 s per
+        call in a scene of 800 geoms.  The test is :meth:`_nearby_external_geom_indices_reference`'s, element for
+        element (float32 transforms, the distance compared in float64)."""
+        links, centers, radii, geom_idx = self._external_geom_arrays()
+        if not geom_idx:
+            return []
+        link_pos_all = _f32(pad.link.get_pos())
+        link_quat_all = _f32(pad.link.get_quat())
+        geom_pos_all = self._solver.get_links_pos(links)
+        geom_quat_all = self._solver.get_links_quat(links)
+        if self._single_env:
+            pad_link_pos, pad_link_quat = link_pos_all, link_quat_all
+            geom_pos, geom_quat = geom_pos_all, geom_quat_all
+        else:
+            pad_link_pos, pad_link_quat = link_pos_all[env_index], link_quat_all[env_index]
+            geom_pos, geom_quat = geom_pos_all[env_index], geom_quat_all[env_index]
+
+        pad_center_world = gu.transform_by_trans_quat(
+            pad.center_local.unsqueeze(0),
+            pad_link_pos,
+            pad_link_quat,
+        ).squeeze(0)
+        geom_center_world = gu.transform_by_trans_quat(
+            centers,
+            geom_pos.reshape(-1, 3).to(centers.dtype),
+            geom_quat.reshape(-1, 4).to(centers.dtype),
+        )
+        center_dist = torch.linalg.norm(geom_center_world - pad_center_world, dim=-1).double()
+        near = center_dist <= (pad.radius + self._PROXIMITY_MARGIN) + radii
+        return [geom_idx[i] for i in torch.nonzero(near).reshape(-1).tolist()]
+
+    def _nearby_external_geom_indices_reference(
+        self,
+        pad: _PadSpec,
+        *,
+        env_index: int,
+    ) -> list[int]:
+        """:meth:`_nearby_external_geom_indices` one geom at a time (the original loop, kept for its test)."""
+        link_pos_all = _f32(pad.link.get_pos())
+        link_quat_all = _f32(pad.link.get_quat())
         if self._single_env:
             pad_link_pos = link_pos_all
             pad_link_quat = link_quat_all
@@ -439,8 +509,8 @@ class RigidPadTactile:
         nearby: list[int] = []
         max_dist_pad = pad.radius + self._PROXIMITY_MARGIN
         for geom_spec in self._external_geoms:
-            geom_link_pos_all = geom_spec.link.get_pos()
-            geom_link_quat_all = geom_spec.link.get_quat()
+            geom_link_pos_all = _f32(geom_spec.link.get_pos())
+            geom_link_quat_all = _f32(geom_spec.link.get_quat())
             if self._single_env:
                 geom_link_pos = geom_link_pos_all
                 geom_link_quat = geom_link_quat_all
@@ -479,7 +549,7 @@ class RigidPadTactile:
 
     def _pad_kinematics(self, pad: _PadSpec, *, env_index: int) -> _PadKinematics:
         link = pad.link
-        net_force_all = self.entity.get_links_net_contact_force()
+        net_force_all = _f32(self.entity.get_links_net_contact_force())
 
         if self._single_env:
             pad_force = net_force_all[pad.link_idx_local]
@@ -487,10 +557,10 @@ class RigidPadTactile:
             pad_force = net_force_all[env_index, pad.link_idx_local]
 
         return _PadKinematics(
-            pos=self._select_env_tensor(link.get_pos(), env_index),
-            quat=self._select_env_tensor(link.get_quat(), env_index),
-            linvel=self._select_env_tensor(link.get_vel(), env_index),
-            angvel=self._select_env_tensor(link.get_ang(), env_index),
+            pos=self._select_env_tensor(_f32(link.get_pos()), env_index),
+            quat=self._select_env_tensor(_f32(link.get_quat()), env_index),
+            linvel=self._select_env_tensor(_f32(link.get_vel()), env_index),
+            angvel=self._select_env_tensor(_f32(link.get_ang()), env_index),
             net_force=pad_force,
         )
 
@@ -539,9 +609,9 @@ class RigidPadTactile:
             return
 
         indenter_link = geom.link
-        indenter_linvel = self._select_env_tensor(indenter_link.get_vel(), env_index)
-        indenter_angvel = self._select_env_tensor(indenter_link.get_ang(), env_index)
-        indenter_quat = self._select_env_tensor(indenter_link.get_quat(), env_index)
+        indenter_linvel = self._select_env_tensor(_f32(indenter_link.get_vel()), env_index)
+        indenter_angvel = self._select_env_tensor(_f32(indenter_link.get_ang()), env_index)
+        indenter_quat = self._select_env_tensor(_f32(indenter_link.get_quat()), env_index)
 
         n_update = int(update.sum().item())
         state.signed_distance[update] = sd[update]
@@ -720,7 +790,7 @@ class RigidPadTactile:
         contact-force magnitudes.
         """
         contacts = self.entity.get_contacts(exclude_self_contact=True)
-        net_force_all = self.entity.get_links_net_contact_force()
+        net_force_all = _f32(self.entity.get_links_net_contact_force())
         out: dict[str, dict[str, torch.Tensor]] = {}
 
         for pad in self._pads:
@@ -749,8 +819,8 @@ class RigidPadTactile:
                 "contact": contact,
                 "force": force,
                 "force_norm": torch.linalg.norm(force, dim=-1, keepdim=True),
-                "pos": pad.link.get_pos(),
-                "quat": pad.link.get_quat(),
+                "pos": _f32(pad.link.get_pos()),
+                "quat": _f32(pad.link.get_quat()),
             }
 
         return out

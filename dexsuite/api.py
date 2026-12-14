@@ -107,11 +107,20 @@ def make(task: str, /, **kw):  # noqa: C901
     if not isinstance(task, str):
         raise TypeError("task must be a string.")
     env_cls = ENV_REG.get(task.lower())
+    variant = None
+    if env_cls is None and "-" in task:
+        # a task with variants in its name: "<task>-<token>-<token>..." (the ContactBench tasks)
+        base, variant = task.lower().split("-", 1)
+        env_cls = ENV_REG.get(base)
+        if env_cls is not None and not hasattr(env_cls, "resolve_variant"):
+            env_cls = None
     if env_cls is None:
         available = ", ".join(sorted(ENV_REG)) or "<none>"
         raise ValueError(
             f"Unknown task '{task}'. Available tasks: {available}.",
         )
+    if variant is not None:
+        env_cls.resolve_variant(variant)  # an unknown token fails here, before Genesis starts
     robot, cameras, sim, render_mode = build_make_options(kw)
     _lazy_init_genesis(performance_mode=sim.performance_mode, precision=sim.precision)
 
@@ -133,6 +142,8 @@ def make(task: str, /, **kw):  # noqa: C901
         call["sim"] = sim
     if "render_mode" in accepted:
         call["render_mode"] = render_mode
+    if variant is not None:
+        call["variant"] = variant
     if "camera_gui" in kw:
         if "camera_gui" not in accepted and not accepts_kwargs:
             raise TypeError(f"{env_cls.__name__} does not accept camera_gui.")

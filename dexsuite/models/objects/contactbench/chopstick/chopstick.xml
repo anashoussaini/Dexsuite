@@ -1,0 +1,15 @@
+<mujoco model="contactbench_chopstick_chopstick">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_chopstick" file="visual/chopstick.stl" />
+    <mesh name="c_chopstick_00" file="collision/chopstick/00.obj" />
+  </asset>
+  <worldbody>
+    <body name="chopstick">
+      <freejoint name="chopstick_free" />
+      <inertial pos="-0.009644599 1.150784e-09 1.42925e-10" mass="0.004582253" fullinertia="2.235192e-08 1.478588e-05 1.478588e-05 0 0 0" />
+      <geom name="chopstick_visual" type="mesh" mesh="v_chopstick" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="-0.005378448 0.0001215099 2.062488e-05" />
+      <geom name="chopstick_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_chopstick_00" pos="-0.005378448 0.0001215099 2.062488e-05" />
+    </body>
+  </worldbody>
+</mujoco>

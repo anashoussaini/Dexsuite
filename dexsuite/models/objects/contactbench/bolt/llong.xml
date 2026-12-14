@@ -1,0 +1,77 @@
+<mujoco model="contactbench_bolt_llong">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_bolt_long" file="visual/bolt_long.stl" />
+    <mesh name="c_bolt_long_00" file="collision/bolt_long/00.obj" />
+    <mesh name="c_bolt_long_01" file="collision/bolt_long/01.obj" />
+    <mesh name="c_bolt_long_02" file="collision/bolt_long/02.obj" />
+    <mesh name="c_bolt_long_03" file="collision/bolt_long/03.obj" />
+    <mesh name="c_bolt_long_04" file="collision/bolt_long/04.obj" />
+    <mesh name="c_bolt_long_05" file="collision/bolt_long/05.obj" />
+    <mesh name="c_bolt_long_06" file="collision/bolt_long/06.obj" />
+    <mesh name="c_bolt_long_07" file="collision/bolt_long/07.obj" />
+    <mesh name="c_bolt_long_08" file="collision/bolt_long/08.obj" />
+    <mesh name="c_bolt_long_09" file="collision/bolt_long/09.obj" />
+    <mesh name="c_bolt_long_10" file="collision/bolt_long/10.obj" />
+    <mesh name="c_bolt_long_11" file="collision/bolt_long/11.obj" />
+    <mesh name="c_bolt_long_12" file="collision/bolt_long/12.obj" />
+    <mesh name="c_bolt_long_13" file="collision/bolt_long/13.obj" />
+    <mesh name="c_bolt_long_14" file="collision/bolt_long/14.obj" />
+    <mesh name="c_bolt_long_15" file="collision/bolt_long/15.obj" />
+    <mesh name="c_bolt_long_16" file="collision/bolt_long/16.obj" />
+    <mesh name="c_bolt_long_17" file="collision/bolt_long/17.obj" />
+    <mesh name="c_bolt_long_18" file="collision/bolt_long/18.obj" />
+    <mesh name="c_bolt_long_19" file="collision/bolt_long/19.obj" />
+    <mesh name="c_bolt_long_20" file="collision/bolt_long/20.obj" />
+    <mesh name="c_bolt_long_21" file="collision/bolt_long/21.obj" />
+    <mesh name="c_bolt_long_22" file="collision/bolt_long/22.obj" />
+    <mesh name="c_bolt_long_23" file="collision/bolt_long/23.obj" />
+    <mesh name="c_bolt_long_24" file="collision/bolt_long/24.obj" />
+    <mesh name="c_bolt_long_25" file="collision/bolt_long/25.obj" />
+    <mesh name="c_bolt_long_26" file="collision/bolt_long/26.obj" />
+    <mesh name="c_bolt_long_27" file="collision/bolt_long/27.obj" />
+    <mesh name="c_bolt_long_28" file="collision/bolt_long/28.obj" />
+    <mesh name="c_bolt_long_29" file="collision/bolt_long/29.obj" />
+    <mesh name="c_bolt_long_30" file="collision/bolt_long/30.obj" />
+    <mesh name="c_bolt_long_31" file="collision/bolt_long/31.obj" />
+  </asset>
+  <worldbody>
+    <body name="bolt">
+      <freejoint name="bolt_free" />
+      <inertial pos="0.005629976 -2.371134e-06 -3.075436e-06" mass="0.002597949" fullinertia="5.025253e-08 4.546449e-07 4.546574e-07 -3.601846e-10 2.948925e-11 1.417913e-11" />
+      <geom name="bolt_long_visual" type="mesh" mesh="v_bolt_long" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0.006475 0 0" />
+      <geom name="bolt_long_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_00" pos="0.006475 0 0" />
+      <geom name="bolt_long_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_01" pos="0.006475 0 0" />
+      <geom name="bolt_long_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_02" pos="0.006475 0 0" />
+      <geom name="bolt_long_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_03" pos="0.006475 0 0" />
+      <geom name="bolt_long_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_04" pos="0.006475 0 0" />
+      <geom name="bolt_long_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_05" pos="0.006475 0 0" />
+      <geom name="bolt_long_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_06" pos="0.006475 0 0" />
+      <geom name="bolt_long_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_07" pos="0.006475 0 0" />
+      <geom name="bolt_long_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_08" pos="0.006475 0 0" />
+      <geom name="bolt_long_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_09" pos="0.006475 0 0" />
+      <geom name="bolt_long_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_10" pos="0.006475 0 0" />
+      <geom name="bolt_long_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_11" pos="0.006475 0 0" />
+      <geom name="bolt_long_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_12" pos="0.006475 0 0" />
+      <geom name="bolt_long_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_13" pos="0.006475 0 0" />
+      <geom name="bolt_long_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_14" pos="0.006475 0 0" />
+      <geom name="bolt_long_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_15" pos="0.006475 0 0" />
+      <geom name="bolt_long_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_16" pos="0.006475 0 0" />
+      <geom name="bolt_long_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_17" pos="0.006475 0 0" />
+      <geom name="bolt_long_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_18" pos="0.006475 0 0" />
+      <geom name="bolt_long_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_19" pos="0.006475 0 0" />
+      <geom name="bolt_long_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_20" pos="0.006475 0 0" />
+      <geom name="bolt_long_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_21" pos="0.006475 0 0" />
+      <geom name="bolt_long_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_22" pos="0.006475 0 0" />
+      <geom name="bolt_long_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_23" pos="0.006475 0 0" />
+      <geom name="bolt_long_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_24" pos="0.006475 0 0" />
+      <geom name="bolt_long_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_25" pos="0.006475 0 0" />
+      <geom name="bolt_long_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_26" pos="0.006475 0 0" />
+      <geom name="bolt_long_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_27" pos="0.006475 0 0" />
+      <geom name="bolt_long_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_28" pos="0.006475 0 0" />
+      <geom name="bolt_long_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_29" pos="0.006475 0 0" />
+      <geom name="bolt_long_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_30" pos="0.006475 0 0" />
+      <geom name="bolt_long_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_long_31" pos="0.006475 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,57 @@
+<mujoco model="contactbench_key_1_key_1">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_key_1" file="visual/key_1.stl" />
+    <mesh name="c_key_1_custom_00" file="collision/key_1_custom/00.obj" />
+    <mesh name="c_key_1_custom_01" file="collision/key_1_custom/01.obj" />
+    <mesh name="c_key_1_custom_02" file="collision/key_1_custom/02.obj" />
+    <mesh name="c_key_1_custom_03" file="collision/key_1_custom/03.obj" />
+    <mesh name="c_key_1_custom_04" file="collision/key_1_custom/04.obj" />
+    <mesh name="c_key_1_custom_05" file="collision/key_1_custom/05.obj" />
+    <mesh name="c_key_1_custom_06" file="collision/key_1_custom/06.obj" />
+    <mesh name="c_key_1_custom_07" file="collision/key_1_custom/07.obj" />
+    <mesh name="c_key_1_custom_08" file="collision/key_1_custom/08.obj" />
+    <mesh name="c_key_1_custom_09" file="collision/key_1_custom/09.obj" />
+    <mesh name="c_key_1_custom_10" file="collision/key_1_custom/10.obj" />
+    <mesh name="c_key_1_custom_11" file="collision/key_1_custom/11.obj" />
+    <mesh name="c_key_1_custom_12" file="collision/key_1_custom/12.obj" />
+    <mesh name="c_key_1_custom_13" file="collision/key_1_custom/13.obj" />
+    <mesh name="c_key_1_custom_14" file="collision/key_1_custom/14.obj" />
+    <mesh name="c_key_1_custom_15" file="collision/key_1_custom/15.obj" />
+    <mesh name="c_key_1_custom_16" file="collision/key_1_custom/16.obj" />
+    <mesh name="c_key_1_custom_17" file="collision/key_1_custom/17.obj" />
+    <mesh name="c_key_1_custom_18" file="collision/key_1_custom/18.obj" />
+    <mesh name="c_key_1_custom_19" file="collision/key_1_custom/19.obj" />
+    <mesh name="c_key_1_custom_20" file="collision/key_1_custom/20.obj" />
+    <mesh name="c_key_1_custom_21" file="collision/key_1_custom/21.obj" />
+  </asset>
+  <worldbody>
+    <body name="key_1">
+      <freejoint name="key_1_free" />
+      <inertial pos="-0.006034741 -0.0002438352 -1.051929e-05" mass="0.001374439" fullinertia="3.261734e-08 2.025277e-07 2.338086e-07 5.710181e-09 2.752598e-10 -5.637608e-11" />
+      <geom name="key_1_visual" type="mesh" mesh="v_key_1" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_blade_cap" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_00" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_blade_spine" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_01" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_blade_band" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_02" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_blade_column" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_03" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_blade_web" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_04" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_05" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_06" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_07" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_08" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_09" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_10" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_11" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_12" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_13" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_14" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_15" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_16" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_17" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_18" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_19" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_20" pos="-0.01379287 0 -0.00125" />
+      <geom name="key_1_bow_16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_key_1_custom_21" pos="-0.01379287 0 -0.00125" />
+    </body>
+  </worldbody>
+</mujoco>

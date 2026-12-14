@@ -1,0 +1,76 @@
+<mujoco model="contactbench_bottle_3_t3_bottle">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_bottle_3_3_rev" file="visual/bottle_3_3_rev.stl" />
+    <mesh name="c_bottle_3_3_rev_00" file="collision/bottle_3_3_rev/00.obj" />
+    <mesh name="c_bottle_3_3_rev_01" file="collision/bottle_3_3_rev/01.obj" />
+    <mesh name="c_bottle_3_3_rev_02" file="collision/bottle_3_3_rev/02.obj" />
+    <mesh name="c_bottle_3_3_rev_03" file="collision/bottle_3_3_rev/03.obj" />
+    <mesh name="c_bottle_3_3_rev_04" file="collision/bottle_3_3_rev/04.obj" />
+    <mesh name="c_bottle_3_3_rev_05" file="collision/bottle_3_3_rev/05.obj" />
+    <mesh name="c_bottle_3_3_rev_06" file="collision/bottle_3_3_rev/06.obj" />
+    <mesh name="c_bottle_3_3_rev_07" file="collision/bottle_3_3_rev/07.obj" />
+    <mesh name="c_bottle_3_3_rev_08" file="collision/bottle_3_3_rev/08.obj" />
+    <mesh name="c_bottle_3_3_rev_09" file="collision/bottle_3_3_rev/09.obj" />
+    <mesh name="c_bottle_3_3_rev_10" file="collision/bottle_3_3_rev/10.obj" />
+    <mesh name="c_bottle_3_3_rev_11" file="collision/bottle_3_3_rev/11.obj" />
+    <mesh name="c_bottle_3_3_rev_12" file="collision/bottle_3_3_rev/12.obj" />
+    <mesh name="c_bottle_3_3_rev_13" file="collision/bottle_3_3_rev/13.obj" />
+    <mesh name="c_bottle_3_3_rev_14" file="collision/bottle_3_3_rev/14.obj" />
+    <mesh name="c_bottle_3_3_rev_15" file="collision/bottle_3_3_rev/15.obj" />
+    <mesh name="c_bottle_3_3_rev_16" file="collision/bottle_3_3_rev/16.obj" />
+    <mesh name="c_bottle_3_3_rev_17" file="collision/bottle_3_3_rev/17.obj" />
+    <mesh name="c_bottle_3_3_rev_18" file="collision/bottle_3_3_rev/18.obj" />
+    <mesh name="c_bottle_3_3_rev_19" file="collision/bottle_3_3_rev/19.obj" />
+    <mesh name="c_bottle_3_3_rev_20" file="collision/bottle_3_3_rev/20.obj" />
+    <mesh name="c_bottle_3_3_rev_21" file="collision/bottle_3_3_rev/21.obj" />
+    <mesh name="c_bottle_3_3_rev_22" file="collision/bottle_3_3_rev/22.obj" />
+    <mesh name="c_bottle_3_3_rev_23" file="collision/bottle_3_3_rev/23.obj" />
+    <mesh name="c_bottle_3_3_rev_24" file="collision/bottle_3_3_rev/24.obj" />
+    <mesh name="c_bottle_3_3_rev_25" file="collision/bottle_3_3_rev/25.obj" />
+    <mesh name="c_bottle_3_3_rev_26" file="collision/bottle_3_3_rev/26.obj" />
+    <mesh name="c_bottle_3_3_rev_27" file="collision/bottle_3_3_rev/27.obj" />
+    <mesh name="c_bottle_3_3_rev_28" file="collision/bottle_3_3_rev/28.obj" />
+    <mesh name="c_bottle_3_3_rev_29" file="collision/bottle_3_3_rev/29.obj" />
+    <mesh name="c_bottle_3_3_rev_30" file="collision/bottle_3_3_rev/30.obj" />
+    <mesh name="c_bottle_3_3_rev_31" file="collision/bottle_3_3_rev/31.obj" />
+  </asset>
+  <worldbody>
+    <body name="bottle">
+      <inertial pos="1.787184e-05 -2.295559e-05 -0.008070536" mass="0.0503802" fullinertia="9.989885e-05 9.987323e-05 6.622114e-05 1.983765e-09 -3.670846e-08 6.41706e-08" />
+      <geom name="bottle_3_3_rev_visual" type="mesh" mesh="v_bottle_3_3_rev" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_00" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_01" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_02" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_03" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_04" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_05" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_06" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_07" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_08" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_09" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_10" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_11" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_12" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_13" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_14" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_15" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_16" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_17" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_18" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_19" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_20" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_21" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_22" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_23" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_24" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_25" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_26" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_27" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_28" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_29" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_30" pos="0 0 0.04747" />
+      <geom name="bottle_3_3_rev_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_3_3_rev_31" pos="0 0 0.04747" />
+    </body>
+  </worldbody>
+</mujoco>

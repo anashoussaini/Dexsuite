@@ -1,0 +1,150 @@
+<mujoco model="contactbench_bolt_l9_installed-nut">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_bolt_9_rev" file="visual/bolt_9_rev.stl" />
+    <mesh name="c_bolt_9_rev_00" file="collision/bolt_9_rev/00.obj" />
+    <mesh name="c_bolt_9_rev_01" file="collision/bolt_9_rev/01.obj" />
+    <mesh name="c_bolt_9_rev_02" file="collision/bolt_9_rev/02.obj" />
+    <mesh name="c_bolt_9_rev_03" file="collision/bolt_9_rev/03.obj" />
+    <mesh name="c_bolt_9_rev_04" file="collision/bolt_9_rev/04.obj" />
+    <mesh name="c_bolt_9_rev_05" file="collision/bolt_9_rev/05.obj" />
+    <mesh name="c_bolt_9_rev_06" file="collision/bolt_9_rev/06.obj" />
+    <mesh name="c_bolt_9_rev_07" file="collision/bolt_9_rev/07.obj" />
+    <mesh name="c_bolt_9_rev_08" file="collision/bolt_9_rev/08.obj" />
+    <mesh name="c_bolt_9_rev_09" file="collision/bolt_9_rev/09.obj" />
+    <mesh name="c_bolt_9_rev_10" file="collision/bolt_9_rev/10.obj" />
+    <mesh name="c_bolt_9_rev_11" file="collision/bolt_9_rev/11.obj" />
+    <mesh name="c_bolt_9_rev_12" file="collision/bolt_9_rev/12.obj" />
+    <mesh name="c_bolt_9_rev_13" file="collision/bolt_9_rev/13.obj" />
+    <mesh name="c_bolt_9_rev_14" file="collision/bolt_9_rev/14.obj" />
+    <mesh name="c_bolt_9_rev_15" file="collision/bolt_9_rev/15.obj" />
+    <mesh name="c_bolt_9_rev_16" file="collision/bolt_9_rev/16.obj" />
+    <mesh name="c_bolt_9_rev_17" file="collision/bolt_9_rev/17.obj" />
+    <mesh name="c_bolt_9_rev_18" file="collision/bolt_9_rev/18.obj" />
+    <mesh name="c_bolt_9_rev_19" file="collision/bolt_9_rev/19.obj" />
+    <mesh name="c_bolt_9_rev_20" file="collision/bolt_9_rev/20.obj" />
+    <mesh name="c_bolt_9_rev_21" file="collision/bolt_9_rev/21.obj" />
+    <mesh name="c_bolt_9_rev_22" file="collision/bolt_9_rev/22.obj" />
+    <mesh name="c_bolt_9_rev_23" file="collision/bolt_9_rev/23.obj" />
+    <mesh name="c_bolt_9_rev_24" file="collision/bolt_9_rev/24.obj" />
+    <mesh name="c_bolt_9_rev_25" file="collision/bolt_9_rev/25.obj" />
+    <mesh name="c_bolt_9_rev_26" file="collision/bolt_9_rev/26.obj" />
+    <mesh name="c_bolt_9_rev_27" file="collision/bolt_9_rev/27.obj" />
+    <mesh name="c_bolt_9_rev_28" file="collision/bolt_9_rev/28.obj" />
+    <mesh name="c_bolt_9_rev_29" file="collision/bolt_9_rev/29.obj" />
+    <mesh name="c_bolt_9_rev_30" file="collision/bolt_9_rev/30.obj" />
+    <mesh name="c_bolt_9_rev_31" file="collision/bolt_9_rev/31.obj" />
+    <mesh name="v_nut" file="../../nut/meshes/visual/nut.stl" />
+    <mesh name="c_nut_00" file="../../nut/meshes/collision/nut/00.obj" />
+    <mesh name="c_nut_01" file="../../nut/meshes/collision/nut/01.obj" />
+    <mesh name="c_nut_02" file="../../nut/meshes/collision/nut/02.obj" />
+    <mesh name="c_nut_03" file="../../nut/meshes/collision/nut/03.obj" />
+    <mesh name="c_nut_04" file="../../nut/meshes/collision/nut/04.obj" />
+    <mesh name="c_nut_05" file="../../nut/meshes/collision/nut/05.obj" />
+    <mesh name="c_nut_06" file="../../nut/meshes/collision/nut/06.obj" />
+    <mesh name="c_nut_07" file="../../nut/meshes/collision/nut/07.obj" />
+    <mesh name="c_nut_08" file="../../nut/meshes/collision/nut/08.obj" />
+    <mesh name="c_nut_09" file="../../nut/meshes/collision/nut/09.obj" />
+    <mesh name="c_nut_10" file="../../nut/meshes/collision/nut/10.obj" />
+    <mesh name="c_nut_11" file="../../nut/meshes/collision/nut/11.obj" />
+    <mesh name="c_nut_12" file="../../nut/meshes/collision/nut/12.obj" />
+    <mesh name="c_nut_13" file="../../nut/meshes/collision/nut/13.obj" />
+    <mesh name="c_nut_14" file="../../nut/meshes/collision/nut/14.obj" />
+    <mesh name="c_nut_15" file="../../nut/meshes/collision/nut/15.obj" />
+    <mesh name="c_nut_16" file="../../nut/meshes/collision/nut/16.obj" />
+    <mesh name="c_nut_17" file="../../nut/meshes/collision/nut/17.obj" />
+    <mesh name="c_nut_18" file="../../nut/meshes/collision/nut/18.obj" />
+    <mesh name="c_nut_19" file="../../nut/meshes/collision/nut/19.obj" />
+    <mesh name="c_nut_20" file="../../nut/meshes/collision/nut/20.obj" />
+    <mesh name="c_nut_21" file="../../nut/meshes/collision/nut/21.obj" />
+    <mesh name="c_nut_22" file="../../nut/meshes/collision/nut/22.obj" />
+    <mesh name="c_nut_23" file="../../nut/meshes/collision/nut/23.obj" />
+    <mesh name="c_nut_24" file="../../nut/meshes/collision/nut/24.obj" />
+    <mesh name="c_nut_25" file="../../nut/meshes/collision/nut/25.obj" />
+    <mesh name="c_nut_26" file="../../nut/meshes/collision/nut/26.obj" />
+    <mesh name="c_nut_27" file="../../nut/meshes/collision/nut/27.obj" />
+    <mesh name="c_nut_28" file="../../nut/meshes/collision/nut/28.obj" />
+    <mesh name="c_nut_29" file="../../nut/meshes/collision/nut/29.obj" />
+    <mesh name="c_nut_30" file="../../nut/meshes/collision/nut/30.obj" />
+    <mesh name="c_nut_31" file="../../nut/meshes/collision/nut/31.obj" />
+  </asset>
+  <worldbody>
+    <body name="bolt">
+      <geom name="bolt_9_rev_visual" type="mesh" mesh="v_bolt_9_rev" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" />
+      <geom name="bolt_9_rev_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_00" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_01" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_02" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_03" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_04" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_05" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_06" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_07" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_08" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_09" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_10" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_11" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_12" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_13" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_14" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_15" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_16" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_17" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_18" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_19" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_20" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_21" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_22" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_23" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_24" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_25" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_26" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_27" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_28" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_29" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_30" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <geom name="bolt_9_rev_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bolt_9_rev_31" pos="0 0 0.0002750001" quat="0.7071068 0 0.7071068 0" contype="2" conaffinity="3" />
+      <inertial pos="-5.057319e-06 1.994399e-06 -0.004405205" mass="0.001996155" fullinertia="1.695313e-07 1.695121e-07 4.405307e-08 -1.313085e-11 2.268788e-10 2.185594e-10" />
+      <body name="nut" pos="0 0 -0.004213561" quat="0.9704162 0 0 -0.2414381">
+        <inertial pos="2.071455e-05 -1.753125e-08 -1.193992e-08" mass="0.000954416" fullinertia="2.529721e-08 2.538667e-08 4.31535e-08 0 0 1.270446e-10" />
+        <joint name="nut_rise" type="slide" pos="0 0 0" axis="0 0 1" range="0 0.01984" armature="0.09905" damping="0" solimplimit="0.98963 0.98963 0.001 0.5 2" solreflimit="0.00404151 0.994851" />
+        <joint name="nut_turn" type="hinge" pos="0 0 0" axis="0 0 1" limited="false" armature="1.157e-06" damping="0" frictionloss="1.573e-05" solimplimit="0.9999 0.9999 0.001 0.5 2" solreflimit="0.004 1" />
+        <geom name="nut_visual" type="mesh" mesh="v_nut" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0 0 -0.003498076" />
+        <geom name="nut_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_00" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_01" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_02" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_03" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_04" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_05" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_06" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_07" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_08" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_09" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_10" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_11" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_12" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_13" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_14" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_15" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_16" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_17" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_18" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_19" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_20" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_21" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_22" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_23" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_24" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_25" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_26" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_27" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_28" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_29" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_30" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+        <geom name="nut_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_nut_31" pos="0 0 -0.003498076" contype="4" conaffinity="5" />
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="nut_helix" joint1="nut_turn" joint2="nut_rise" polycoef="0 2695.06483 0 0 0" solimp="0.9999 0.9999 0.001 0.5 2" solref="0.004 1" />
+  </equality>
+</mujoco>

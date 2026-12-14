@@ -1,0 +1,104 @@
+<mujoco model="contactbench_platform_platform">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_platform_1" file="visual/platform_1.stl" />
+    <mesh name="c_platform_1_00" file="collision/platform_1/00.obj" />
+    <mesh name="c_platform_1_01" file="collision/platform_1/01.obj" />
+    <mesh name="c_platform_1_02" file="collision/platform_1/02.obj" />
+    <mesh name="c_platform_1_03" file="collision/platform_1/03.obj" />
+    <mesh name="c_platform_1_04" file="collision/platform_1/04.obj" />
+    <mesh name="c_platform_1_05" file="collision/platform_1/05.obj" />
+    <mesh name="c_platform_1_06" file="collision/platform_1/06.obj" />
+    <mesh name="c_platform_1_07" file="collision/platform_1/07.obj" />
+    <mesh name="c_platform_1_08" file="collision/platform_1/08.obj" />
+    <mesh name="c_platform_1_09" file="collision/platform_1/09.obj" />
+    <mesh name="c_platform_1_10" file="collision/platform_1/10.obj" />
+    <mesh name="c_platform_1_11" file="collision/platform_1/11.obj" />
+    <mesh name="c_platform_1_12" file="collision/platform_1/12.obj" />
+    <mesh name="c_platform_1_13" file="collision/platform_1/13.obj" />
+    <mesh name="c_platform_1_14" file="collision/platform_1/14.obj" />
+    <mesh name="c_platform_1_15" file="collision/platform_1/15.obj" />
+    <mesh name="c_platform_1_16" file="collision/platform_1/16.obj" />
+    <mesh name="c_platform_1_17" file="collision/platform_1/17.obj" />
+    <mesh name="c_platform_1_18" file="collision/platform_1/18.obj" />
+    <mesh name="c_platform_1_19" file="collision/platform_1/19.obj" />
+    <mesh name="c_platform_1_20" file="collision/platform_1/20.obj" />
+    <mesh name="c_platform_1_21" file="collision/platform_1/21.obj" />
+    <mesh name="v_platform_2" file="visual/platform_2.stl" />
+    <mesh name="c_platform_2_00" file="collision/platform_2/00.obj" />
+    <mesh name="c_platform_2_01" file="collision/platform_2/01.obj" />
+    <mesh name="c_platform_2_02" file="collision/platform_2/02.obj" />
+    <mesh name="c_platform_2_03" file="collision/platform_2/03.obj" />
+    <mesh name="c_platform_2_04" file="collision/platform_2/04.obj" />
+    <mesh name="c_platform_2_05" file="collision/platform_2/05.obj" />
+    <mesh name="c_platform_2_06" file="collision/platform_2/06.obj" />
+    <mesh name="c_platform_2_07" file="collision/platform_2/07.obj" />
+    <mesh name="c_platform_2_08" file="collision/platform_2/08.obj" />
+    <mesh name="c_platform_2_09" file="collision/platform_2/09.obj" />
+    <mesh name="c_platform_2_10" file="collision/platform_2/10.obj" />
+    <mesh name="c_platform_2_11" file="collision/platform_2/11.obj" />
+    <mesh name="c_platform_2_12" file="collision/platform_2/12.obj" />
+    <mesh name="c_platform_2_13" file="collision/platform_2/13.obj" />
+    <mesh name="c_platform_2_14" file="collision/platform_2/14.obj" />
+    <mesh name="c_platform_2_15" file="collision/platform_2/15.obj" />
+    <mesh name="c_platform_2_16" file="collision/platform_2/16.obj" />
+    <mesh name="c_platform_2_17" file="collision/platform_2/17.obj" />
+    <mesh name="c_platform_2_18" file="collision/platform_2/18.obj" />
+    <mesh name="c_platform_2_19" file="collision/platform_2/19.obj" />
+    <mesh name="c_platform_2_20" file="collision/platform_2/20.obj" />
+    <mesh name="c_platform_2_21" file="collision/platform_2/21.obj" />
+  </asset>
+  <worldbody>
+    <body name="platform">
+      <inertial pos="0 -0.01923477 0.001956802" mass="0.5088186" fullinertia="0.003711259 0.00297001 0.006380095 0 0 -5.589758e-05" />
+      <geom name="platform_1_visual" type="mesh" mesh="v_platform_1" contype="0" conaffinity="0" group="2" rgba="0 0 0 1" pos="0 0 -0.03" />
+      <geom name="platform_1_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_00" pos="0 0 -0.03" />
+      <geom name="platform_1_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_01" pos="0 0 -0.03" />
+      <geom name="platform_1_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_02" pos="0 0 -0.03" />
+      <geom name="platform_1_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_03" pos="0 0 -0.03" />
+      <geom name="platform_1_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_04" pos="0 0 -0.03" />
+      <geom name="platform_1_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_05" pos="0 0 -0.03" />
+      <geom name="platform_1_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_06" pos="0 0 -0.03" />
+      <geom name="platform_1_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_07" pos="0 0 -0.03" />
+      <geom name="platform_1_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_08" pos="0 0 -0.03" />
+      <geom name="platform_1_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_09" pos="0 0 -0.03" />
+      <geom name="platform_1_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_10" pos="0 0 -0.03" />
+      <geom name="platform_1_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_11" pos="0 0 -0.03" />
+      <geom name="platform_1_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_12" pos="0 0 -0.03" />
+      <geom name="platform_1_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_13" pos="0 0 -0.03" />
+      <geom name="platform_1_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_14" pos="0 0 -0.03" />
+      <geom name="platform_1_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_15" pos="0 0 -0.03" />
+      <geom name="platform_1_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_16" pos="0 0 -0.03" />
+      <geom name="platform_1_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_17" pos="0 0 -0.03" />
+      <geom name="platform_1_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_18" pos="0 0 -0.03" />
+      <geom name="platform_1_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_19" pos="0 0 -0.03" />
+      <geom name="platform_1_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_20" pos="0 0 -0.03" />
+      <geom name="platform_1_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_1_21" pos="0 0 -0.03" />
+      <geom name="platform_2_visual" type="mesh" mesh="v_platform_2" contype="0" conaffinity="0" group="2" rgba="0 0 0 1" pos="0 0 -0.03" />
+      <geom name="platform_2_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_00" pos="0 0 -0.03" />
+      <geom name="platform_2_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_01" pos="0 0 -0.03" />
+      <geom name="platform_2_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_02" pos="0 0 -0.03" />
+      <geom name="platform_2_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_03" pos="0 0 -0.03" />
+      <geom name="platform_2_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_04" pos="0 0 -0.03" />
+      <geom name="platform_2_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_05" pos="0 0 -0.03" />
+      <geom name="platform_2_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_06" pos="0 0 -0.03" />
+      <geom name="platform_2_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_07" pos="0 0 -0.03" />
+      <geom name="platform_2_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_08" pos="0 0 -0.03" />
+      <geom name="platform_2_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_09" pos="0 0 -0.03" />
+      <geom name="platform_2_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_10" pos="0 0 -0.03" />
+      <geom name="platform_2_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_11" pos="0 0 -0.03" />
+      <geom name="platform_2_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_12" pos="0 0 -0.03" />
+      <geom name="platform_2_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_13" pos="0 0 -0.03" />
+      <geom name="platform_2_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_14" pos="0 0 -0.03" />
+      <geom name="platform_2_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_15" pos="0 0 -0.03" />
+      <geom name="platform_2_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_16" pos="0 0 -0.03" />
+      <geom name="platform_2_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_17" pos="0 0 -0.03" />
+      <geom name="platform_2_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_18" pos="0 0 -0.03" />
+      <geom name="platform_2_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_19" pos="0 0 -0.03" />
+      <geom name="platform_2_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_20" pos="0 0 -0.03" />
+      <geom name="platform_2_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_platform_2_21" pos="0 0 -0.03" />
+      <geom name="acrylic_sheet_visual" type="box" size="0.127 0.127 0.00159" pos="0 0 0.02209" contype="0" conaffinity="0" group="2" rgba="0.8392157 0.8862745 0.9098039 1" />
+      <geom name="acrylic_sheet_c" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.127 0.127 0.00159" pos="0 0 0.02209" />
+    </body>
+  </worldbody>
+</mujoco>

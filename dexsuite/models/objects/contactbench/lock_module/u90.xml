@@ -1,0 +1,176 @@
+<mujoco model="contactbench_lock_module_u90">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_lock_bottom" file="visual/lock_bottom.stl" />
+    <mesh name="c_lock_bottom_00" file="collision/lock_bottom/00.obj" />
+    <mesh name="c_lock_bottom_01" file="collision/lock_bottom/01.obj" />
+    <mesh name="c_lock_bottom_02" file="collision/lock_bottom/02.obj" />
+    <mesh name="c_lock_bottom_03" file="collision/lock_bottom/03.obj" />
+    <mesh name="c_lock_bottom_04" file="collision/lock_bottom/04.obj" />
+    <mesh name="c_lock_bottom_05" file="collision/lock_bottom/05.obj" />
+    <mesh name="c_lock_bottom_06" file="collision/lock_bottom/06.obj" />
+    <mesh name="c_lock_bottom_07" file="collision/lock_bottom/07.obj" />
+    <mesh name="c_lock_bottom_08" file="collision/lock_bottom/08.obj" />
+    <mesh name="c_lock_bottom_09" file="collision/lock_bottom/09.obj" />
+    <mesh name="c_lock_bottom_10" file="collision/lock_bottom/10.obj" />
+    <mesh name="c_lock_bottom_11" file="collision/lock_bottom/11.obj" />
+    <mesh name="c_lock_bottom_12" file="collision/lock_bottom/12.obj" />
+    <mesh name="c_lock_bottom_13" file="collision/lock_bottom/13.obj" />
+    <mesh name="c_lock_bottom_14" file="collision/lock_bottom/14.obj" />
+    <mesh name="c_lock_bottom_15" file="collision/lock_bottom/15.obj" />
+    <mesh name="c_lock_bottom_16" file="collision/lock_bottom/16.obj" />
+    <mesh name="c_lock_bottom_17" file="collision/lock_bottom/17.obj" />
+    <mesh name="c_lock_bottom_18" file="collision/lock_bottom/18.obj" />
+    <mesh name="c_lock_bottom_19" file="collision/lock_bottom/19.obj" />
+    <mesh name="c_lock_bottom_20" file="collision/lock_bottom/20.obj" />
+    <mesh name="c_lock_bottom_21" file="collision/lock_bottom/21.obj" />
+    <mesh name="c_lock_bottom_22" file="collision/lock_bottom/22.obj" />
+    <mesh name="c_lock_bottom_23" file="collision/lock_bottom/23.obj" />
+    <mesh name="c_lock_bottom_24" file="collision/lock_bottom/24.obj" />
+    <mesh name="c_lock_bottom_25" file="collision/lock_bottom/25.obj" />
+    <mesh name="c_lock_bottom_26" file="collision/lock_bottom/26.obj" />
+    <mesh name="c_lock_bottom_27" file="collision/lock_bottom/27.obj" />
+    <mesh name="c_lock_bottom_28" file="collision/lock_bottom/28.obj" />
+    <mesh name="c_lock_bottom_29" file="collision/lock_bottom/29.obj" />
+    <mesh name="c_lock_bottom_30" file="collision/lock_bottom/30.obj" />
+    <mesh name="c_lock_bottom_31" file="collision/lock_bottom/31.obj" />
+    <mesh name="v_lock_top" file="visual/lock_top.stl" />
+    <mesh name="c_lock_top_00" file="collision/lock_top/00.obj" />
+    <mesh name="c_lock_top_01" file="collision/lock_top/01.obj" />
+    <mesh name="c_lock_top_02" file="collision/lock_top/02.obj" />
+    <mesh name="c_lock_top_03" file="collision/lock_top/03.obj" />
+    <mesh name="c_lock_top_04" file="collision/lock_top/04.obj" />
+    <mesh name="c_lock_top_05" file="collision/lock_top/05.obj" />
+    <mesh name="c_lock_top_06" file="collision/lock_top/06.obj" />
+    <mesh name="c_lock_top_07" file="collision/lock_top/07.obj" />
+    <mesh name="c_lock_top_08" file="collision/lock_top/08.obj" />
+    <mesh name="c_lock_top_09" file="collision/lock_top/09.obj" />
+    <mesh name="c_lock_top_10" file="collision/lock_top/10.obj" />
+    <mesh name="c_lock_top_11" file="collision/lock_top/11.obj" />
+    <mesh name="c_lock_top_12" file="collision/lock_top/12.obj" />
+    <mesh name="c_lock_top_13" file="collision/lock_top/13.obj" />
+    <mesh name="c_lock_top_14" file="collision/lock_top/14.obj" />
+    <mesh name="c_lock_top_15" file="collision/lock_top/15.obj" />
+    <mesh name="c_lock_top_16" file="collision/lock_top/16.obj" />
+    <mesh name="c_lock_top_17" file="collision/lock_top/17.obj" />
+    <mesh name="c_lock_top_18" file="collision/lock_top/18.obj" />
+    <mesh name="c_lock_top_19" file="collision/lock_top/19.obj" />
+    <mesh name="c_lock_top_20" file="collision/lock_top/20.obj" />
+    <mesh name="c_lock_top_21" file="collision/lock_top/21.obj" />
+    <mesh name="c_lock_top_22" file="collision/lock_top/22.obj" />
+    <mesh name="c_lock_top_23" file="collision/lock_top/23.obj" />
+    <mesh name="c_lock_top_24" file="collision/lock_top/24.obj" />
+    <mesh name="c_lock_top_25" file="collision/lock_top/25.obj" />
+    <mesh name="c_lock_top_26" file="collision/lock_top/26.obj" />
+    <mesh name="c_lock_top_27" file="collision/lock_top/27.obj" />
+    <mesh name="c_lock_top_28" file="collision/lock_top/28.obj" />
+    <mesh name="c_lock_top_29" file="collision/lock_top/29.obj" />
+    <mesh name="c_lock_top_30" file="collision/lock_top/30.obj" />
+    <mesh name="c_lock_top_31" file="collision/lock_top/31.obj" />
+    <mesh name="v_lock_friction_spring" file="visual/lock_friction_spring.stl" />
+    <mesh name="v_gear_90_deg" file="visual/gear_90_deg.stl" />
+    <mesh name="c_keyway_n" file="collision/keyway/n.obj" />
+    <mesh name="c_keyway_s" file="collision/keyway/s.obj" />
+    <mesh name="c_keyway_e1" file="collision/keyway/e1.obj" />
+    <mesh name="c_keyway_e2" file="collision/keyway/e2.obj" />
+    <mesh name="c_keyway_e3" file="collision/keyway/e3.obj" />
+    <mesh name="c_keyway_w1" file="collision/keyway/w1.obj" />
+    <mesh name="c_keyway_w2" file="collision/keyway/w2.obj" />
+    <mesh name="c_keyway_floor" file="collision/keyway/floor.obj" />
+    <mesh name="v_deadbolt_90_deg" file="visual/deadbolt_90_deg.stl" />
+    <mesh name="c_deadbolt_90_deg_bolt" file="collision/deadbolt_90_deg_bolt.obj" />
+  </asset>
+  <worldbody>
+    <body name="housing">
+      <geom name="lock_bottom_visual" type="mesh" mesh="v_lock_bottom" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0 0 0" />
+      <geom name="lock_bottom_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_00" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_01" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_02" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_03" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_04" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_05" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_06" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_07" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_08" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_09" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_10" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_11" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_12" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_13" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_14" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_15" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_16" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_17" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_18" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_19" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_20" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_21" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_22" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_23" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_24" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_25" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_26" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_27" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_28" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_29" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_30" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_bottom_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_bottom_31" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_visual" type="mesh" mesh="v_lock_top" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0 0 0" />
+      <geom name="lock_top_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_00" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_01" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_02" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_03" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_04" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_05" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_06" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_07" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_08" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_09" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_10" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_11" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_12" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_13" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_14" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_15" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_16" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_17" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_18" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_19" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_20" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_21" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_22" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_23" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_24" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_25" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_26" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_27" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_28" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_29" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_30" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_top_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_lock_top_31" pos="0 0 0" contype="4" conaffinity="5" />
+      <geom name="lock_friction_spring_visual" type="mesh" mesh="v_lock_friction_spring" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" pos="0 0 0" />
+      <body name="plug">
+        <inertial pos="2.957361e-07 -3.175815e-05 0.01818638" mass="0.007643398" fullinertia="1.051766e-06 1.054021e-06 7.075333e-07 -6.162709e-11 -2.387792e-11 2.564216e-09" />
+        <joint name="plug" type="hinge" axis="0 0 1" range="-1.563125 0.020625" armature="0.001" />
+        <geom name="gear_90_deg_visual" type="mesh" mesh="v_gear_90_deg" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+        <geom name="keyway_n" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_n" contype="8" conaffinity="9" />
+        <geom name="keyway_s" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_s" contype="8" conaffinity="9" />
+        <geom name="keyway_e1" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_e1" contype="8" conaffinity="9" />
+        <geom name="keyway_e2" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_e2" contype="8" conaffinity="9" />
+        <geom name="keyway_e3" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_e3" contype="8" conaffinity="9" />
+        <geom name="keyway_w1" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_w1" contype="8" conaffinity="9" />
+        <geom name="keyway_w2" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_w2" contype="8" conaffinity="9" />
+        <geom name="keyway_floor" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyway_floor" contype="8" conaffinity="9" />
+      </body>
+      <body name="deadbolt">
+        <inertial pos="0.0308016 -0.0003226075 0.01135002" mass="0.01038868" fullinertia="2.209951e-06 9.97909e-06 1.202807e-05 -6.113768e-08 9.232678e-12 0" />
+        <joint name="deadbolt" type="slide" axis="-1 0 0" range="-0.00083 0.02551" frictionloss="1.25" solimplimit="0.99 0.99 0.001 0.5 2" />
+        <geom name="deadbolt_90_deg_visual" type="mesh" mesh="v_deadbolt_90_deg" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" />
+        <geom name="deadbolt_bolt" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_deadbolt_90_deg_bolt" contype="2" conaffinity="3" />
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="lock_gear" joint1="deadbolt" joint2="plug" polycoef="0 -0.016 0 0 0" solimp="0.999 0.999 0.001 0.5 2" />
+  </equality>
+</mujoco>

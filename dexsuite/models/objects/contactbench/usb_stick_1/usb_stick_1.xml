@@ -1,0 +1,27 @@
+<mujoco model="contactbench_usb_stick_1_usb_stick_1">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_usb_1" file="visual/usb_1.stl" />
+    <mesh name="c_usb_1_custom_00" file="collision/usb_1_custom/00.obj" />
+    <mesh name="c_usb_1_custom_01" file="collision/usb_1_custom/01.obj" />
+    <mesh name="c_usb_1_custom_02" file="collision/usb_1_custom/02.obj" />
+    <mesh name="c_usb_1_custom_03" file="collision/usb_1_custom/03.obj" />
+    <mesh name="c_usb_1_custom_04" file="collision/usb_1_custom/04.obj" />
+    <mesh name="c_usb_1_custom_05" file="collision/usb_1_custom/05.obj" />
+    <mesh name="c_usb_1_custom_06" file="collision/usb_1_custom/06.obj" />
+  </asset>
+  <worldbody>
+    <body name="usb_stick_1">
+      <freejoint name="usb_stick_1_free" />
+      <inertial pos="-0.00329385 -1.494668e-11 -0.0001306031" mass="0.001478945" fullinertia="3.709023e-08 5.012787e-08 6.839944e-08 0 1.408842e-09 0" />
+      <geom name="usb_1_visual" type="mesh" mesh="v_usb_1" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0 0 0" />
+      <geom name="usb_1_plug_thick_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_1_custom_00" pos="0 0 0" />
+      <geom name="usb_1_plug_thin_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_1_custom_01" pos="0 0 0" />
+      <geom name="usb_1_plug_side_neg0_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_1_custom_02" pos="0 0 0" />
+      <geom name="usb_1_plug_side_pos0_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_1_custom_03" pos="0 0 0" />
+      <geom name="usb_1_plug_side_neg1_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_1_custom_04" pos="0 0 0" />
+      <geom name="usb_1_plug_side_pos1_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_1_custom_05" pos="0 0 0" />
+      <geom name="usb_1_body_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_usb_1_custom_06" pos="0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

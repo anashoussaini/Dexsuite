@@ -1,0 +1,268 @@
+<mujoco model="contactbench_toy_assembly_block_c01-bottom-fixed">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_toy_assembly_block_bottom" file="visual/toy_assembly_block_bottom.stl" />
+    <mesh name="c_bottom_000" file="collision/c01_bottom/000.obj" />
+    <mesh name="c_bottom_001" file="collision/c01_bottom/001.obj" />
+    <mesh name="c_bottom_002" file="collision/c01_bottom/002.obj" />
+    <mesh name="c_bottom_003" file="collision/c01_bottom/003.obj" />
+    <mesh name="c_bottom_004" file="collision/c01_bottom/004.obj" />
+    <mesh name="c_bottom_005" file="collision/c01_bottom/005.obj" />
+    <mesh name="c_bottom_006" file="collision/c01_bottom/006.obj" />
+    <mesh name="c_bottom_007" file="collision/c01_bottom/007.obj" />
+    <mesh name="c_bottom_008" file="collision/c01_bottom/008.obj" />
+    <mesh name="c_bottom_009" file="collision/c01_bottom/009.obj" />
+    <mesh name="c_bottom_010" file="collision/c01_bottom/010.obj" />
+    <mesh name="c_bottom_011" file="collision/c01_bottom/011.obj" />
+    <mesh name="c_bottom_012" file="collision/c01_bottom/012.obj" />
+    <mesh name="c_bottom_013" file="collision/c01_bottom/013.obj" />
+    <mesh name="c_bottom_014" file="collision/c01_bottom/014.obj" />
+    <mesh name="c_bottom_015" file="collision/c01_bottom/015.obj" />
+    <mesh name="c_bottom_016" file="collision/c01_bottom/016.obj" />
+    <mesh name="c_bottom_017" file="collision/c01_bottom/017.obj" />
+    <mesh name="c_bottom_018" file="collision/c01_bottom/018.obj" />
+    <mesh name="c_bottom_019" file="collision/c01_bottom/019.obj" />
+    <mesh name="c_bottom_020" file="collision/c01_bottom/020.obj" />
+    <mesh name="c_bottom_021" file="collision/c01_bottom/021.obj" />
+    <mesh name="c_bottom_022" file="collision/c01_bottom/022.obj" />
+    <mesh name="c_bottom_023" file="collision/c01_bottom/023.obj" />
+    <mesh name="c_bottom_024" file="collision/c01_bottom/024.obj" />
+    <mesh name="c_bottom_025" file="collision/c01_bottom/025.obj" />
+    <mesh name="c_bottom_026" file="collision/c01_bottom/026.obj" />
+    <mesh name="c_bottom_027" file="collision/c01_bottom/027.obj" />
+    <mesh name="c_bottom_028" file="collision/c01_bottom/028.obj" />
+    <mesh name="c_bottom_029" file="collision/c01_bottom/029.obj" />
+    <mesh name="c_bottom_030" file="collision/c01_bottom/030.obj" />
+    <mesh name="c_bottom_031" file="collision/c01_bottom/031.obj" />
+    <mesh name="c_bottom_032" file="collision/c01_bottom/032.obj" />
+    <mesh name="c_bottom_033" file="collision/c01_bottom/033.obj" />
+    <mesh name="c_bottom_034" file="collision/c01_bottom/034.obj" />
+    <mesh name="c_bottom_035" file="collision/c01_bottom/035.obj" />
+    <mesh name="c_bottom_036" file="collision/c01_bottom/036.obj" />
+    <mesh name="c_bottom_037" file="collision/c01_bottom/037.obj" />
+    <mesh name="c_bottom_038" file="collision/c01_bottom/038.obj" />
+    <mesh name="c_bottom_039" file="collision/c01_bottom/039.obj" />
+    <mesh name="c_bottom_040" file="collision/c01_bottom/040.obj" />
+    <mesh name="c_bottom_041" file="collision/c01_bottom/041.obj" />
+    <mesh name="c_bottom_042" file="collision/c01_bottom/042.obj" />
+    <mesh name="c_bottom_043" file="collision/c01_bottom/043.obj" />
+    <mesh name="c_bottom_044" file="collision/c01_bottom/044.obj" />
+    <mesh name="c_bottom_045" file="collision/c01_bottom/045.obj" />
+    <mesh name="c_bottom_046" file="collision/c01_bottom/046.obj" />
+    <mesh name="c_bottom_047" file="collision/c01_bottom/047.obj" />
+    <mesh name="c_bottom_048" file="collision/c01_bottom/048.obj" />
+    <mesh name="c_bottom_049" file="collision/c01_bottom/049.obj" />
+    <mesh name="c_bottom_050" file="collision/c01_bottom/050.obj" />
+    <mesh name="c_bottom_051" file="collision/c01_bottom/051.obj" />
+    <mesh name="c_bottom_052" file="collision/c01_bottom/052.obj" />
+    <mesh name="c_bottom_053" file="collision/c01_bottom/053.obj" />
+    <mesh name="c_bottom_054" file="collision/c01_bottom/054.obj" />
+    <mesh name="c_bottom_055" file="collision/c01_bottom/055.obj" />
+    <mesh name="c_bottom_056" file="collision/c01_bottom/056.obj" />
+    <mesh name="c_bottom_057" file="collision/c01_bottom/057.obj" />
+    <mesh name="c_bottom_058" file="collision/c01_bottom/058.obj" />
+    <mesh name="c_bottom_059" file="collision/c01_bottom/059.obj" />
+    <mesh name="c_bottom_060" file="collision/c01_bottom/060.obj" />
+    <mesh name="c_bottom_061" file="collision/c01_bottom/061.obj" />
+    <mesh name="c_bottom_062" file="collision/c01_bottom/062.obj" />
+    <mesh name="c_bottom_063" file="collision/c01_bottom/063.obj" />
+    <mesh name="c_bottom_064" file="collision/c01_bottom/064.obj" />
+    <mesh name="c_bottom_065" file="collision/c01_bottom/065.obj" />
+    <mesh name="c_bottom_066" file="collision/c01_bottom/066.obj" />
+    <mesh name="c_bottom_067" file="collision/c01_bottom/067.obj" />
+    <mesh name="c_bottom_068" file="collision/c01_bottom/068.obj" />
+    <mesh name="c_bottom_069" file="collision/c01_bottom/069.obj" />
+    <mesh name="c_bottom_070" file="collision/c01_bottom/070.obj" />
+    <mesh name="c_bottom_071" file="collision/c01_bottom/071.obj" />
+    <mesh name="c_bottom_072" file="collision/c01_bottom/072.obj" />
+    <mesh name="c_bottom_073" file="collision/c01_bottom/073.obj" />
+    <mesh name="c_bottom_074" file="collision/c01_bottom/074.obj" />
+    <mesh name="c_bottom_075" file="collision/c01_bottom/075.obj" />
+    <mesh name="c_bottom_076" file="collision/c01_bottom/076.obj" />
+    <mesh name="c_bottom_077" file="collision/c01_bottom/077.obj" />
+    <mesh name="c_bottom_078" file="collision/c01_bottom/078.obj" />
+    <mesh name="c_bottom_079" file="collision/c01_bottom/079.obj" />
+    <mesh name="c_bottom_080" file="collision/c01_bottom/080.obj" />
+    <mesh name="c_bottom_081" file="collision/c01_bottom/081.obj" />
+    <mesh name="c_bottom_082" file="collision/c01_bottom/082.obj" />
+    <mesh name="c_bottom_083" file="collision/c01_bottom/083.obj" />
+    <mesh name="c_bottom_084" file="collision/c01_bottom/084.obj" />
+    <mesh name="c_bottom_085" file="collision/c01_bottom/085.obj" />
+    <mesh name="c_bottom_086" file="collision/c01_bottom/086.obj" />
+    <mesh name="c_bottom_087" file="collision/c01_bottom/087.obj" />
+    <mesh name="c_bottom_088" file="collision/c01_bottom/088.obj" />
+    <mesh name="c_bottom_089" file="collision/c01_bottom/089.obj" />
+    <mesh name="c_bottom_090" file="collision/c01_bottom/090.obj" />
+    <mesh name="c_bottom_091" file="collision/c01_bottom/091.obj" />
+    <mesh name="c_bottom_092" file="collision/c01_bottom/092.obj" />
+    <mesh name="c_bottom_093" file="collision/c01_bottom/093.obj" />
+    <mesh name="c_bottom_094" file="collision/c01_bottom/094.obj" />
+    <mesh name="c_bottom_095" file="collision/c01_bottom/095.obj" />
+    <mesh name="c_bottom_096" file="collision/c01_bottom/096.obj" />
+    <mesh name="c_bottom_097" file="collision/c01_bottom/097.obj" />
+    <mesh name="c_bottom_098" file="collision/c01_bottom/098.obj" />
+    <mesh name="c_bottom_099" file="collision/c01_bottom/099.obj" />
+    <mesh name="c_bottom_100" file="collision/c01_bottom/100.obj" />
+    <mesh name="c_bottom_101" file="collision/c01_bottom/101.obj" />
+    <mesh name="c_bottom_102" file="collision/c01_bottom/102.obj" />
+    <mesh name="c_bottom_103" file="collision/c01_bottom/103.obj" />
+    <mesh name="c_bottom_104" file="collision/c01_bottom/104.obj" />
+    <mesh name="c_bottom_105" file="collision/c01_bottom/105.obj" />
+    <mesh name="c_bottom_106" file="collision/c01_bottom/106.obj" />
+    <mesh name="c_bottom_107" file="collision/c01_bottom/107.obj" />
+    <mesh name="c_bottom_108" file="collision/c01_bottom/108.obj" />
+    <mesh name="c_bottom_109" file="collision/c01_bottom/109.obj" />
+    <mesh name="c_bottom_110" file="collision/c01_bottom/110.obj" />
+    <mesh name="c_bottom_111" file="collision/c01_bottom/111.obj" />
+    <mesh name="c_bottom_112" file="collision/c01_bottom/112.obj" />
+    <mesh name="c_bottom_113" file="collision/c01_bottom/113.obj" />
+    <mesh name="c_bottom_114" file="collision/c01_bottom/114.obj" />
+    <mesh name="c_bottom_115" file="collision/c01_bottom/115.obj" />
+    <mesh name="c_bottom_116" file="collision/c01_bottom/116.obj" />
+    <mesh name="c_bottom_117" file="collision/c01_bottom/117.obj" />
+    <mesh name="c_bottom_118" file="collision/c01_bottom/118.obj" />
+    <mesh name="c_bottom_119" file="collision/c01_bottom/119.obj" />
+    <mesh name="c_bottom_120" file="collision/c01_bottom/120.obj" />
+    <mesh name="c_bottom_121" file="collision/c01_bottom/121.obj" />
+    <mesh name="c_bottom_122" file="collision/c01_bottom/122.obj" />
+    <mesh name="c_bottom_123" file="collision/c01_bottom/123.obj" />
+    <mesh name="c_bottom_124" file="collision/c01_bottom/124.obj" />
+    <mesh name="s_bottom_0" file="collision/c01_bottom/slab0.obj" />
+    <mesh name="s_bottom_1" file="collision/c01_bottom/slab1.obj" />
+    <mesh name="s_bottom_2" file="collision/c01_bottom/slab2.obj" />
+  </asset>
+  <worldbody>
+    <body name="toy_block_bottom">
+      <inertial pos="-1.01347585e-10 -8.89346928e-19 -0.00445684103" mass="0.010892348" fullinertia="9.83228966e-07 5.96445016e-06 6.7452804e-06 2.24218266e-13 -1.03735376e-15 -6.94570602e-23" />
+      <geom name="toy_assembly_block_bottom_visual" type="mesh" mesh="v_toy_assembly_block_bottom" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c000" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_000" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c001" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_001" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c002" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_002" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c003" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_003" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c004" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_004" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c005" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_005" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c006" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_006" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c007" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_007" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c008" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_008" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c009" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_009" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c010" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_010" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c011" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_011" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c012" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_012" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c013" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_013" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c014" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_014" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c015" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_015" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c016" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_016" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c017" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_017" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c018" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_018" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c019" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_019" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c020" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_020" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c021" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_021" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c022" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_022" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c023" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_023" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c024" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_024" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c025" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_025" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c026" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_026" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c027" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_027" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c028" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_028" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c029" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_029" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c030" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_030" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c031" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_031" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c032" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_032" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c033" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_033" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c034" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_034" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c035" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_035" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c036" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_036" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c037" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_037" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c038" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_038" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c039" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_039" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c040" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_040" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c041" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_041" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c042" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_042" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c043" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_043" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c044" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_044" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c045" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_045" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c046" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_046" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c047" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_047" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c048" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_048" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_c049" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_049" pos="0 0 -0.01025" />
+      <geom name="toy_assembly_block_bottom_skin050" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_050" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin051" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_051" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin052" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_052" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin053" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_053" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin054" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_054" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin055" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_055" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin056" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_056" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin057" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_057" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin058" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_058" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin059" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_059" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin060" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_060" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin061" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_061" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin062" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_062" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin063" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_063" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin064" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_064" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin065" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_065" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin066" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_066" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin067" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_067" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin068" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_068" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin069" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_069" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin070" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_070" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin071" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_071" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin072" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_072" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin073" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_073" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin074" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_074" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin075" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_075" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin076" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_076" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin077" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_077" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin078" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_078" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin079" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_079" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin080" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_080" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin081" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_081" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin082" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_082" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin083" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_083" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin084" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_084" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin085" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_085" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin086" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_086" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin087" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_087" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin088" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_088" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin089" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_089" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin090" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_090" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin091" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_091" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin092" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_092" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin093" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_093" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin094" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_094" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin095" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_095" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin096" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_096" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin097" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_097" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin098" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_098" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin099" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_099" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin100" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_100" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin101" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_101" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin102" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_102" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin103" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_103" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin104" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_104" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin105" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_105" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin106" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_106" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin107" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_107" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin108" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_108" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin109" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_109" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin110" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_110" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin111" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_111" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin112" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_112" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin113" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_113" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin114" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_114" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin115" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_115" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin116" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_116" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin117" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_117" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin118" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_118" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin119" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_119" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin120" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_120" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin121" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_121" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin122" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_122" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin123" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_123" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_skin124" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottom_124" pos="0 0 -0.01025" contype="128" conaffinity="7" />
+      <geom name="toy_assembly_block_bottom_slab0" group="4" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0 0 0 0" type="mesh" mesh="s_bottom_0" pos="0 0 -0.01025" contype="16" conaffinity="32" />
+      <geom name="toy_assembly_block_bottom_slab1" group="4" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0 0 0 0" type="mesh" mesh="s_bottom_1" pos="0 0 -0.01025" contype="16" conaffinity="32" />
+      <geom name="toy_assembly_block_bottom_slab2" group="4" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0 0 0 0" type="mesh" mesh="s_bottom_2" pos="0 0 -0.01025" contype="16" conaffinity="32" />
+    </body>
+  </worldbody>
+</mujoco>

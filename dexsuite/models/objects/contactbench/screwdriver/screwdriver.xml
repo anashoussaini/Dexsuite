@@ -1,0 +1,21 @@
+<mujoco model="contactbench_screwdriver_screwdriver">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_screwdriver" file="visual/screwdriver.stl" />
+    <mesh name="c_screwdriver_00" file="collision/screwdriver/00.obj" />
+    <mesh name="c_screwdriver_01" file="collision/screwdriver/01.obj" />
+    <mesh name="c_screwdriver_02" file="collision/screwdriver/02.obj" />
+    <mesh name="c_screwdriver_03" file="collision/screwdriver/03.obj" />
+  </asset>
+  <worldbody>
+    <body name="screwdriver">
+      <freejoint name="screwdriver_free" />
+      <inertial pos="-0.01986154 7.815648e-09 5.403918e-09" mass="0.005945132" fullinertia="1.119904e-07 4.988351e-06 4.988351e-06 -1.153636e-12 0 0" />
+      <geom name="screwdriver_visual" type="mesh" mesh="v_screwdriver" contype="0" conaffinity="0" group="2" rgba="0.1764706 0.1764706 0.1764706 1" pos="-0.01107743 -7.743073e-05 0" />
+      <geom name="screwdriver_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screwdriver_00" pos="-0.01107743 -7.743073e-05 0" />
+      <geom name="screwdriver_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screwdriver_01" pos="-0.01107743 -7.743073e-05 0" />
+      <geom name="screwdriver_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screwdriver_02" pos="-0.01107743 -7.743073e-05 0" />
+      <geom name="screwdriver_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_screwdriver_03" pos="-0.01107743 -7.743073e-05 0" />
+    </body>
+  </worldbody>
+</mujoco>

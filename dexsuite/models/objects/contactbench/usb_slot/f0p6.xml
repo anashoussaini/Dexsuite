@@ -1,0 +1,70 @@
+<mujoco model="contactbench_usb_slot_f0p6">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_usb_slot_shell" file="visual/usb_slot_shell.stl" />
+    <mesh name="v_usb_slot_center" file="visual/usb_slot_center.stl" />
+    <mesh name="visual_usb_slot_spring_0.6mm_indent_frame" file="visual/usb_slot_spring_0.6mm_indent_frame.stl" />
+    <mesh name="collision_usb_slot_top_wall_0_1" file="collision/usb_slot/top_wall_0_1.obj" />
+    <mesh name="collision_usb_slot_top_wall_1_0" file="collision/usb_slot/top_wall_1_0.obj" />
+    <mesh name="collision_usb_slot_top_wall_1_1" file="collision/usb_slot/top_wall_1_1.obj" />
+    <mesh name="collision_usb_slot_top_wall_2_1" file="collision/usb_slot/top_wall_2_1.obj" />
+    <mesh name="collision_usb_slot_rib_back_00" file="collision/usb_slot/rib_back_00.obj" />
+    <mesh name="collision_usb_slot_rib_back_01" file="collision/usb_slot/rib_back_01.obj" />
+    <mesh name="collision_usb_slot_rib_back_02" file="collision/usb_slot/rib_back_02.obj" />
+    <mesh name="collision_usb_slot_rib_back_03" file="collision/usb_slot/rib_back_03.obj" />
+    <mesh name="collision_usb_slot_rib_back_04" file="collision/usb_slot/rib_back_04.obj" />
+    <mesh name="collision_usb_slot_rib_front_00" file="collision/usb_slot/rib_front_00.obj" />
+    <mesh name="collision_usb_slot_rib_front_01" file="collision/usb_slot/rib_front_01.obj" />
+    <mesh name="collision_usb_slot_rib_front_02" file="collision/usb_slot/rib_front_02.obj" />
+    <mesh name="collision_usb_slot_rib_front_03" file="collision/usb_slot/rib_front_03.obj" />
+    <mesh name="collision_usb_slot_rib_front_04" file="collision/usb_slot/rib_front_04.obj" />
+    <mesh name="collision_usb_slot_centre_key" file="collision/usb_slot/centre_key.obj" />
+    <mesh name="collision_usb_slot_jaws_jaw_right_f0p6" file="collision/usb_slot_jaws/jaw_right_f0p6.obj" />
+    <mesh name="collision_usb_slot_jaws_jaw_left_f0p6" file="collision/usb_slot_jaws/jaw_left_f0p6.obj" />
+  </asset>
+  <worldbody>
+    <body name="slot">
+      <geom name="usb_slot_shell_visual" type="mesh" mesh="v_usb_slot_shell" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      <geom name="usb_slot_center_visual" type="mesh" mesh="v_usb_slot_center" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      <geom name="usb_slot_spring_0.6mm_indent_frame_visual" type="mesh" mesh="visual_usb_slot_spring_0.6mm_indent_frame" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      <geom name="top_wall_0_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0099125 0.0056625 0.0005" pos="-0.0160875 -0.0083375 0.0215" contype="8" conaffinity="9" />
+      <geom name="top_wall_0_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_top_wall_0_1" contype="8" conaffinity="9" />
+      <geom name="top_wall_0_2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0099125 0.0056625 0.0005" pos="0.0160875 -0.0083375 0.0215" contype="8" conaffinity="9" />
+      <geom name="top_wall_1_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_top_wall_1_0" contype="8" conaffinity="9" />
+      <geom name="top_wall_1_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_top_wall_1_1" contype="8" conaffinity="9" />
+      <geom name="top_wall_2_0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0099125 0.0056625 0.0005" pos="-0.0160875 0.0083375 0.0215" contype="8" conaffinity="9" />
+      <geom name="top_wall_2_1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_top_wall_2_1" contype="8" conaffinity="9" />
+      <geom name="top_wall_2_2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0099125 0.0056625 0.0005" pos="0.0160875 0.0083375 0.0215" contype="8" conaffinity="9" />
+      <geom name="wall_left" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.00135 0.014 0.0105" pos="-0.02465 0 0.0105" contype="8" conaffinity="9" />
+      <geom name="wall_right" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.001349999 0.014 0.0105" pos="0.02465 0 0.0105" contype="8" conaffinity="9" />
+      <geom name="wall_front" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0233 0.002975 0.0105" pos="9.536743e-10 -0.011025 0.0105" contype="8" conaffinity="9" />
+      <geom name="wall_back" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0233 0.0042875 0.0105" pos="9.536743e-10 0.0097125 0.0105" contype="8" conaffinity="9" />
+      <geom name="rib_back_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_back_00" contype="8" conaffinity="9" />
+      <geom name="rib_back_01" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_back_01" contype="8" conaffinity="9" />
+      <geom name="rib_back_02" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_back_02" contype="8" conaffinity="9" />
+      <geom name="rib_back_03" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_back_03" contype="8" conaffinity="9" />
+      <geom name="rib_back_04" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_back_04" contype="8" conaffinity="9" />
+      <geom name="rib_front_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_front_00" contype="8" conaffinity="9" />
+      <geom name="rib_front_01" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_front_01" contype="8" conaffinity="9" />
+      <geom name="rib_front_02" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_front_02" contype="8" conaffinity="9" />
+      <geom name="rib_front_03" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_front_03" contype="8" conaffinity="9" />
+      <geom name="rib_front_04" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_rib_front_04" contype="8" conaffinity="9" />
+      <geom name="wall_front_inner_00" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0157 0.001312 0.0052495" pos="0 -0.006737 0.0157495" contype="8" conaffinity="9" />
+      <geom name="centre_block" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.0057 0.0034075 0.001" pos="-2.384186e-10 0.0018725 0.009" contype="8" conaffinity="9" />
+      <geom name="centre_base" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="box" size="0.015705 0.0034075 0.004" pos="0 0.0018725 0.004" contype="8" conaffinity="9" />
+      <geom name="centre_key" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_centre_key" contype="8" conaffinity="9" />
+      <body name="jaw_right" pos="0.0069 0 0.0155">
+        <inertial pos="3.795794e-05 7.078033e-10 -0.0001863038" mass="0.03" fullinertia="4.577394e-07 2.299386e-07 2.6716e-07 0 -5.693282e-09 2.19631e-12" />
+        <joint name="jaw_right" type="slide" axis="1 0 0" range="-0.0002 0.0012" stiffness="66000" damping="444.972" armature="1.62" />
+        <geom name="jaw_right_c" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_jaws_jaw_right_f0p6" contype="4" conaffinity="5" />
+        <geom name="jaw_right_visual" type="mesh" mesh="collision_usb_slot_jaws_jaw_right_f0p6" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      </body>
+      <body name="jaw_left" pos="-0.0069 0 0.0155">
+        <inertial pos="-3.796402e-05 -7.127138e-08 -0.0001865088" mass="0.03" fullinertia="4.577726e-07 2.299753e-07 2.671532e-07 0 5.692601e-09 -9.196939e-12" />
+        <joint name="jaw_left" type="slide" axis="-1 0 0" range="-0.0002 0.0012" stiffness="66000" damping="444.972" armature="1.62" />
+        <geom name="jaw_left_c" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="collision_usb_slot_jaws_jaw_left_f0p6" contype="2" conaffinity="3" />
+        <geom name="jaw_left_visual" type="mesh" mesh="collision_usb_slot_jaws_jaw_left_f0p6" contype="0" conaffinity="0" group="2" rgba="0.9647059 0.9647059 0.9529412 1" />
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

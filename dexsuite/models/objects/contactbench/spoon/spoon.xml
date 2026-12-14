@@ -1,0 +1,51 @@
+<mujoco model="contactbench_spoon_spoon">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_spoon" file="visual/spoon.stl" />
+    <mesh name="c_spoon_00" file="collision/spoon/00.obj" />
+    <mesh name="c_spoon_01" file="collision/spoon/01.obj" />
+    <mesh name="c_spoon_02" file="collision/spoon/02.obj" />
+    <mesh name="c_spoon_03" file="collision/spoon/03.obj" />
+    <mesh name="c_spoon_04" file="collision/spoon/04.obj" />
+    <mesh name="c_spoon_05" file="collision/spoon/05.obj" />
+    <mesh name="c_spoon_06" file="collision/spoon/06.obj" />
+    <mesh name="c_spoon_07" file="collision/spoon/07.obj" />
+    <mesh name="c_spoon_08" file="collision/spoon/08.obj" />
+    <mesh name="c_spoon_09" file="collision/spoon/09.obj" />
+    <mesh name="c_spoon_10" file="collision/spoon/10.obj" />
+    <mesh name="c_spoon_11" file="collision/spoon/11.obj" />
+    <mesh name="c_spoon_12" file="collision/spoon/12.obj" />
+    <mesh name="c_spoon_13" file="collision/spoon/13.obj" />
+    <mesh name="c_spoon_14" file="collision/spoon/14.obj" />
+    <mesh name="c_spoon_15" file="collision/spoon/15.obj" />
+    <mesh name="c_spoon_16" file="collision/spoon/16.obj" />
+    <mesh name="c_spoon_17" file="collision/spoon/17.obj" />
+    <mesh name="c_spoon_18" file="collision/spoon/18.obj" />
+  </asset>
+  <worldbody>
+    <body name="spoon">
+      <freejoint name="spoon_free" />
+      <inertial pos="0.02165783 1.190913e-05 -0.00087763" mass="0.008205234" fullinertia="1.038124e-06 2.008961e-05 2.036157e-05 -3.401488e-09 2.424386e-06 1.92333e-10" />
+      <geom name="spoon_visual" type="mesh" mesh="v_spoon" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_00" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_01" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_02" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_03" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_04" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_05" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_06" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_07" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_08" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_09" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_10" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_11" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_12" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_13" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_14" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_15" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_16" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_17" pos="-0.005631065 1.840591e-06 -0.001915449" />
+      <geom name="spoon_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_spoon_18" pos="-0.005631065 1.840591e-06 -0.001915449" />
+    </body>
+  </worldbody>
+</mujoco>

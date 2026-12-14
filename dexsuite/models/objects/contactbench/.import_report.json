@@ -1,0 +1,1494 @@
+{
+ "doorknob-module": {
+  "doorknob_module_bottom": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0515,
+   "max_bulge_mm": 2.503,
+   "pieces": 32
+  },
+  "doorknob_module_top": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0495,
+   "max_bulge_mm": 1.651,
+   "pieces": 32
+  },
+  "doorknob_module_latch_40_deg": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 16,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0025,
+   "max_bulge_mm": 0.409,
+   "pieces": 12
+  },
+  "doorknob_module_latch_48_deg": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 16,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0027,
+   "max_bulge_mm": 0.305,
+   "pieces": 15
+  },
+  "doorknob_module_latch_60_deg": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 16,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0018,
+   "max_bulge_mm": 0.439,
+   "pieces": 16
+  },
+  "doorknob_module_latch_72_deg": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 16,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0014,
+   "max_bulge_mm": 0.475,
+   "pieces": 16
+  },
+  "doorknob_module_latch_80_deg": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 16,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0017,
+   "max_bulge_mm": 0.459,
+   "pieces": 16
+  }
+ },
+ "bottle-1": {
+  "bottle_1_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 2.4012,
+   "max_bulge_mm": 3.717,
+   "pieces": 32
+  },
+  "cap_1_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.436,
+   "max_bulge_mm": 1.708,
+   "pieces": 32
+  },
+  "bottle_1_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 2.4502,
+   "max_bulge_mm": 4.044,
+   "pieces": 32
+  },
+  "cap_1_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.3492,
+   "max_bulge_mm": 1.585,
+   "pieces": 32
+  },
+  "bottle_1_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 2.4502,
+   "max_bulge_mm": 4.037,
+   "pieces": 32
+  },
+  "cap_1_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.4567,
+   "max_bulge_mm": 1.578,
+   "pieces": 32
+  },
+  "bottle_1_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 2.6018,
+   "max_bulge_mm": 3.935,
+   "pieces": 32
+  },
+  "cap_1_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.51,
+   "max_bulge_mm": 1.586,
+   "pieces": 32
+  },
+  "bottle_1_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 2.5545,
+   "max_bulge_mm": 3.717,
+   "pieces": 32
+  },
+  "cap_1_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.4953,
+   "max_bulge_mm": 1.633,
+   "pieces": 32
+  }
+ },
+ "bottle-2": {
+  "bottle_2_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 2.3292,
+   "max_bulge_mm": 3.562,
+   "pieces": 32
+  },
+  "cap_2_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.3231,
+   "max_bulge_mm": 1.636,
+   "pieces": 32
+  },
+  "bottle_2_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 2.5505,
+   "max_bulge_mm": 4.099,
+   "pieces": 32
+  },
+  "cap_2_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.3106,
+   "max_bulge_mm": 1.783,
+   "pieces": 32
+  },
+  "bottle_2_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 2.5265,
+   "max_bulge_mm": 3.851,
+   "pieces": 32
+  },
+  "cap_2_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.3388,
+   "max_bulge_mm": 1.562,
+   "pieces": 32
+  },
+  "bottle_2_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.993,
+   "volume_ratio": 2.3478,
+   "max_bulge_mm": 3.309,
+   "pieces": 32
+  },
+  "cap_2_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.3623,
+   "max_bulge_mm": 1.895,
+   "pieces": 32
+  },
+  "bottle_2_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.969,
+   "volume_ratio": 2.4071,
+   "max_bulge_mm": 4.091,
+   "pieces": 32
+  },
+  "cap_2_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.4509,
+   "max_bulge_mm": 1.729,
+   "pieces": 32
+  }
+ },
+ "bottle-3": {
+  "bottle_3_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.973,
+   "volume_ratio": 2.9074,
+   "max_bulge_mm": 4.44,
+   "pieces": 32
+  },
+  "cap_3_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.1918,
+   "max_bulge_mm": 2.485,
+   "pieces": 32
+  },
+  "bottle_3_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.977,
+   "volume_ratio": 3.1586,
+   "max_bulge_mm": 3.903,
+   "pieces": 32
+  },
+  "cap_3_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.3133,
+   "max_bulge_mm": 2.639,
+   "pieces": 32
+  },
+  "bottle_3_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.998,
+   "volume_ratio": 3.1637,
+   "max_bulge_mm": 4.522,
+   "pieces": 32
+  },
+  "cap_3_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.2446,
+   "max_bulge_mm": 1.939,
+   "pieces": 32
+  },
+  "bottle_3_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.916,
+   "volume_ratio": 2.1774,
+   "max_bulge_mm": 4.164,
+   "pieces": 32
+  },
+  "cap_3_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.974,
+   "volume_ratio": 1.3777,
+   "max_bulge_mm": 2.325,
+   "pieces": 32
+  },
+  "bottle_3_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.719,
+   "volume_ratio": 8.6939,
+   "max_bulge_mm": 4.929,
+   "pieces": 32
+  },
+  "cap_3_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.912,
+   "volume_ratio": 1.3814,
+   "max_bulge_mm": 3.242,
+   "pieces": 32
+  }
+ },
+ "card": {
+  "card": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 0.9998,
+   "max_bulge_mm": 0.026,
+   "pieces": 1
+  }
+ },
+ "card-holder": {
+  "card_holder": {
+   "mode": "coacd",
+   "threshold": 0.01,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0058,
+   "max_bulge_mm": 0.484,
+   "pieces": 64
+  }
+ },
+ "charging-block-1": {
+  "charging_block_1": {
+   "mode": "custom",
+   "shapes": 3
+  }
+ },
+ "charging-block-2": {
+  "charging_block_2": {
+   "mode": "custom",
+   "shapes": 6
+  }
+ },
+ "charging-block-3": {
+  "charging_block_3": {
+   "mode": "custom",
+   "shapes": 13
+  }
+ },
+ "charging-block-4": {
+  "charging_block_4": {
+   "mode": "custom",
+   "shapes": 11
+  }
+ },
+ "cup": {
+  "cup": {
+   "mode": "coacd",
+   "threshold": 0.01,
+   "max_hulls": 96,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.1362,
+   "max_bulge_mm": 0.444,
+   "pieces": 96
+  }
+ },
+ "usb-stick-1": {
+  "usb_1": {
+   "mode": "custom",
+   "shapes": 7
+  }
+ },
+ "usb-stick-2": {
+  "usb_2": {
+   "mode": "custom",
+   "shapes": 7
+  }
+ },
+ "usb-stick-3": {
+  "usb_3": {
+   "mode": "custom",
+   "shapes": 7
+  }
+ },
+ "usb-stick-4": {
+  "usb_4": {
+   "mode": "custom",
+   "shapes": 23
+  }
+ },
+ "fastener-bin": {
+  "fastener_bin": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0146,
+   "max_bulge_mm": 0.365,
+   "pieces": 52
+  }
+ },
+ "hanging-board": {
+  "hanging_board": {
+   "mode": "coacd",
+   "threshold": 0.01,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.3223,
+   "max_bulge_mm": 4.941,
+   "pieces": 64
+  }
+ },
+ "key-1": {
+  "key_1": {
+   "mode": "custom",
+   "shapes": 22
+  }
+ },
+ "key-2": {
+  "key_2": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0227,
+   "max_bulge_mm": 0.401,
+   "pieces": 30
+  }
+ },
+ "key-3": {
+  "key_3": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0333,
+   "max_bulge_mm": 0.469,
+   "pieces": 31
+  }
+ },
+ "key-fob": {
+  "key_fob": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0021,
+   "max_bulge_mm": 0.198,
+   "pieces": 12
+  }
+ },
+ "keyring": {
+  "keyring": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 48,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.028,
+   "max_bulge_mm": 0.149,
+   "pieces": 31
+  }
+ },
+ "lightbulb-1": {
+  "lightbulb_1_55mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.0066,
+   "max_bulge_mm": 0.521,
+   "pieces": 10
+  },
+  "lightbulb_1_55mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.006,
+   "max_bulge_mm": 0.449,
+   "pieces": 12
+  },
+  "lightbulb_1_55mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0044,
+   "max_bulge_mm": 0.638,
+   "pieces": 29
+  },
+  "lightbulb_1_55mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.004,
+   "max_bulge_mm": 0.633,
+   "pieces": 20
+  },
+  "lightbulb_1_55mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0045,
+   "max_bulge_mm": 0.345,
+   "pieces": 18
+  },
+  "lightbulb_1_60mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.0067,
+   "max_bulge_mm": 0.842,
+   "pieces": 19
+  },
+  "lightbulb_1_60mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0069,
+   "max_bulge_mm": 0.834,
+   "pieces": 20
+  },
+  "lightbulb_1_60mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.0053,
+   "max_bulge_mm": 0.707,
+   "pieces": 24
+  },
+  "lightbulb_1_60mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0053,
+   "max_bulge_mm": 0.847,
+   "pieces": 27
+  },
+  "lightbulb_1_60mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0051,
+   "max_bulge_mm": 0.381,
+   "pieces": 28
+  },
+  "lightbulb_1_65mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.998,
+   "volume_ratio": 1.0042,
+   "max_bulge_mm": 0.677,
+   "pieces": 16
+  },
+  "lightbulb_1_65mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.996,
+   "volume_ratio": 1.0046,
+   "max_bulge_mm": 0.815,
+   "pieces": 16
+  },
+  "lightbulb_1_65mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.993,
+   "volume_ratio": 1.0037,
+   "max_bulge_mm": 0.782,
+   "pieces": 17
+  },
+  "lightbulb_1_65mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.994,
+   "volume_ratio": 1.0042,
+   "max_bulge_mm": 0.85,
+   "pieces": 15
+  },
+  "lightbulb_1_65mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0041,
+   "max_bulge_mm": 0.779,
+   "pieces": 18
+  }
+ },
+ "lightbulb-2": {
+  "lightbulb_2_45mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0023,
+   "max_bulge_mm": 0.97,
+   "pieces": 7
+  },
+  "lightbulb_2_45mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0027,
+   "max_bulge_mm": 0.834,
+   "pieces": 6
+  },
+  "lightbulb_2_45mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0019,
+   "max_bulge_mm": 0.592,
+   "pieces": 9
+  },
+  "lightbulb_2_45mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0032,
+   "max_bulge_mm": 0.919,
+   "pieces": 7
+  },
+  "lightbulb_2_45mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0025,
+   "max_bulge_mm": 0.476,
+   "pieces": 10
+  },
+  "lightbulb_2_50mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.002,
+   "max_bulge_mm": 0.905,
+   "pieces": 6
+  },
+  "lightbulb_2_50mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0023,
+   "max_bulge_mm": 0.813,
+   "pieces": 6
+  },
+  "lightbulb_2_50mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0023,
+   "max_bulge_mm": 0.909,
+   "pieces": 7
+  },
+  "lightbulb_2_50mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0023,
+   "max_bulge_mm": 0.896,
+   "pieces": 8
+  },
+  "lightbulb_2_50mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0024,
+   "max_bulge_mm": 0.533,
+   "pieces": 10
+  },
+  "lightbulb_2_55mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0021,
+   "max_bulge_mm": 0.841,
+   "pieces": 5
+  },
+  "lightbulb_2_55mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0015,
+   "max_bulge_mm": 0.745,
+   "pieces": 8
+  },
+  "lightbulb_2_55mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.002,
+   "max_bulge_mm": 0.831,
+   "pieces": 7
+  },
+  "lightbulb_2_55mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.002,
+   "max_bulge_mm": 0.84,
+   "pieces": 8
+  },
+  "lightbulb_2_55mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.0021,
+   "max_bulge_mm": 0.521,
+   "pieces": 10
+  }
+ },
+ "lightbulb-3": {
+  "lightbulb_3_70mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0007,
+   "max_bulge_mm": 0.431,
+   "pieces": 10
+  },
+  "lightbulb_3_70mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.0008,
+   "max_bulge_mm": 0.328,
+   "pieces": 10
+  },
+  "lightbulb_3_70mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0011,
+   "max_bulge_mm": 0.48,
+   "pieces": 12
+  },
+  "lightbulb_3_70mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0012,
+   "max_bulge_mm": 0.417,
+   "pieces": 13
+  },
+  "lightbulb_3_70mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.0013,
+   "max_bulge_mm": 0.237,
+   "pieces": 26
+  },
+  "lightbulb_3_80mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.001,
+   "max_bulge_mm": 0.583,
+   "pieces": 13
+  },
+  "lightbulb_3_80mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.0011,
+   "max_bulge_mm": 0.483,
+   "pieces": 14
+  },
+  "lightbulb_3_80mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0011,
+   "max_bulge_mm": 0.573,
+   "pieces": 14
+  },
+  "lightbulb_3_80mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0014,
+   "max_bulge_mm": 0.456,
+   "pieces": 11
+  },
+  "lightbulb_3_80mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0016,
+   "max_bulge_mm": 0.21,
+   "pieces": 24
+  },
+  "lightbulb_3_90mm_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.996,
+   "volume_ratio": 1.0008,
+   "max_bulge_mm": 0.669,
+   "pieces": 7
+  },
+  "lightbulb_3_90mm_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0007,
+   "max_bulge_mm": 0.454,
+   "pieces": 12
+  },
+  "lightbulb_3_90mm_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0009,
+   "max_bulge_mm": 0.618,
+   "pieces": 12
+  },
+  "lightbulb_3_90mm_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0012,
+   "max_bulge_mm": 0.724,
+   "pieces": 8
+  },
+  "lightbulb_3_90mm_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0012,
+   "max_bulge_mm": 0.411,
+   "pieces": 16
+  }
+ },
+ "lightbulb-slot": {
+  "lightbulb_slot_2_rev": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.1022,
+   "max_bulge_mm": 1.987,
+   "pieces": 64
+  },
+  "lightbulb_slot_2.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.108,
+   "max_bulge_mm": 1.941,
+   "pieces": 64
+  },
+  "lightbulb_slot_3_rev": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.1214,
+   "max_bulge_mm": 2.204,
+   "pieces": 64
+  },
+  "lightbulb_slot_3.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.1184,
+   "max_bulge_mm": 2.158,
+   "pieces": 64
+  },
+  "lightbulb_slot_4_rev": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 0.999,
+   "volume_ratio": 1.1313,
+   "max_bulge_mm": 2.204,
+   "pieces": 64
+  }
+ },
+ "platform": {
+  "platform_1": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0272,
+   "max_bulge_mm": 2.193,
+   "pieces": 22
+  },
+  "platform_2": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0215,
+   "max_bulge_mm": 1.815,
+   "pieces": 22
+  }
+ },
+ "ruler": {
+  "ruler": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0138,
+   "max_bulge_mm": 0.39,
+   "pieces": 7
+  }
+ },
+ "screw": {
+  "screw_6.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0133,
+   "max_bulge_mm": 0.387,
+   "pieces": 32
+  },
+  "screw_7.5_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0142,
+   "max_bulge_mm": 0.469,
+   "pieces": 32
+  }
+ },
+ "bolt": {
+  "bolt_7_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 0.9915,
+   "max_bulge_mm": 0.175,
+   "pieces": 32
+  },
+  "bolt_8_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.998,
+   "volume_ratio": 0.9905,
+   "max_bulge_mm": 0.26,
+   "pieces": 32
+  },
+  "bolt_9_rev": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 0.9936,
+   "max_bulge_mm": 0.2,
+   "pieces": 32
+  },
+  "bolt_long": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 0.998,
+   "volume_ratio": 1.0094,
+   "max_bulge_mm": 0.293,
+   "pieces": 32
+  }
+ },
+ "nut": {
+  "nut": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.149,
+   "max_bulge_mm": 0.977,
+   "pieces": 32
+  }
+ },
+ "allen-key": {
+  "allen_key": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.005,
+   "max_bulge_mm": 0.45,
+   "pieces": 4
+  }
+ },
+ "screwdriver": {
+  "screwdriver": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0052,
+   "max_bulge_mm": 0.529,
+   "pieces": 4
+  }
+ },
+ "wrench": {
+  "wrench": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0182,
+   "max_bulge_mm": 0.577,
+   "pieces": 16
+  }
+ },
+ "toy-assembly-block": {
+  "toy_assembly_block_bottom": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0054,
+   "max_bulge_mm": 0.446,
+   "pieces": 62
+  },
+  "toy_assembly_block_top": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0047,
+   "max_bulge_mm": 0.36,
+   "pieces": 28
+  }
+ },
+ "chopstick": {
+  "chopstick": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0,
+   "max_bulge_mm": 0.086,
+   "pieces": 1
+  }
+ },
+ "fork": {
+  "fork": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.049,
+   "max_bulge_mm": 1.187,
+   "pieces": 10
+  }
+ },
+ "knife": {
+  "knife": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0447,
+   "max_bulge_mm": 1.229,
+   "pieces": 2
+  }
+ },
+ "spoon": {
+  "spoon": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.2525,
+   "max_bulge_mm": 1.594,
+   "pieces": 19
+  }
+ },
+ "utensil-bin-horizontal": {
+  "utensil_bin_horizontal": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.079,
+   "max_bulge_mm": 1.21,
+   "pieces": 23
+  }
+ },
+ "utensil-bin-vertical": {
+  "utensil_bin_vertical": {
+   "mode": "coacd",
+   "threshold": 0.015,
+   "max_hulls": 64,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0314,
+   "max_bulge_mm": 0.397,
+   "pieces": 64
+  }
+ },
+ "lock-module": {
+  "lock_bottom": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0407,
+   "max_bulge_mm": 2.559,
+   "pieces": 32
+  },
+  "lock_top": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0716,
+   "max_bulge_mm": 2.323,
+   "pieces": 32
+  }
+ },
+ "ethernet-plug-and-slot": {
+  "ethernet_slot": {
+   "mode": "hulls of CAD crops (no CoACD)",
+   "pieces": {
+    "floor": {
+     "faces": 40,
+     "bulge_mm": 1.603,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "back": {
+     "faces": 12,
+     "bulge_mm": 1.43,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "roof": {
+     "faces": 24,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "lip_neg": {
+     "faces": 56,
+     "bulge_mm": 0.0,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "lip_pos": {
+     "faces": 56,
+     "bulge_mm": 0.0,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    }
+   }
+  },
+  "ethernet_slot_shell": {
+   "mode": "hulls of CAD crops (no CoACD)",
+   "pieces": {
+    "bottom": {
+     "faces": 368,
+     "bulge_mm": 2.162,
+     "merged_um": 16.0,
+     "inward_um": 44.1
+    },
+    "top": {
+     "faces": 360,
+     "bulge_mm": 2.417,
+     "merged_um": 16.0,
+     "inward_um": 74.6
+    },
+    "back": {
+     "faces": 76,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "wall0": {
+     "faces": 44,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "wall1": {
+     "faces": 12,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "wall2": {
+     "faces": 12,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "wall3": {
+     "faces": 12,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "wall4": {
+     "faces": 12,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "wall5": {
+     "faces": 44,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    }
+   }
+  },
+  "ethernet_plug:plug_body": {
+   "mode": "hulls of CAD crops (no CoACD)",
+   "pieces": {
+    "nose": {
+     "faces": 482,
+     "bulge_mm": 0.172,
+     "merged_um": 1.0,
+     "inward_um": 2.6
+    },
+    "rear": {
+     "faces": 476,
+     "bulge_mm": 0.028,
+     "merged_um": 2.0,
+     "inward_um": 4.2
+    },
+    "tail": {
+     "faces": 108,
+     "bulge_mm": 0.0,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "root": {
+     "faces": 74,
+     "bulge_mm": 0.006,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    }
+   }
+  },
+  "ethernet_plug:plug_tab": {
+   "mode": "hulls of CAD crops (no CoACD)",
+   "pieces": {
+    "ear_left": {
+     "faces": 46,
+     "bulge_mm": 0.0,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "ear_right": {
+     "faces": 46,
+     "bulge_mm": 0.0,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    },
+    "centre": {
+     "faces": 92,
+     "bulge_mm": 0.001,
+     "merged_um": 0.0,
+     "inward_um": 0.0
+    }
+   }
+  }
+ },
+ "door": {
+  "door_frame_1": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.273,
+   "max_bulge_mm": 3.764,
+   "pieces": 29
+  },
+  "door_frame_2": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0086,
+   "max_bulge_mm": 1.461,
+   "pieces": 26
+  },
+  "door": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0062,
+   "max_bulge_mm": 1.845,
+   "pieces": 32
+  },
+  "doorknob_module_bottom": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0515,
+   "max_bulge_mm": 2.503,
+   "pieces": 32
+  },
+  "doorknob_module_top": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0495,
+   "max_bulge_mm": 1.651,
+   "pieces": 32
+  },
+  "doorknob_module_latch_40_deg": {
+   "mode": "hull",
+   "note": "latch bolt, y <= -40.0 mm (module CAD)"
+  },
+  "lock_bottom": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0407,
+   "max_bulge_mm": 2.559,
+   "pieces": 32
+  },
+  "lock_top": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0716,
+   "max_bulge_mm": 2.323,
+   "pieces": 32
+  },
+  "doorknob_module_latch_48_deg": {
+   "mode": "hull",
+   "note": "latch bolt, y <= -40.0 mm (module CAD)"
+  },
+  "doorknob_module_latch_60_deg": {
+   "mode": "hull",
+   "note": "latch bolt, y <= -40.0 mm (module CAD)"
+  },
+  "doorknob_module_latch_72_deg": {
+   "mode": "hull",
+   "note": "latch bolt, y <= -40.0 mm (module CAD)"
+  },
+  "doorknob_module_latch_80_deg": {
+   "mode": "hull",
+   "note": "latch bolt, y <= -40.0 mm (module CAD)"
+  }
+ },
+ "dial": {
+  "dial_bottom": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0389,
+   "max_bulge_mm": 2.1,
+   "pieces": 32
+  },
+  "dial_top": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.2442,
+   "max_bulge_mm": 2.922,
+   "pieces": 32
+  }
+ },
+ "dial-snap-to-position": {
+  "dial_snap_bottom": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.0377,
+   "max_bulge_mm": 2.101,
+   "pieces": 32
+  },
+  "dial_snap_top": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.167,
+   "max_bulge_mm": 2.794,
+   "pieces": 32
+  }
+ },
+ "dial-push-down-to-turn": {
+  "dial_push_bottom": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.3129,
+   "max_bulge_mm": 2.888,
+   "pieces": 32
+  },
+  "dial_push_top": {
+   "mode": "coacd",
+   "threshold": 0.02,
+   "max_hulls": 32,
+   "surface_covered": 1.0,
+   "volume_ratio": 1.2772,
+   "max_bulge_mm": 2.809,
+   "pieces": 32
+  }
+ },
+ "outlet": {},
+ "usb-slot": {},
+ "charging-block-5": {
+  "charging_block_5": {
+   "mode": "custom",
+   "shapes": 3
+  }
+ }
+}

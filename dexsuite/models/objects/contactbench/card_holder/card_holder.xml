@@ -1,0 +1,140 @@
+<mujoco model="contactbench_card_holder_card_holder">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_card_holder" file="visual/card_holder.stl" />
+    <mesh name="c_card_holder_00" file="collision/card_holder/00.obj" />
+    <mesh name="c_card_holder_01" file="collision/card_holder/01.obj" />
+    <mesh name="c_card_holder_02" file="collision/card_holder/02.obj" />
+    <mesh name="c_card_holder_03" file="collision/card_holder/03.obj" />
+    <mesh name="c_card_holder_04" file="collision/card_holder/04.obj" />
+    <mesh name="c_card_holder_05" file="collision/card_holder/05.obj" />
+    <mesh name="c_card_holder_06" file="collision/card_holder/06.obj" />
+    <mesh name="c_card_holder_07" file="collision/card_holder/07.obj" />
+    <mesh name="c_card_holder_08" file="collision/card_holder/08.obj" />
+    <mesh name="c_card_holder_09" file="collision/card_holder/09.obj" />
+    <mesh name="c_card_holder_10" file="collision/card_holder/10.obj" />
+    <mesh name="c_card_holder_11" file="collision/card_holder/11.obj" />
+    <mesh name="c_card_holder_12" file="collision/card_holder/12.obj" />
+    <mesh name="c_card_holder_13" file="collision/card_holder/13.obj" />
+    <mesh name="c_card_holder_14" file="collision/card_holder/14.obj" />
+    <mesh name="c_card_holder_15" file="collision/card_holder/15.obj" />
+    <mesh name="c_card_holder_16" file="collision/card_holder/16.obj" />
+    <mesh name="c_card_holder_17" file="collision/card_holder/17.obj" />
+    <mesh name="c_card_holder_18" file="collision/card_holder/18.obj" />
+    <mesh name="c_card_holder_19" file="collision/card_holder/19.obj" />
+    <mesh name="c_card_holder_20" file="collision/card_holder/20.obj" />
+    <mesh name="c_card_holder_21" file="collision/card_holder/21.obj" />
+    <mesh name="c_card_holder_22" file="collision/card_holder/22.obj" />
+    <mesh name="c_card_holder_23" file="collision/card_holder/23.obj" />
+    <mesh name="c_card_holder_24" file="collision/card_holder/24.obj" />
+    <mesh name="c_card_holder_25" file="collision/card_holder/25.obj" />
+    <mesh name="c_card_holder_26" file="collision/card_holder/26.obj" />
+    <mesh name="c_card_holder_27" file="collision/card_holder/27.obj" />
+    <mesh name="c_card_holder_28" file="collision/card_holder/28.obj" />
+    <mesh name="c_card_holder_29" file="collision/card_holder/29.obj" />
+    <mesh name="c_card_holder_30" file="collision/card_holder/30.obj" />
+    <mesh name="c_card_holder_31" file="collision/card_holder/31.obj" />
+    <mesh name="c_card_holder_32" file="collision/card_holder/32.obj" />
+    <mesh name="c_card_holder_33" file="collision/card_holder/33.obj" />
+    <mesh name="c_card_holder_34" file="collision/card_holder/34.obj" />
+    <mesh name="c_card_holder_35" file="collision/card_holder/35.obj" />
+    <mesh name="c_card_holder_36" file="collision/card_holder/36.obj" />
+    <mesh name="c_card_holder_37" file="collision/card_holder/37.obj" />
+    <mesh name="c_card_holder_38" file="collision/card_holder/38.obj" />
+    <mesh name="c_card_holder_39" file="collision/card_holder/39.obj" />
+    <mesh name="c_card_holder_40" file="collision/card_holder/40.obj" />
+    <mesh name="c_card_holder_41" file="collision/card_holder/41.obj" />
+    <mesh name="c_card_holder_42" file="collision/card_holder/42.obj" />
+    <mesh name="c_card_holder_43" file="collision/card_holder/43.obj" />
+    <mesh name="c_card_holder_44" file="collision/card_holder/44.obj" />
+    <mesh name="c_card_holder_45" file="collision/card_holder/45.obj" />
+    <mesh name="c_card_holder_46" file="collision/card_holder/46.obj" />
+    <mesh name="c_card_holder_47" file="collision/card_holder/47.obj" />
+    <mesh name="c_card_holder_48" file="collision/card_holder/48.obj" />
+    <mesh name="c_card_holder_49" file="collision/card_holder/49.obj" />
+    <mesh name="c_card_holder_50" file="collision/card_holder/50.obj" />
+    <mesh name="c_card_holder_51" file="collision/card_holder/51.obj" />
+    <mesh name="c_card_holder_52" file="collision/card_holder/52.obj" />
+    <mesh name="c_card_holder_53" file="collision/card_holder/53.obj" />
+    <mesh name="c_card_holder_54" file="collision/card_holder/54.obj" />
+    <mesh name="c_card_holder_55" file="collision/card_holder/55.obj" />
+    <mesh name="c_card_holder_56" file="collision/card_holder/56.obj" />
+    <mesh name="c_card_holder_57" file="collision/card_holder/57.obj" />
+    <mesh name="c_card_holder_58" file="collision/card_holder/58.obj" />
+    <mesh name="c_card_holder_59" file="collision/card_holder/59.obj" />
+    <mesh name="c_card_holder_60" file="collision/card_holder/60.obj" />
+    <mesh name="c_card_holder_61" file="collision/card_holder/61.obj" />
+    <mesh name="c_card_holder_62" file="collision/card_holder/62.obj" />
+    <mesh name="c_card_holder_63" file="collision/card_holder/63.obj" />
+  </asset>
+  <worldbody>
+    <body name="card_holder">
+      <inertial pos="0 6.085413e-12 -0.008933138" mass="0.01561678" fullinertia="2.954244e-06 1.938327e-05 1.940052e-05 0 0 0" />
+      <geom name="card_holder_visual" type="mesh" mesh="v_card_holder" contype="0" conaffinity="0" group="2" rgba="0.1764706 0.1764706 0.1764706 1" pos="0 0 -0.0185" />
+      <geom name="card_holder_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_00" pos="0 0 -0.0185" />
+      <geom name="card_holder_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_01" pos="0 0 -0.0185" />
+      <geom name="card_holder_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_02" pos="0 0 -0.0185" />
+      <geom name="card_holder_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_03" pos="0 0 -0.0185" />
+      <geom name="card_holder_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_04" pos="0 0 -0.0185" />
+      <geom name="card_holder_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_05" pos="0 0 -0.0185" />
+      <geom name="card_holder_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_06" pos="0 0 -0.0185" />
+      <geom name="card_holder_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_07" pos="0 0 -0.0185" />
+      <geom name="card_holder_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_08" pos="0 0 -0.0185" />
+      <geom name="card_holder_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_09" pos="0 0 -0.0185" />
+      <geom name="card_holder_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_10" pos="0 0 -0.0185" />
+      <geom name="card_holder_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_11" pos="0 0 -0.0185" />
+      <geom name="card_holder_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_12" pos="0 0 -0.0185" />
+      <geom name="card_holder_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_13" pos="0 0 -0.0185" />
+      <geom name="card_holder_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_14" pos="0 0 -0.0185" />
+      <geom name="card_holder_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_15" pos="0 0 -0.0185" />
+      <geom name="card_holder_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_16" pos="0 0 -0.0185" />
+      <geom name="card_holder_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_17" pos="0 0 -0.0185" />
+      <geom name="card_holder_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_18" pos="0 0 -0.0185" />
+      <geom name="card_holder_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_19" pos="0 0 -0.0185" />
+      <geom name="card_holder_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_20" pos="0 0 -0.0185" />
+      <geom name="card_holder_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_21" pos="0 0 -0.0185" />
+      <geom name="card_holder_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_22" pos="0 0 -0.0185" />
+      <geom name="card_holder_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_23" pos="0 0 -0.0185" />
+      <geom name="card_holder_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_24" pos="0 0 -0.0185" />
+      <geom name="card_holder_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_25" pos="0 0 -0.0185" />
+      <geom name="card_holder_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_26" pos="0 0 -0.0185" />
+      <geom name="card_holder_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_27" pos="0 0 -0.0185" />
+      <geom name="card_holder_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_28" pos="0 0 -0.0185" />
+      <geom name="card_holder_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_29" pos="0 0 -0.0185" />
+      <geom name="card_holder_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_30" pos="0 0 -0.0185" />
+      <geom name="card_holder_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_31" pos="0 0 -0.0185" />
+      <geom name="card_holder_c32" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_32" pos="0 0 -0.0185" />
+      <geom name="card_holder_c33" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_33" pos="0 0 -0.0185" />
+      <geom name="card_holder_c34" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_34" pos="0 0 -0.0185" />
+      <geom name="card_holder_c35" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_35" pos="0 0 -0.0185" />
+      <geom name="card_holder_c36" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_36" pos="0 0 -0.0185" />
+      <geom name="card_holder_c37" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_37" pos="0 0 -0.0185" />
+      <geom name="card_holder_c38" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_38" pos="0 0 -0.0185" />
+      <geom name="card_holder_c39" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_39" pos="0 0 -0.0185" />
+      <geom name="card_holder_c40" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_40" pos="0 0 -0.0185" />
+      <geom name="card_holder_c41" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_41" pos="0 0 -0.0185" />
+      <geom name="card_holder_c42" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_42" pos="0 0 -0.0185" />
+      <geom name="card_holder_c43" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_43" pos="0 0 -0.0185" />
+      <geom name="card_holder_c44" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_44" pos="0 0 -0.0185" />
+      <geom name="card_holder_c45" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_45" pos="0 0 -0.0185" />
+      <geom name="card_holder_c46" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_46" pos="0 0 -0.0185" />
+      <geom name="card_holder_c47" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_47" pos="0 0 -0.0185" />
+      <geom name="card_holder_c48" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_48" pos="0 0 -0.0185" />
+      <geom name="card_holder_c49" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_49" pos="0 0 -0.0185" />
+      <geom name="card_holder_c50" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_50" pos="0 0 -0.0185" />
+      <geom name="card_holder_c51" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_51" pos="0 0 -0.0185" />
+      <geom name="card_holder_c52" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_52" pos="0 0 -0.0185" />
+      <geom name="card_holder_c53" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_53" pos="0 0 -0.0185" />
+      <geom name="card_holder_c54" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_54" pos="0 0 -0.0185" />
+      <geom name="card_holder_c55" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_55" pos="0 0 -0.0185" />
+      <geom name="card_holder_c56" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_56" pos="0 0 -0.0185" />
+      <geom name="card_holder_c57" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_57" pos="0 0 -0.0185" />
+      <geom name="card_holder_c58" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_58" pos="0 0 -0.0185" />
+      <geom name="card_holder_c59" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_59" pos="0 0 -0.0185" />
+      <geom name="card_holder_c60" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_60" pos="0 0 -0.0185" />
+      <geom name="card_holder_c61" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_61" pos="0 0 -0.0185" />
+      <geom name="card_holder_c62" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_62" pos="0 0 -0.0185" />
+      <geom name="card_holder_c63" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_card_holder_63" pos="0 0 -0.0185" />
+    </body>
+  </worldbody>
+</mujoco>

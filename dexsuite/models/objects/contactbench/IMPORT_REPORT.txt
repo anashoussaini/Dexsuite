@@ -1,0 +1,253 @@
+# ContactBench kit -> DexSuite MJCF (scripts/assets/contactbench/build.py)
+# source: contactbench-sim f51f6aab24ac72c8b4435643efe058c07d73c735 (https://github.com/Michaelwyx/contactbench-sim)
+
+allen_key  [free]  Allen key: 1 variant(s)
+  allen_key: 4 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.45 mm
+
+bolt  [free]  Bolt: 4 variant(s)
+  bolt_7_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x0.99, bulge 0.175 mm
+  bolt_8_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.998, volume x0.99, bulge 0.26 mm
+  bolt_9_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x0.99, bulge 0.2 mm
+  bolt_long: 32 CoACD piece(s), threshold 0.02, surface covered 0.998, volume x1.01, bulge 0.293 mm
+
+bottle_1  [assembly]  Bottle 1: 5 variant(s)
+  bottle_1_2.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x2.45, bulge 4.044 mm
+  bottle_1_2_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x2.40, bulge 3.717 mm
+  bottle_1_3.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x2.60, bulge 3.935 mm
+  bottle_1_3_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x2.45, bulge 4.037 mm
+  bottle_1_4_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x2.55, bulge 3.717 mm
+  cap_1_2.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.35, bulge 1.585 mm
+  cap_1_2_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.44, bulge 1.708 mm
+  cap_1_3.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.51, bulge 1.586 mm
+  cap_1_3_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.46, bulge 1.578 mm
+  cap_1_4_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.50, bulge 1.633 mm
+
+bottle_2  [assembly]  Bottle 2: 5 variant(s)
+  bottle_2_2.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x2.55, bulge 4.099 mm
+  bottle_2_2_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x2.33, bulge 3.562 mm
+  bottle_2_3.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.993, volume x2.35, bulge 3.309 mm
+  bottle_2_3_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x2.53, bulge 3.851 mm
+  bottle_2_4_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.969, volume x2.41, bulge 4.091 mm
+  cap_2_2.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.31, bulge 1.783 mm
+  cap_2_2_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.32, bulge 1.636 mm
+  cap_2_3.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.36, bulge 1.895 mm
+  cap_2_3_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.34, bulge 1.562 mm
+  cap_2_4_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.45, bulge 1.729 mm
+
+bottle_3  [assembly]  Bottle 3: 5 variant(s)
+  bottle_3_2.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.977, volume x3.16, bulge 3.903 mm
+  bottle_3_2_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.973, volume x2.91, bulge 4.44 mm
+  bottle_3_3.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.916, volume x2.18, bulge 4.164 mm
+  bottle_3_3_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.998, volume x3.16, bulge 4.522 mm
+  bottle_3_4_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.719, volume x8.69, bulge 4.929 mm
+  cap_3_2.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.31, bulge 2.639 mm
+  cap_3_2_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.19, bulge 2.485 mm
+  cap_3_3.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.974, volume x1.38, bulge 2.325 mm
+  cap_3_3_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.24, bulge 1.939 mm
+  cap_3_4_rev: 32 CoACD piece(s), threshold 0.02, surface covered 0.912, volume x1.38, bulge 3.242 mm
+
+card  [free]  Card: 1 variant(s)
+  card: 1 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.026 mm
+
+card_holder  [fixture]  Card holder: 1 variant(s)
+  card_holder: 64 CoACD piece(s), threshold 0.01, surface covered 1.000, volume x1.01, bulge 0.484 mm
+
+charging_block_1  [free]  Charging block 1: 1 variant(s)
+  charging_block_1: {'mode': 'custom', 'shapes': 3}
+
+charging_block_2  [free]  Charging block 2: 1 variant(s)
+  charging_block_2: {'mode': 'custom', 'shapes': 6}
+
+charging_block_3  [free]  Charging block 3: 1 variant(s)
+  charging_block_3: {'mode': 'custom', 'shapes': 13}
+
+charging_block_4  [free]  Charging block 4: 1 variant(s)
+  charging_block_4: {'mode': 'custom', 'shapes': 11}
+
+charging_block_5  [free]  Charging block 5: 1 variant(s)
+  charging_block_5: {'mode': 'custom', 'shapes': 3}
+
+chopstick  [free]  Chopstick: 1 variant(s)
+  chopstick: 1 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.086 mm
+
+cup  [free]  Cup: 1 variant(s)
+  cup: 96 CoACD piece(s), threshold 0.01, surface covered 1.000, volume x1.14, bulge 0.444 mm
+
+dial  [mechanism]  Dial: 2 variant(s)
+  dial_bottom: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.04, bulge 2.1 mm
+  dial_top: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.24, bulge 2.922 mm
+
+dial_push_down_to_turn  [mechanism]  Dial (push down to turn): 2 variant(s)
+  dial_push_bottom: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.31, bulge 2.888 mm
+  dial_push_top: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.28, bulge 2.809 mm
+
+dial_snap_to_position  [mechanism]  Dial (snap to position): 2 variant(s)
+  dial_snap_bottom: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.04, bulge 2.101 mm
+  dial_snap_top: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.17, bulge 2.794 mm
+
+door  [mechanism]  Door: 1 variant(s)
+  door: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 1.845 mm
+  door_frame_1: 29 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.27, bulge 3.764 mm
+  door_frame_2: 26 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 1.461 mm
+  doorknob_module_bottom: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.05, bulge 2.503 mm
+  doorknob_module_latch_40_deg: {'mode': 'hull', 'note': 'latch bolt, y <= -40.0 mm (module CAD)'}
+  doorknob_module_latch_48_deg: {'mode': 'hull', 'note': 'latch bolt, y <= -40.0 mm (module CAD)'}
+  doorknob_module_latch_60_deg: {'mode': 'hull', 'note': 'latch bolt, y <= -40.0 mm (module CAD)'}
+  doorknob_module_latch_72_deg: {'mode': 'hull', 'note': 'latch bolt, y <= -40.0 mm (module CAD)'}
+  doorknob_module_latch_80_deg: {'mode': 'hull', 'note': 'latch bolt, y <= -40.0 mm (module CAD)'}
+  doorknob_module_top: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.05, bulge 1.651 mm
+  lock_bottom: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.04, bulge 2.559 mm
+  lock_top: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.07, bulge 2.323 mm
+
+doorknob_module  [mechanism]  Doorknob module: 120 variant(s)
+  doorknob_module_bottom: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.05, bulge 2.503 mm
+  doorknob_module_latch_40_deg: 12 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.409 mm
+  doorknob_module_latch_48_deg: 15 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.305 mm
+  doorknob_module_latch_60_deg: 16 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.439 mm
+  doorknob_module_latch_72_deg: 16 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.475 mm
+  doorknob_module_latch_80_deg: 16 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.459 mm
+  doorknob_module_top: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.05, bulge 1.651 mm
+
+ethernet_plug_and_slot  [mechanism]  Ethernet plug and slot: 1 variant(s)
+  ethernet_plug:plug_body: {'mode': 'hulls of CAD crops (no CoACD)', 'pieces': {'nose': {'faces': 482, 'bulge_mm': 0.172, 'merged_um': 1.0, 'inward_um': 2.6}, 'rear': {'faces': 476, 'bulge_mm': 0.028, 'merged_um': 2.0, 'inward_um': 4.2}, 'tail': {'faces': 108, 'bulge_mm': 0.0, 'merged_um': 0.0, 'inward_um': 0.0}, 'root': {'faces': 74, 'bulge_mm': 0.006, 'merged_um': 0.0, 'inward_um': 0.0}}}
+  ethernet_plug:plug_tab: {'mode': 'hulls of CAD crops (no CoACD)', 'pieces': {'ear_left': {'faces': 46, 'bulge_mm': 0.0, 'merged_um': 0.0, 'inward_um': 0.0}, 'ear_right': {'faces': 46, 'bulge_mm': 0.0, 'merged_um': 0.0, 'inward_um': 0.0}, 'centre': {'faces': 92, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}}}
+  ethernet_slot: {'mode': 'hulls of CAD crops (no CoACD)', 'pieces': {'floor': {'faces': 40, 'bulge_mm': 1.603, 'merged_um': 0.0, 'inward_um': 0.0}, 'back': {'faces': 12, 'bulge_mm': 1.43, 'merged_um': 0.0, 'inward_um': 0.0}, 'roof': {'faces': 24, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}, 'lip_neg': {'faces': 56, 'bulge_mm': 0.0, 'merged_um': 0.0, 'inward_um': 0.0}, 'lip_pos': {'faces': 56, 'bulge_mm': 0.0, 'merged_um': 0.0, 'inward_um': 0.0}}}
+  ethernet_slot_shell: {'mode': 'hulls of CAD crops (no CoACD)', 'pieces': {'bottom': {'faces': 368, 'bulge_mm': 2.162, 'merged_um': 16.0, 'inward_um': 44.1}, 'top': {'faces': 360, 'bulge_mm': 2.417, 'merged_um': 16.0, 'inward_um': 74.6}, 'back': {'faces': 76, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}, 'wall0': {'faces': 44, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}, 'wall1': {'faces': 12, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}, 'wall2': {'faces': 12, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}, 'wall3': {'faces': 12, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}, 'wall4': {'faces': 12, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}, 'wall5': {'faces': 44, 'bulge_mm': 0.001, 'merged_um': 0.0, 'inward_um': 0.0}}}
+
+fastener_bin  [fixture]  Fastener bin: 1 variant(s)
+  fastener_bin: 52 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.01, bulge 0.365 mm
+
+fork  [free]  Fork: 1 variant(s)
+  fork: 10 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.05, bulge 1.187 mm
+
+hanging_board  [fixture]  Hanging board: 1 variant(s)
+  hanging_board: 64 CoACD piece(s), threshold 0.01, surface covered 1.000, volume x1.32, bulge 4.941 mm
+
+key_1  [free]  Key 1: 1 variant(s)
+  key_1: {'mode': 'custom', 'shapes': 22}
+
+key_2  [free]  Key 2: 1 variant(s)
+  key_2: 30 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.02, bulge 0.401 mm
+
+key_3  [free]  Key 3: 1 variant(s)
+  key_3: 31 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.03, bulge 0.469 mm
+
+key_fob  [free]  Key fob: 1 variant(s)
+  key_fob: 12 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.198 mm
+
+keyring  [free]  Keyring: 1 variant(s)
+  keyring: 31 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.03, bulge 0.149 mm
+
+knife  [free]  Knife: 1 variant(s)
+  knife: 2 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.04, bulge 1.229 mm
+
+lightbulb_1  [free]  Lightbulb 1: 15 variant(s)
+  lightbulb_1_55mm_2.5_rev: 12 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 0.449 mm
+  lightbulb_1_55mm_2_rev: 10 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x1.01, bulge 0.521 mm
+  lightbulb_1_55mm_3.5_rev: 20 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.633 mm
+  lightbulb_1_55mm_3_rev: 29 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.638 mm
+  lightbulb_1_55mm_4_rev: 18 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.345 mm
+  lightbulb_1_60mm_2.5_rev: 20 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 0.834 mm
+  lightbulb_1_60mm_2_rev: 19 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x1.01, bulge 0.842 mm
+  lightbulb_1_60mm_3.5_rev: 27 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 0.847 mm
+  lightbulb_1_60mm_3_rev: 24 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x1.01, bulge 0.707 mm
+  lightbulb_1_60mm_4_rev: 28 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 0.381 mm
+  lightbulb_1_65mm_2.5_rev: 16 CoACD piece(s), threshold 0.02, surface covered 0.996, volume x1.00, bulge 0.815 mm
+  lightbulb_1_65mm_2_rev: 16 CoACD piece(s), threshold 0.02, surface covered 0.998, volume x1.00, bulge 0.677 mm
+  lightbulb_1_65mm_3.5_rev: 15 CoACD piece(s), threshold 0.02, surface covered 0.994, volume x1.00, bulge 0.85 mm
+  lightbulb_1_65mm_3_rev: 17 CoACD piece(s), threshold 0.02, surface covered 0.993, volume x1.00, bulge 0.782 mm
+  lightbulb_1_65mm_4_rev: 18 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.779 mm
+
+lightbulb_2  [free]  Lightbulb 2: 15 variant(s)
+  lightbulb_2_45mm_2.5_rev: 6 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.834 mm
+  lightbulb_2_45mm_2_rev: 7 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.97 mm
+  lightbulb_2_45mm_3.5_rev: 7 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.919 mm
+  lightbulb_2_45mm_3_rev: 9 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.592 mm
+  lightbulb_2_45mm_4_rev: 10 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.476 mm
+  lightbulb_2_50mm_2.5_rev: 6 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.813 mm
+  lightbulb_2_50mm_2_rev: 6 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.905 mm
+  lightbulb_2_50mm_3.5_rev: 8 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.896 mm
+  lightbulb_2_50mm_3_rev: 7 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.909 mm
+  lightbulb_2_50mm_4_rev: 10 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.533 mm
+  lightbulb_2_55mm_2.5_rev: 8 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.745 mm
+  lightbulb_2_55mm_2_rev: 5 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.841 mm
+  lightbulb_2_55mm_3.5_rev: 8 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.84 mm
+  lightbulb_2_55mm_3_rev: 7 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.831 mm
+  lightbulb_2_55mm_4_rev: 10 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x1.00, bulge 0.521 mm
+
+lightbulb_3  [free]  Lightbulb 3: 15 variant(s)
+  lightbulb_3_70mm_2.5_rev: 10 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x1.00, bulge 0.328 mm
+  lightbulb_3_70mm_2_rev: 10 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.431 mm
+  lightbulb_3_70mm_3.5_rev: 13 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.417 mm
+  lightbulb_3_70mm_3_rev: 12 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.48 mm
+  lightbulb_3_70mm_4_rev: 26 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x1.00, bulge 0.237 mm
+  lightbulb_3_80mm_2.5_rev: 14 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x1.00, bulge 0.483 mm
+  lightbulb_3_80mm_2_rev: 13 CoACD piece(s), threshold 0.02, surface covered 0.999, volume x1.00, bulge 0.583 mm
+  lightbulb_3_80mm_3.5_rev: 11 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.456 mm
+  lightbulb_3_80mm_3_rev: 14 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.573 mm
+  lightbulb_3_80mm_4_rev: 24 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.21 mm
+  lightbulb_3_90mm_2.5_rev: 12 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.454 mm
+  lightbulb_3_90mm_2_rev: 7 CoACD piece(s), threshold 0.02, surface covered 0.996, volume x1.00, bulge 0.669 mm
+  lightbulb_3_90mm_3.5_rev: 8 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.724 mm
+  lightbulb_3_90mm_3_rev: 12 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.618 mm
+  lightbulb_3_90mm_4_rev: 16 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.00, bulge 0.411 mm
+
+lightbulb_slot  [fixture]  Lightbulb slot: 5 variant(s)
+  lightbulb_slot_2.5_rev: 64 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.11, bulge 1.941 mm
+  lightbulb_slot_2_rev: 64 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.10, bulge 1.987 mm
+  lightbulb_slot_3.5_rev: 64 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.12, bulge 2.158 mm
+  lightbulb_slot_3_rev: 64 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.12, bulge 2.204 mm
+  lightbulb_slot_4_rev: 64 CoACD piece(s), threshold 0.015, surface covered 0.999, volume x1.13, bulge 2.204 mm
+
+lock_module  [mechanism]  Lock module: 4 variant(s)
+  lock_bottom: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.04, bulge 2.559 mm
+  lock_top: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.07, bulge 2.323 mm
+
+nut  [free]  Nut: 1 variant(s)
+  nut: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.15, bulge 0.977 mm
+
+outlet  [mechanism]  Outlet: 4 variant(s)
+
+platform  [fixture]  Platform: 1 variant(s)
+  platform_1: 22 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.03, bulge 2.193 mm
+  platform_2: 22 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.02, bulge 1.815 mm
+
+ruler  [free]  Ruler: 1 variant(s)
+  ruler: 7 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 0.39 mm
+
+screw  [free]  Screw: 2 variant(s)
+  screw_6.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 0.387 mm
+  screw_7.5_rev: 32 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 0.469 mm
+
+screwdriver  [free]  Screwdriver: 1 variant(s)
+  screwdriver: 4 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.01, bulge 0.529 mm
+
+spoon  [free]  Spoon: 1 variant(s)
+  spoon: 19 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.25, bulge 1.594 mm
+
+toy_assembly_block  [fixture]  Toy assembly block: 1 variant(s)
+  toy_assembly_block_bottom: 62 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.01, bulge 0.446 mm
+  toy_assembly_block_top: 28 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.00, bulge 0.36 mm
+
+usb_slot  [mechanism]  USB slot: 3 variant(s)
+
+usb_stick_1  [free]  USB stick 1: 1 variant(s)
+  usb_1: {'mode': 'custom', 'shapes': 7}
+
+usb_stick_2  [free]  USB stick 2: 1 variant(s)
+  usb_2: {'mode': 'custom', 'shapes': 7}
+
+usb_stick_3  [free]  USB stick 3: 1 variant(s)
+  usb_3: {'mode': 'custom', 'shapes': 7}
+
+usb_stick_4  [free]  USB stick 4: 1 variant(s)
+  usb_4: {'mode': 'custom', 'shapes': 23}
+
+utensil_bin_horizontal  [fixture]  Utensil bin (horizontal): 1 variant(s)
+  utensil_bin_horizontal: 23 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.08, bulge 1.21 mm
+
+utensil_bin_vertical  [fixture]  Utensil bin (vertical): 1 variant(s)
+  utensil_bin_vertical: 64 CoACD piece(s), threshold 0.015, surface covered 1.000, volume x1.03, bulge 0.397 mm
+
+wrench  [free]  Wrench: 1 variant(s)
+  wrench: 16 CoACD piece(s), threshold 0.02, surface covered 1.000, volume x1.02, bulge 0.577 mm

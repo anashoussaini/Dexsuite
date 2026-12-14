@@ -113,6 +113,23 @@ toaster, spray a stencil.
 Every [task page](https://dexsuite.readthedocs.io/en/latest/tasks/index.html) lists the scene, the randomization, the
 observations, the success check and the horizon.
 
+### ContactBench
+
+DexSuite also runs [ContactBench 1.0](https://jingyi-xiang.github.io/contactbench/): its 50 printed objects and its
+36 tasks, on the Franka with the UMI gripper, each task with a scripted expert (two long-horizon tasks are not solved
+yet). Below, three of the experts open a door by its knob, stack cups and drive a screw.
+
+<p align="center">
+  <img src="docs/readme/contactbench.webp" alt="Three ContactBench tasks run by their scripted experts: a door opened by its knob, cups stacked, a screw driven with a screwdriver" width="100%">
+</p>
+
+```python
+env = ds.make("cb_turn_door_handle-handle2-s10-u72", manipulator="franka", gripper="umi")
+```
+
+The variant is part of the task's name. These tasks come with a clone of the repository, not with the pip package;
+the [ContactBench page](https://dexsuite.readthedocs.io/en/latest/contactbench/index.html) lists them.
+
 <br>
 
 ## One call to make. Gymnasium to run.
@@ -261,6 +278,7 @@ data = LeRobotDataset("dexsuite/lift_franka_allegro")
 - [**Concepts**](https://dexsuite.readthedocs.io/en/latest/concepts/index.html): `ds.make`, the environment loop, actions, observations, workspaces, parallel environments
 - [**Tasks**](https://dexsuite.readthedocs.io/en/latest/tasks/index.html): every task with its scene, observations, success check and horizon
 - [**Robots**](https://dexsuite.readthedocs.io/en/latest/robots/index.html): arms, end-effectors and which mounts on which
+- [**ContactBench**](https://dexsuite.readthedocs.io/en/latest/contactbench/index.html): the ContactBench objects and tasks, their names and the experts' results
 - [**Teleoperation**](https://dexsuite.readthedocs.io/en/latest/teleop/index.html): devices and recording
 - [**Data**](https://dexsuite.readthedocs.io/en/latest/data/index.html): the benchmark datasets, training and evaluation, scripted experts
 - [**How-to**](https://dexsuite.readthedocs.io/en/latest/how-to/index.html): add a task, an arm, an end-effector, a camera or tactile pads
@@ -282,6 +300,8 @@ scripts/
   data_collection/              record demonstrations with each device
   automated_data_collection/    scripted experts for Track 1
   imitation_learning/           robomimic training and evaluation on the datasets
+  assets/contactbench/          builds the ContactBench objects
+  contactbench/experts/         scripted experts for the ContactBench tasks
 tests/
 ```
 

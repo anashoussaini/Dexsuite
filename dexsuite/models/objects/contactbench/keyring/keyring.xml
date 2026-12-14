@@ -1,0 +1,75 @@
+<mujoco model="contactbench_keyring_keyring">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_keyring" file="visual/keyring.stl" />
+    <mesh name="c_keyring_00" file="collision/keyring/00.obj" />
+    <mesh name="c_keyring_01" file="collision/keyring/01.obj" />
+    <mesh name="c_keyring_02" file="collision/keyring/02.obj" />
+    <mesh name="c_keyring_03" file="collision/keyring/03.obj" />
+    <mesh name="c_keyring_04" file="collision/keyring/04.obj" />
+    <mesh name="c_keyring_05" file="collision/keyring/05.obj" />
+    <mesh name="c_keyring_06" file="collision/keyring/06.obj" />
+    <mesh name="c_keyring_07" file="collision/keyring/07.obj" />
+    <mesh name="c_keyring_08" file="collision/keyring/08.obj" />
+    <mesh name="c_keyring_09" file="collision/keyring/09.obj" />
+    <mesh name="c_keyring_10" file="collision/keyring/10.obj" />
+    <mesh name="c_keyring_11" file="collision/keyring/11.obj" />
+    <mesh name="c_keyring_12" file="collision/keyring/12.obj" />
+    <mesh name="c_keyring_13" file="collision/keyring/13.obj" />
+    <mesh name="c_keyring_14" file="collision/keyring/14.obj" />
+    <mesh name="c_keyring_15" file="collision/keyring/15.obj" />
+    <mesh name="c_keyring_16" file="collision/keyring/16.obj" />
+    <mesh name="c_keyring_17" file="collision/keyring/17.obj" />
+    <mesh name="c_keyring_18" file="collision/keyring/18.obj" />
+    <mesh name="c_keyring_19" file="collision/keyring/19.obj" />
+    <mesh name="c_keyring_20" file="collision/keyring/20.obj" />
+    <mesh name="c_keyring_21" file="collision/keyring/21.obj" />
+    <mesh name="c_keyring_22" file="collision/keyring/22.obj" />
+    <mesh name="c_keyring_23" file="collision/keyring/23.obj" />
+    <mesh name="c_keyring_24" file="collision/keyring/24.obj" />
+    <mesh name="c_keyring_25" file="collision/keyring/25.obj" />
+    <mesh name="c_keyring_26" file="collision/keyring/26.obj" />
+    <mesh name="c_keyring_27" file="collision/keyring/27.obj" />
+    <mesh name="c_keyring_28" file="collision/keyring/28.obj" />
+    <mesh name="c_keyring_29" file="collision/keyring/29.obj" />
+    <mesh name="c_keyring_30" file="collision/keyring/30.obj" />
+  </asset>
+  <worldbody>
+    <body name="keyring">
+      <freejoint name="keyring_free" />
+      <inertial pos="-0.0002605565 -2.032899e-06 1.262961e-11" mass="0.000436725" fullinertia="3.119494e-08 2.989381e-08 6.075133e-08 -6.923395e-12 0 0" />
+      <geom name="keyring_visual" type="mesh" mesh="v_keyring" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_00" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_01" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_02" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_03" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_04" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_05" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_06" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_07" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_08" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_09" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_10" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_11" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_12" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_13" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_14" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_15" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_16" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_17" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_18" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_19" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_20" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_21" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_22" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_23" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_24" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_25" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_26" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_27" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_28" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_29" pos="0 -2.699375e-06 0" />
+      <geom name="keyring_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_keyring_30" pos="0 -2.699375e-06 0" />
+    </body>
+  </worldbody>
+</mujoco>

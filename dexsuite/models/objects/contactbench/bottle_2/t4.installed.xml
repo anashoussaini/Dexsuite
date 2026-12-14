@@ -1,0 +1,150 @@
+<mujoco model="contactbench_bottle_2_t4_installed">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_bottle_2_4_rev" file="visual/bottle_2_4_rev.stl" />
+    <mesh name="c_bottle_2_4_rev_00" file="collision/bottle_2_4_rev/00.obj" />
+    <mesh name="c_bottle_2_4_rev_01" file="collision/bottle_2_4_rev/01.obj" />
+    <mesh name="c_bottle_2_4_rev_02" file="collision/bottle_2_4_rev/02.obj" />
+    <mesh name="c_bottle_2_4_rev_03" file="collision/bottle_2_4_rev/03.obj" />
+    <mesh name="c_bottle_2_4_rev_04" file="collision/bottle_2_4_rev/04.obj" />
+    <mesh name="c_bottle_2_4_rev_05" file="collision/bottle_2_4_rev/05.obj" />
+    <mesh name="c_bottle_2_4_rev_06" file="collision/bottle_2_4_rev/06.obj" />
+    <mesh name="c_bottle_2_4_rev_07" file="collision/bottle_2_4_rev/07.obj" />
+    <mesh name="c_bottle_2_4_rev_08" file="collision/bottle_2_4_rev/08.obj" />
+    <mesh name="c_bottle_2_4_rev_09" file="collision/bottle_2_4_rev/09.obj" />
+    <mesh name="c_bottle_2_4_rev_10" file="collision/bottle_2_4_rev/10.obj" />
+    <mesh name="c_bottle_2_4_rev_11" file="collision/bottle_2_4_rev/11.obj" />
+    <mesh name="c_bottle_2_4_rev_12" file="collision/bottle_2_4_rev/12.obj" />
+    <mesh name="c_bottle_2_4_rev_13" file="collision/bottle_2_4_rev/13.obj" />
+    <mesh name="c_bottle_2_4_rev_14" file="collision/bottle_2_4_rev/14.obj" />
+    <mesh name="c_bottle_2_4_rev_15" file="collision/bottle_2_4_rev/15.obj" />
+    <mesh name="c_bottle_2_4_rev_16" file="collision/bottle_2_4_rev/16.obj" />
+    <mesh name="c_bottle_2_4_rev_17" file="collision/bottle_2_4_rev/17.obj" />
+    <mesh name="c_bottle_2_4_rev_18" file="collision/bottle_2_4_rev/18.obj" />
+    <mesh name="c_bottle_2_4_rev_19" file="collision/bottle_2_4_rev/19.obj" />
+    <mesh name="c_bottle_2_4_rev_20" file="collision/bottle_2_4_rev/20.obj" />
+    <mesh name="c_bottle_2_4_rev_21" file="collision/bottle_2_4_rev/21.obj" />
+    <mesh name="c_bottle_2_4_rev_22" file="collision/bottle_2_4_rev/22.obj" />
+    <mesh name="c_bottle_2_4_rev_23" file="collision/bottle_2_4_rev/23.obj" />
+    <mesh name="c_bottle_2_4_rev_24" file="collision/bottle_2_4_rev/24.obj" />
+    <mesh name="c_bottle_2_4_rev_25" file="collision/bottle_2_4_rev/25.obj" />
+    <mesh name="c_bottle_2_4_rev_26" file="collision/bottle_2_4_rev/26.obj" />
+    <mesh name="c_bottle_2_4_rev_27" file="collision/bottle_2_4_rev/27.obj" />
+    <mesh name="c_bottle_2_4_rev_28" file="collision/bottle_2_4_rev/28.obj" />
+    <mesh name="c_bottle_2_4_rev_29" file="collision/bottle_2_4_rev/29.obj" />
+    <mesh name="c_bottle_2_4_rev_30" file="collision/bottle_2_4_rev/30.obj" />
+    <mesh name="c_bottle_2_4_rev_31" file="collision/bottle_2_4_rev/31.obj" />
+    <mesh name="v_cap_2_4_rev" file="visual/cap_2_4_rev.stl" />
+    <mesh name="c_cap_2_4_rev_00" file="collision/cap_2_4_rev/00.obj" />
+    <mesh name="c_cap_2_4_rev_01" file="collision/cap_2_4_rev/01.obj" />
+    <mesh name="c_cap_2_4_rev_02" file="collision/cap_2_4_rev/02.obj" />
+    <mesh name="c_cap_2_4_rev_03" file="collision/cap_2_4_rev/03.obj" />
+    <mesh name="c_cap_2_4_rev_04" file="collision/cap_2_4_rev/04.obj" />
+    <mesh name="c_cap_2_4_rev_05" file="collision/cap_2_4_rev/05.obj" />
+    <mesh name="c_cap_2_4_rev_06" file="collision/cap_2_4_rev/06.obj" />
+    <mesh name="c_cap_2_4_rev_07" file="collision/cap_2_4_rev/07.obj" />
+    <mesh name="c_cap_2_4_rev_08" file="collision/cap_2_4_rev/08.obj" />
+    <mesh name="c_cap_2_4_rev_09" file="collision/cap_2_4_rev/09.obj" />
+    <mesh name="c_cap_2_4_rev_10" file="collision/cap_2_4_rev/10.obj" />
+    <mesh name="c_cap_2_4_rev_11" file="collision/cap_2_4_rev/11.obj" />
+    <mesh name="c_cap_2_4_rev_12" file="collision/cap_2_4_rev/12.obj" />
+    <mesh name="c_cap_2_4_rev_13" file="collision/cap_2_4_rev/13.obj" />
+    <mesh name="c_cap_2_4_rev_14" file="collision/cap_2_4_rev/14.obj" />
+    <mesh name="c_cap_2_4_rev_15" file="collision/cap_2_4_rev/15.obj" />
+    <mesh name="c_cap_2_4_rev_16" file="collision/cap_2_4_rev/16.obj" />
+    <mesh name="c_cap_2_4_rev_17" file="collision/cap_2_4_rev/17.obj" />
+    <mesh name="c_cap_2_4_rev_18" file="collision/cap_2_4_rev/18.obj" />
+    <mesh name="c_cap_2_4_rev_19" file="collision/cap_2_4_rev/19.obj" />
+    <mesh name="c_cap_2_4_rev_20" file="collision/cap_2_4_rev/20.obj" />
+    <mesh name="c_cap_2_4_rev_21" file="collision/cap_2_4_rev/21.obj" />
+    <mesh name="c_cap_2_4_rev_22" file="collision/cap_2_4_rev/22.obj" />
+    <mesh name="c_cap_2_4_rev_23" file="collision/cap_2_4_rev/23.obj" />
+    <mesh name="c_cap_2_4_rev_24" file="collision/cap_2_4_rev/24.obj" />
+    <mesh name="c_cap_2_4_rev_25" file="collision/cap_2_4_rev/25.obj" />
+    <mesh name="c_cap_2_4_rev_26" file="collision/cap_2_4_rev/26.obj" />
+    <mesh name="c_cap_2_4_rev_27" file="collision/cap_2_4_rev/27.obj" />
+    <mesh name="c_cap_2_4_rev_28" file="collision/cap_2_4_rev/28.obj" />
+    <mesh name="c_cap_2_4_rev_29" file="collision/cap_2_4_rev/29.obj" />
+    <mesh name="c_cap_2_4_rev_30" file="collision/cap_2_4_rev/30.obj" />
+    <mesh name="c_cap_2_4_rev_31" file="collision/cap_2_4_rev/31.obj" />
+  </asset>
+  <worldbody>
+    <body name="bottle">
+      <geom name="bottle_2_4_rev_visual" type="mesh" mesh="v_bottle_2_4_rev" contype="0" conaffinity="0" group="2" rgba="1 1 0 1" pos="0 0 0.04229443" quat="1 0 0 0" />
+      <geom name="bottle_2_4_rev_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_00" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_01" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_02" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_03" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_04" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_05" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_06" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_07" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_08" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_09" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_10" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_11" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_12" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_13" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_14" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_15" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_16" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_17" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_18" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_19" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_20" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_21" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_22" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_23" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_24" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_25" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_26" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_27" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_28" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_29" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_30" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <geom name="bottle_2_4_rev_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_bottle_2_4_rev_31" pos="0 0 0.04229443" quat="1 0 0 0" contype="2" conaffinity="3" />
+      <inertial pos="-2.786889e-06 -4.263427e-09 -0.006531792" mass="0.03250764" fullinertia="4.696268e-05 4.696086e-05 2.348518e-05 -1.44982e-12 4.924004e-09 5.981104e-09" />
+      <body name="cap" pos="0 0 0.04850336" quat="0.3840274 0 0 0.9233217">
+        <inertial pos="-8.266129e-06 4.197321e-09 0.002153586" mass="0.007318774" fullinertia="1.522556e-06 1.521275e-06 2.808285e-06 3.32685e-12 -1.867229e-10 6.281761e-09" />
+        <joint name="cap_rise" type="slide" pos="0 0 0" axis="0 0 1" range="0 0.0098" armature="0" damping="0" solimplimit="0.9999 0.9999 0.001 0.5 2" solreflimit="0.004 1" />
+        <joint name="cap_turn" type="hinge" pos="0 0 0" axis="0 0 1" limited="false" armature="0" damping="0" frictionloss="0.0008686" solimplimit="0.9999 0.9999 0.001 0.5 2" solreflimit="0.004 1" />
+        <geom name="cap_2_4_rev_visual" type="mesh" mesh="v_cap_2_4_rev" contype="0" conaffinity="0" group="2" rgba="0.4705882 0.4705882 0.4705882 1" pos="0 0 -0.005635299" />
+        <geom name="cap_2_4_rev_c00" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_00" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c01" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_01" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c02" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_02" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c03" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_03" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c04" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_04" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c05" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_05" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c06" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_06" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c07" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_07" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c08" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_08" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c09" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_09" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c10" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_10" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c11" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_11" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c12" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_12" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c13" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_13" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c14" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_14" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c15" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_15" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c16" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_16" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c17" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_17" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c18" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_18" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c19" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_19" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c20" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_20" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c21" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_21" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c22" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_22" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c23" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_23" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c24" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_24" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c25" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_25" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c26" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_26" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c27" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_27" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c28" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_28" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c29" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_29" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c30" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_30" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+        <geom name="cap_2_4_rev_c31" group="3" friction="0.5 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_cap_2_4_rev_31" pos="0 0 -0.005635299" contype="4" conaffinity="5" />
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="cap_helix" joint1="cap_turn" joint2="cap_rise" polycoef="0 2694.56407 0 0 0" solimp="0.9999 0.9999 0.001 0.5 2" solref="0.004 1" />
+  </equality>
+</mujoco>

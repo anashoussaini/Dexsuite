@@ -1,0 +1,66 @@
+<mujoco model="contactbench_ethernet_plug_and_slot_slot">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" autolimits="true" />
+  <asset>
+    <mesh name="v_ethernet_slot_shell" file="visual/ethernet_slot_shell.stl" />
+    <mesh name="v_ethernet_slot" file="visual/ethernet_slot.stl" />
+    <mesh name="c_ethernet_slot_shell_bottom" file="collision/ethernet_slot_shell/bottom.obj" />
+    <mesh name="c_ethernet_slot_shell_top" file="collision/ethernet_slot_shell/top.obj" />
+    <mesh name="c_ethernet_slot_shell_back" file="collision/ethernet_slot_shell/back.obj" />
+    <mesh name="c_ethernet_slot_shell_wall0" file="collision/ethernet_slot_shell/wall0.obj" />
+    <mesh name="c_ethernet_slot_shell_wall1" file="collision/ethernet_slot_shell/wall1.obj" />
+    <mesh name="c_ethernet_slot_shell_wall2" file="collision/ethernet_slot_shell/wall2.obj" />
+    <mesh name="c_ethernet_slot_shell_wall3" file="collision/ethernet_slot_shell/wall3.obj" />
+    <mesh name="c_ethernet_slot_shell_wall4" file="collision/ethernet_slot_shell/wall4.obj" />
+    <mesh name="c_ethernet_slot_shell_wall5" file="collision/ethernet_slot_shell/wall5.obj" />
+    <mesh name="c_ethernet_slot_floor" file="collision/ethernet_slot/floor.obj" />
+    <mesh name="c_ethernet_slot_back" file="collision/ethernet_slot/back.obj" />
+    <mesh name="c_ethernet_slot_roof" file="collision/ethernet_slot/roof.obj" />
+    <mesh name="c_ethernet_slot_lip_neg" file="collision/ethernet_slot/lip_neg.obj" />
+    <mesh name="c_ethernet_slot_lip_pos" file="collision/ethernet_slot/lip_pos.obj" />
+  </asset>
+  <worldbody>
+    <body name="slot">
+      <inertial pos="0 -0.0007947658 0.01623586" mass="0.04889859" fullinertia="8.882516e-06 4.564209e-05 4.529313e-05 0 0 1.315961e-08" />
+      <geom name="ethernet_slot_shell_visual" type="mesh" mesh="v_ethernet_slot_shell" contype="0" conaffinity="0" group="2" rgba="0 0 0 1" />
+      <geom name="shell_bottom" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_bottom" />
+      <geom name="shell_top" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_top" />
+      <geom name="shell_back" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_back" />
+      <geom name="shell_wall0" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_wall0" />
+      <geom name="shell_wall1" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_wall1" />
+      <geom name="shell_wall2" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_wall2" />
+      <geom name="shell_wall3" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_wall3" />
+      <geom name="shell_wall4" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_wall4" />
+      <geom name="shell_wall5" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_shell_wall5" />
+      <geom name="ethernet_slot_port1_visual" type="mesh" mesh="v_ethernet_slot" contype="0" conaffinity="0" group="2" rgba="0.627451 0.627451 0.627451 1" pos="-0.03 0 0" />
+      <geom name="port1_floor" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_floor" pos="-0.03 0 0" />
+      <geom name="port1_back" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_back" pos="-0.03 0 0" />
+      <geom name="port1_roof" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_roof" pos="-0.03 0 0" solref="0.004 3" />
+      <geom name="port1_lip_neg" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_neg" pos="-0.03 0 0" solref="0.004 3" />
+      <geom name="port1_lip_pos" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_pos" pos="-0.03 0 0" solref="0.004 3" />
+      <geom name="ethernet_slot_port2_visual" type="mesh" mesh="v_ethernet_slot" contype="0" conaffinity="0" group="2" rgba="0.627451 0.627451 0.627451 1" pos="-0.015 0 0" />
+      <geom name="port2_floor" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_floor" pos="-0.015 0 0" />
+      <geom name="port2_back" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_back" pos="-0.015 0 0" />
+      <geom name="port2_roof" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_roof" pos="-0.015 0 0" solref="0.004 3" />
+      <geom name="port2_lip_neg" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_neg" pos="-0.015 0 0" solref="0.004 3" />
+      <geom name="port2_lip_pos" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_pos" pos="-0.015 0 0" solref="0.004 3" />
+      <geom name="ethernet_slot_port3_visual" type="mesh" mesh="v_ethernet_slot" contype="0" conaffinity="0" group="2" rgba="0.627451 0.627451 0.627451 1" pos="0 0 0" />
+      <geom name="port3_floor" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_floor" pos="0 0 0" />
+      <geom name="port3_back" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_back" pos="0 0 0" />
+      <geom name="port3_roof" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_roof" pos="0 0 0" solref="0.004 3" />
+      <geom name="port3_lip_neg" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_neg" pos="0 0 0" solref="0.004 3" />
+      <geom name="port3_lip_pos" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_pos" pos="0 0 0" solref="0.004 3" />
+      <geom name="ethernet_slot_port4_visual" type="mesh" mesh="v_ethernet_slot" contype="0" conaffinity="0" group="2" rgba="0.627451 0.627451 0.627451 1" pos="0.015 0 0" />
+      <geom name="port4_floor" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_floor" pos="0.015 0 0" />
+      <geom name="port4_back" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_back" pos="0.015 0 0" />
+      <geom name="port4_roof" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_roof" pos="0.015 0 0" solref="0.004 3" />
+      <geom name="port4_lip_neg" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_neg" pos="0.015 0 0" solref="0.004 3" />
+      <geom name="port4_lip_pos" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_pos" pos="0.015 0 0" solref="0.004 3" />
+      <geom name="ethernet_slot_port5_visual" type="mesh" mesh="v_ethernet_slot" contype="0" conaffinity="0" group="2" rgba="0.627451 0.627451 0.627451 1" pos="0.03 0 0" />
+      <geom name="port5_floor" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_floor" pos="0.03 0 0" />
+      <geom name="port5_back" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_back" pos="0.03 0 0" />
+      <geom name="port5_roof" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_roof" pos="0.03 0 0" solref="0.004 3" />
+      <geom name="port5_lip_neg" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_neg" pos="0.03 0 0" solref="0.004 3" />
+      <geom name="port5_lip_pos" group="3" friction="0.4 0.005 0.0001" solimp="0.99 0.99 0.001 0.5 2" rgba="0.8 0.2 0.2 0" type="mesh" mesh="c_ethernet_slot_lip_pos" pos="0.03 0 0" solref="0.004 3" />
+    </body>
+  </worldbody>
+</mujoco>
